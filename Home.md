@@ -3,7 +3,7 @@ Welcome to the Bleeding_in_Paris wiki!
 
 ## Implanting and following Human Project into ze City
 ##
-# Futur Alias la Jeunesse au Présent
+# Futur C.à.d. la Jeunesse au Présent
 # Urbanisme
 # Opportunisme
 # Culture
