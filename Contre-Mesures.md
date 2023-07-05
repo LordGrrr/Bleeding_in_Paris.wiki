@@ -1,0 +1,16 @@
+### Les petits cerveaux jugeant plus qu'ils ne réfléchissent
+### A force de prendre les autres pour des cons, on en oubli que l'on l'est soi-même.
+### Il faut détruire les moutons galeux et isoler les poules défaillantes.
+### Je cherche une cohérence et non une Vérité.
+### Au dessus de la Justice il n'y a que la Barbarie.
+### Il n'y a rien à gagner et tout à perdre.
+### Macron à un problème de physiologie lié au faite de s'être développer trop longtemps dans son Cul.
+### Je fais ce que je VEUX à l'intérieur de ce que je PEUX.
+### Réfléchir ce que tu ne connais pas et mettre à jour le reste.
+### Je suis le Maître du temps mais de ma Bite seulement.
+### Si tu parles à tes pieds, ils ne vont pas te répondre avec des mots. Ils vont te faire marcher. Si cela fonctionne (et seulement si), tu commences à marcher (tchou-tchou le petit train 1+1=1 enclencher par Conscience).
+### La vache dans le couloir ne peut se voir car elle apparait INVISIBLE à l'observateur. On dit alors qu'il s'agit d'une Auto-Hypnose.
+### Nous avons tous la même Psyché et _In facto_ elle nous dissocie les uns des autres.
+### La Confiance, c'est comme le parachute, ce n'est pas celui qui le pli qui s'en sert.
+### Physiologie avant Psyché, Psyché avant Conscience et Conscience avant Volonté.
+### Ne pas dire à l'autre ce qu'il doit faire ou même encore ce qu'il doit ÊTRE.
