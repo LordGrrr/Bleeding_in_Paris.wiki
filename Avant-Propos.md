@@ -6,7 +6,7 @@ Pour toute réalisation dans le réel, :wolf:**Laurent BEYSSON**:wolf: doit IMP�
 3. :skull:**Renaud HERICORD** (rejeton de Jacqueline HERICORD de Nice, anciennement Conseillère générale UMP de [Cannes Est](https://www.departement06.fr/documents/A-votre-service/Solidarite-Social/enfance/cg06-relais_journal-relais8.pdf):skull:
 4. :skull::poop:Greg (le pote de **Renaud HERICORD**):poop::skull:
 
-* A propos de Jacqueline Hericord Senior [**Lien Utile**](https://www.departement06.fr/documents/A-votre-service/Solidarite-Social/enfance/cg06-relais_journal-relais8.pdf)
+* :skull::skull::skull:A propos de Jacqueline Hericord Senior [**Lien Utile**](https://www.departement06.fr/documents/A-votre-service/Solidarite-Social/enfance/cg06-relais_journal-relais8.pdf):skull::skull::skull:
 
 ##
 **Ordre d'Importance:**
