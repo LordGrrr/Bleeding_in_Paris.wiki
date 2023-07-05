@@ -1,4 +1,4 @@
 Welcome to the Bleeding_in_Paris wiki!
 ## Under CONSTRUCTION!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
-# Implanting and following Human Project into City
+# Implanting and following Human Project into ze City
