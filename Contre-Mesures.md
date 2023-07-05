@@ -1,4 +1,4 @@
-### Les petits cerveaux jugeant plus qu'ils ne réfléchissent
+### Les petits cerveaux jugent plus qu'ils ne réfléchissent
 ### A force de prendre les autres pour des cons, on en oubli que l'on l'est soi-même.
 ### Il faut détruire les moutons galeux et isoler les poules défaillantes.
 ### Je cherche une cohérence et non une Vérité.
