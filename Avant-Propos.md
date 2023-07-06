@@ -3,8 +3,8 @@ Pour toute réalisation dans le réel, :wolf:**Laurent BEYSSON**:wolf: doit IMP�
 **Ordre Chronologique:**
 1. :cursing_face::skull:Boris-Alexandre Kolinka, _de light-sonic (visuel-audio)_:skull::cursing_face:
 2. :skunk::smiling_imp:~~Frédéric Bault, _Sous-Directeur de HavasEvent_~~:smiling_imp::skunk:
-3. :skull:**Renaud HERICORD** (rejeton de Jacqueline HERICORD de Nice, anciennement Conseillère générale UMP de [Cannes Est](https://www.departement06.fr/documents/A-votre-service/Solidarite-Social/enfance/cg06-relais_journal-relais8.pdf):skull:
-4. :skull::poop:Greg (le pote de **Renaud HERICORD**):poop::skull:
+3. :skull:**[Renaud HERICORD](https://www.facebook.com/renol7)** (rejeton de Jacqueline HERICORD de Nice, anciennement Conseillère générale UMP de [Cannes Est](https://www.departement06.fr/documents/A-votre-service/Solidarite-Social/enfance/cg06-relais_journal-relais8.pdf):skull:
+4. :skull::poop:Greg (le pote de **[Renaud HERICORD](https://www.facebook.com/renol7)**):poop::skull:
 
 * :skull::skull::skull:A propos de Jacqueline Hericord Senior :skunk::skunk:[**Lien Utile**](https://www.departement06.fr/documents/A-votre-service/Solidarite-Social/enfance/cg06-relais_journal-relais8.pdf):skunk::skunk::skull::skull::skull:
 
