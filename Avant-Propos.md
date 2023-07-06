@@ -15,3 +15,5 @@ Pour toute réalisation dans le [réel](https://youtu.be/56OfzHnkH6g), :wolf:**L
 
 ##
 Plus le temps passe, plus Beysson s'en cogne de vos cervelles fondues. Je ne fais que passer et mon but n'est que de me barré de ce pays de Merde que vous êtes ;)
+
+p.s.: * :skull::skull::skull:A propos de Jacqueline Hericord Senior :skunk::skunk:[**Lien Utile**](https://www.departement06.fr/documents/A-votre-service/Solidarite-Social/enfance/cg06-relais_journal-relais8.pdf):skunk::skunk::skull::skull::skull:
