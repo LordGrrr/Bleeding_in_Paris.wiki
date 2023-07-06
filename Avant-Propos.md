@@ -14,4 +14,4 @@ Pour toute réalisation dans le [réel](https://youtu.be/56OfzHnkH6g), :wolf:**L
 2. :skull::poop:Greg (le pote de **[Renaud HERICORD](https://www.facebook.com/renol7)**):poop::skull:
 
 ##
-Plus le temps passe, plus Beysson s'en cogne de vos cervelles fondues. Je ne fais que passer et mon but n'es que de me barré de ce pays de Merde que vous êtes ;)
+Plus le temps passe, plus Beysson s'en cogne de vos cervelles fondues. Je ne fais que passer et mon but n'est que de me barré de ce pays de Merde que vous êtes ;)
