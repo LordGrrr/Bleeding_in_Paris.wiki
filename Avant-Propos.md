@@ -1,4 +1,4 @@
-Pour toute réalisation dans le réel, :wolf:**Laurent BEYSSON**:wolf: doit IMPÉRATIVEMENT être confronté à ses accusateurs.
+Pour toute réalisation dans le [réel](https://youtu.be/56OfzHnkH6g), :wolf:**Laurent BEYSSON**:wolf: doit IMPÉRATIVEMENT être confronté à ses accusateurs.
 
 **Ordre Chronologique:**
 1. :cursing_face::skull:Boris-Alexandre Kolinka, _de light-sonic (visuel-audio)_:skull::cursing_face:
