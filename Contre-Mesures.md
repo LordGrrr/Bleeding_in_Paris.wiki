@@ -3,7 +3,12 @@ Sous-entendu pas besoin d'aller vérifier ou même encore de demander les yeux d
 ### A force de prendre les autres pour des cons, on en oubli que l'on l'est soi-même.
 Ego-narcissisme (cf. Mon Cul)
 ### Il faut détruire les moutons galeux et isoler les poules défaillantes.
-To do: Limiers carte blanche avec permis de TUER. 
+To do: 
+4. Laisser BEYSSON Récupérer sa [**Dream-Team**](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Vrac#3le-triangle-dream-team-4-escape-game-tech-workout)
+1. Extraire du Terrains des **L**imiers **F**il **B**lanc avec permis de TUER.
+2. Créer un escargot de police municipal ayant comme effectif 80% de LOCAL.
+3. Buté IDALGO au plus vite avec un Bazooka. Dans le cul de préférence (cf. Settings).
+
 ### Je cherche une cohérence et non une Vérité.
 Sinon, ca va? Et si oui, ca ne va pas?
 ### Au dessus de la Justice il n'y a que la Barbarie.
