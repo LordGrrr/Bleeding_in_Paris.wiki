@@ -1,7 +1,7 @@
 ### Les petits cerveaux jugent plus qu'ils ne réfléchissent.
 Sous-entendu pas besoin d'aller vérifier ou même encore de demander les yeux dans les yeux.
 ### A force de prendre les autres pour des cons, on en oubli que l'on l'est soi-même.
-Ego-narcissisme (cf. Paula Hericord)
+Ego-narcissisme (cf. Mon Cul)
 ### Il faut détruire les moutons galeux et isoler les poules défaillantes.
 To do: Limiers carte blanche avec permis de TUER. 
 ### Je cherche une cohérence et non une Vérité.
