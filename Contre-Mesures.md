@@ -6,8 +6,8 @@ Ego-narcissisme (cf. Mon Cul)
 To do: 
   
 1. Laisser BEYSSON Récupérer sa [**Dream-Team**](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Vrac#3le-triangle-dream-team-4-escape-game-tech-workout).
+3. Créer un escargot de police municipal ayant comme effectif min.75% de LOCAL.
 2. Extraire du Terrains des **L**imiers **F**il **B**lanc avec permis de TUER.
-3. Créer un escargot de police municipal ayant comme effectif 80% de LOCAL.
 4. Buté IDALGO au plus vite avec un Bazooka. Dans le cul de préférence (cf. Settings).
 
 ### Je cherche une cohérence et non une Vérité.
