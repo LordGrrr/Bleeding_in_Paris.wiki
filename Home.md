@@ -55,6 +55,7 @@ Eugénisme dont voici le leader: [Maurice Godelier](https://www.google.com/searc
 
 ### L'effet [Run-away](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Annexe#run-away)
 L'affaire Nahel et le complexe de Domination (cf. Gérald Darmanin, Emanuel Macron et le mdma a gogo).
+Force doit rester à la Loi en fonction d'un contexte. Le principe de Domination ramène l'Individu à son Corps, à sa Hiérarchie (Ici pyramidale).
 
 # Urbanisme
 ## Trajectoires
