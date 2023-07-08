@@ -28,7 +28,7 @@ Même si les chem-sexers Homos ont développé leur pratique en Arts, le phénom
 
 **L'homo-sexualité Homme n'est pas la même que l'homo-sexualité féminine**. Chez les primates, l'homo-séxualité mâle à une fonction social. Un Homo-sexuel Homme le sait dès le début de la puberté alors que les Femmes sont attirées dés le début par le sensuel inter genre, le sensuel Humain.
   
-Les Femmes ont un besoin Vitale de _regénérer_ leur **matrice affective** bien plus que les garçons.
+Les Femmes ont un besoin Vital de _regénérer_ leur **matrice affective** bien plus que les garçons.
   
 Dans les deux cas, l'**altérité** et la **tendresse** sont au cœur du processus, comme pour l'Hétéro-sexualité.
 
@@ -89,7 +89,8 @@ Une ascendance **trop _serrée_** d'un groupe multi-générationnel empêche les
 
 # Libéralisme
 ## Retour à l'échelle Humaine
-### L'Échelle des _pieds_.
+### L'Échelle des _pieds_
+Un Homme à le besoin Vital de pouvoir se débrouiller par lui-même.
 # Sexe
 Le besoin d'étendre la **_Sophistication_**.
 # Tourisme
@@ -98,4 +99,4 @@ Le besoin d'étendre la **_Sophistication_**.
 ## Manque de Sympathie, donc de Savoir-Vivre
 
 # Générations
-## Un Tissu en voie de disparition...
+## Un Tissu générationnel en voie de disparition...
