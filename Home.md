@@ -31,7 +31,9 @@ Dans les deux cas, l'altérité et la tendresse sont au cœur du processus, comm
   
 Les femmes ont un besoin Vitale de _regénérer_ leur matrice affective bien plus que les garçons.
 ### Synthèse
-D'un point de vue **Biologique**, les Amphétamines sont une **Pollution Environnementale**. Se détruisant l'intellect, filles et garçons redeviennent un **Instrument de la Nature** qui les plongent inextricablement dans Eros afin de Transporter le Vivant.
+D'un point de vue **Biologique**, les Amphétamines sont une **Pollution Environnementale**.
+  
+Se détruisant l'intellect, filles et garçons redeviennent un **Instrument de la Nature** qui les plongent inextricablement dans Eros afin de **Transporter le Vivant** au plus **efficient**.
   
 L'effet collatéral est qu'ils _fondent_ littéralement **Pathos** et que **Logos** se fige au plus petit dénominateur commun par phénomène de Bio-mimétisme très présent à l'adolescence.
   
