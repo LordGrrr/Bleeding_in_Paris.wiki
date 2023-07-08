@@ -57,7 +57,7 @@ Eugénisme dont voici le leader: [Maurice Godelier](https://www.google.com/searc
 L'affaire Nahel et le complexe de Domination (cf. Gérald Darmanin, Emanuel Macron et le mdma a gogo).
 **Force doit rester à la Loi** en fonction d'un contexte.
   
-Le principe de Domination ramène ici l'Individu à son Corps, à sa Hiérarchie (type pyramidale) et doit s'effacer au Profit du [_**Tronc-Commun**_](https://www.google.com/search?q=tronc+commun).
+Le principe de Domination ramène ici l'Individu à son Corps, à sa Hiérarchie (type pyramidale) et doit s'effacer au **Profit** du [_**Tronc-Commun**_](https://www.google.com/search?q=tronc+commun).
 
 # Urbanisme
 ## Trajectoires
