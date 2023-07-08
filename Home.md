@@ -26,9 +26,14 @@ Les garçons, quand à eux, deviennent leur seul élément référenciel dans le
 Même si les chem-sexers Homos ont développé leur pratique en Arts, le phénomène de vieillissement ne les épargnent pas, avec un facteur aggravant au niveau du système endocrinien pour les trans-genres.
 
 L'homo-sexualité homme n'est pas la même que l'homo-sexualité féminine. Chez les primates, l'homo-séxualité mâle à une fonction social. Un Homo-sexuel Homme le sait dès le début de la puberté alors que les femmes sont attirées dés le début par le sensuel. Dans les deux cas, l'altérité et la tendresse sont au cœur du processus.
+  
 Les femmes ont un besoin Vitale de _regénérer_ leur matrice affective bien plus que les garçons.
 ### Synthèse
-D'un point de vue **Biologique**, les Amphétamines sont une **Pollution Environnementale**. Se détruisant l'intellect, filles et garçons redeviennent un **Instrument de la Nature** qui les plongent inextricablement dans Eros afin de Transporter le Vivant. L'effet collatéral est qu'ils _fondent_ littéralement **Pathos** et que **Logos** se fige au plus petit dénominateur commun par phénomène de Bio-mimétisme très présent à l'adolescence. La résultante étant des quingénaires au comportement puérile avec la gente féminine et activement agressif avec les autres mâles à la moindre interaction social inattendu (perte du _Savoir Vivre_).
+D'un point de vue **Biologique**, les Amphétamines sont une **Pollution Environnementale**. Se détruisant l'intellect, filles et garçons redeviennent un **Instrument de la Nature** qui les plongent inextricablement dans Eros afin de Transporter le Vivant.
+  
+L'effet collatéral est qu'ils _fondent_ littéralement **Pathos** et que **Logos** se fige au plus petit dénominateur commun par phénomène de Bio-mimétisme très présent à l'adolescence.
+  
+La résultante étant des quingénaires au comportement puérile avec la gente féminine et activement agressif avec les autres mâles à la moindre interaction social inattendu (perte du _Savoir Vivre_).
 
 _**Les Hommes perdent leur âmes et les femmes leur dignités.**_
   
