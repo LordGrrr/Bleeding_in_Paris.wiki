@@ -25,7 +25,7 @@ Si la toxicité se transporte à l'échelle de la Culture urbaine, les femelles 
 Mort par administration interposé avant 18 ans.
 
 ### L'effet Run-away
-L'affaire Nahel et le complexe de Domination (cf. Gérald Darmanin et le mdma a gogo).
+L'affaire Nahel et le complexe de Domination (cf. Gérald Darmanin, Emanuel Macron et le mdma a gogo).
 
 # Urbanisme
 ## Trajectoires
