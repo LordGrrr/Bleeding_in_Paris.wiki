@@ -11,7 +11,7 @@ le Général De Gaulle et son équipe ont du faire face à une problématique Fr
 Non, c'est aux élus de nous protéger POINT.
 # Futur C.à.d. la Jeunesse au Présent
 ## Opportunités
-* [Ecstasy](https://www.sfmu.org/toxin/DROGUES/MONOGRAP/ECSTASY/ECSTASY0.HTM)
+[Ecstasy](https://www.sfmu.org/toxin/DROGUES/MONOGRAP/ECSTASY/ECSTASY0.HTM)
 # Urbanisme
 ## Trajectoires
 ### Chaos
