@@ -28,7 +28,7 @@ _**Les Hommes perdent leur âmes et les femmes leur dignités.**_
 Si la toxicité se transporte à l'échelle de la Culture urbaine, les femelles engendre de plus en plus de femelles (sous-entendu, _on verra plus tard_)
 
 ## Etat tueur
-Mort par administration interposé avant 18 ans.
+Mort par prévention administrative avant 18 ans, l'Eugénisme.
 
 ### L'effet Run-away
 L'affaire Nahel et le complexe de Domination (cf. Gérald Darmanin, Emanuel Macron et le mdma a gogo).
