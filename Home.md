@@ -15,7 +15,7 @@ le Général De Gaulle et son équipe ont du faire face à une problématique pu
 ### C.à.d. la Jeunesse au Présent
 ## Opportunités
 ### Chemsex Hétéro
-Grâce à l'[Ecstasy](https://www.sfmu.org/toxin/DROGUES/MONOGRAP/ECSTASY/ECSTASY0.HTM), les femmes sont renvoyées à l'état de femelles et deviennent la **[serpillère sexuelle](https://fr.pornhub.com/model/ultrasadslut)** de ces messieurs, comme par exemple madame **Paula Guastella** avec monsieur **Renaud Hericord**.
+Grâce à l'[Ecstasy](https://www.sfmu.org/toxin/DROGUES/MONOGRAP/ECSTASY/ECSTASY0.HTM), les Femmes sont renvoyées à l'état de femelles et deviennent la **[serpillère sexuelle](https://fr.pornhub.com/model/ultrasadslut)** de ces messieurs, comme par exemple madame **Paula Guastella** avec monsieur **Renaud Hericord**.
   
 Les garçons, quand à eux, deviennent leur seul élément référenciel dans leur mode de vie et ne ressentent plus de compassion pour qui ou quoi que ce soit [(cf. **S**alopes **S**adiques Nazis)](https://www.google.com/search?q=ss+nazi&tbm=isch) tellement leur Ego ne se reconnait plus en autrui tel Narcisse ne reconnaissant pas son propre reflet.
   
@@ -26,9 +26,9 @@ Les garçons, quand à eux, deviennent leur seul élément référenciel dans le
   
 Même si les chem-sexers Homos ont développé leur pratique en Arts, le phénomène de vieillissement ne les épargnent pas, avec un facteur aggravant au niveau du **système endocrinien** pour les trans-genres.
 
-**L'homo-sexualité homme n'est pas la même que l'homo-sexualité féminine**. Chez les primates, l'homo-séxualité mâle à une fonction social. Un Homo-sexuel Homme le sait dès le début de la puberté alors que les femmes sont attirées dés le début par le sensuel inter genre, le sensuel Humain.
+**L'homo-sexualité Homme n'est pas la même que l'homo-sexualité féminine**. Chez les primates, l'homo-séxualité mâle à une fonction social. Un Homo-sexuel Homme le sait dès le début de la puberté alors que les Femmes sont attirées dés le début par le sensuel inter genre, le sensuel Humain.
   
-Les femmes ont un besoin Vitale de _regénérer_ leur **matrice affective** bien plus que les garçons.
+Les Femmes ont un besoin Vitale de _regénérer_ leur **matrice affective** bien plus que les garçons.
   
 Dans les deux cas, l'**altérité** et la **tendresse** sont au cœur du processus, comme pour l'Hétéro-sexualité.
 
@@ -41,7 +41,7 @@ L'effet collatéral est qu'ils _fondent_ littéralement **Pathos** et que **Logo
   
 La résultante étant des quingénaires au comportement puérile avec la gente féminine et activement agressif avec les autres mâles à la moindre interaction social inattendu (perte du _Savoir Vivre_).
 
-_**Les Hommes perdent leur âmes et les femmes leur dignités.**_
+_**Les Hommes perdent leur âmes et les Femmes leur dignités.**_
   
 Si la toxicité se transporte à l'échelle de la Culture urbaine, les femelles engendre de plus en plus de femelles (sous-entendu, _on verra plus tard_)
 
