@@ -60,7 +60,7 @@ L'affaire Nahel et le complexe de Domination (cf. Gérald Darmanin, Emanuel Macr
   
 Les masses Inertielles en déplacement dans la Cité se mélange avec Mamie. Les poussettes en mouvement deviennent un référentiel spatial pour les individus équipés de démultiplicateurs Inertiels.
 ```
-Espace Urbain 
+Espace Urbain (22)
    ├─ Unité (21)
    │    ├─ Maman et Papa (Responsables)
    │    │    └─ Enfants (Trajectoires imprédictibles)
