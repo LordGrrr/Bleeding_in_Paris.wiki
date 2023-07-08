@@ -87,12 +87,13 @@ Une ascendance **trop _serrée_** d'un groupe multi-générationnel empêche les
 
 ### Le _Tissu_ Générationnel
 
-# Liberalisme
+# Libéralisme
 ## Retour à l'échelle Humaine
 ### L'Échelle des _pieds_.
-# Sex
+# Sexe
 Le besoin d'étendre la **_Sophistication_**.
 # Tourisme
 ## Manque de Sympathie, donc de Savoir-Vivre
 ## Arnaques à Gogos
 # Générations
+## Un Tissu en voie de disparition...
