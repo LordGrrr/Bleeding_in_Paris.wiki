@@ -10,7 +10,8 @@ Depuis le  4 octobre 1958, **soit 12 ans après la libération de Paris** par la
 le Général De Gaulle et son équipe ont du faire face à une problématique Franco-française... [Extrait](https://youtu.be/o6pcBGpag2o)
 ## Faut-il protéger les élus?
 Non, c'est aux élus de nous protéger POINT.
-# Futur C.à.d. la Jeunesse au Présent
+# Futur
+### C.à.d. la Jeunesse au Présent
 ## Opportunités
 ### Chemsex Hétéro
 Grâce à l'[Ecstasy](https://www.sfmu.org/toxin/DROGUES/MONOGRAP/ECSTASY/ECSTASY0.HTM), les femmes sont renvoyées à l'état de femelles et deviennent la [serpillère sexuelle](https://fr.pornhub.com/model/ultrasadslut) de ces messieurs, comme par exemple madame Paula Guastella avec monsieur Renaud Hericord.
