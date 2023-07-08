@@ -22,7 +22,7 @@ Les garçons, quand à eux, deviennent leur seul élément référenciel dans le
 
 D'un point de vue **Biologique**, les Amphétamines sont une **Pollution Environnementale**. Se détruisant l'intellect, filles et garçons redeviennent un **Instrument de la Nature** qui les plongent inextricablement dans Eros afin de Transporter le Vivant. L'effet collatéral est qu'ils _fondent_ littéralement **Pathos** et que **Logos** se fige au plus petit dénominateur commun par phénomène de Bio-mimétisme très présent à l'adolescence. La résultante étant des quingénaires au comportement puérile avec la gente féminine et activement agressif avec les autres mâles à la moindre interaction social inattendu (perte du _Savoir Vivre_).
 
-**Les Hommes perdent leur âmes et les femmes leur dignités.**
+### Les Hommes perdent leur âmes et les femmes leur dignités.
   
 Si la toxicité se transporte à l'échelle de la Culture urbaine, les femelles engendre de plus en plus de femelles (sous-entendu, _on verra plus tard_)
 
