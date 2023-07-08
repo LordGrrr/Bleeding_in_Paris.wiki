@@ -50,6 +50,8 @@ Si la toxicité se transporte à l'échelle de la Culture urbaine, les femelles 
 Mort par prévention administrative avant 18 ans ou les dégâts collatéraux de l'**Eugénisme**.
   
 **Eugénisme** qui n'est que de la [Tarabistouille](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#la-qualit%C3%A9-de-linformation) issue de cervelles sous-développé au niveau comportemental.
+  
+Eugénisme dont voici le leader: [Maurice Godelier](https://www.google.com/search?q=maurice+godelier). A la Sorbonne, l'[Anthropologie](https://www.google.com/search?q=anthropologie+d%C3%A9finition) aurait du disparaitre au profit de l'[Éthnologie](https://www.google.com/search?q=ethnologie).
 
 ### L'effet [Run-away](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Annexe#run-away)
 L'affaire Nahel et le complexe de Domination (cf. Gérald Darmanin, Emanuel Macron et le mdma a gogo).
