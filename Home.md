@@ -88,7 +88,7 @@ Espace Urbain (22)
 Une ascendance **trop _serrée_** d'un groupe multi-générationnel empêche les plus jeunes de s'harmoniser entre eux et à leur présents.
 
 ### Le _Tissu_ Générationnel
-
+L'_Information_ vient de la jeunesse. Alors que le _Champs_ vient de l'Ainesse.
 # Libéralisme
 ## Retour à l'échelle Humaine
 ### L'Échelle des _pieds_
