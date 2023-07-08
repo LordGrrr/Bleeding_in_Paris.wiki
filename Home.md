@@ -13,7 +13,7 @@ le Général De Gaulle et son équipe ont du faire face à une problématique pu
 **Non**, c'est aux élus de nous protéger POINT.
 # Futur
 ### C.à.d. la Jeunesse au Présent
-## Opportunités
+## Opportunités, les Drogues de Synthèse
 ### Chemsex Hétéro
 Grâce à l'[Ecstasy](https://www.sfmu.org/toxin/DROGUES/MONOGRAP/ECSTASY/ECSTASY0.HTM), les Femmes sont renvoyées à l'état de femelles et deviennent la **[serpillère sexuelle](https://fr.pornhub.com/model/ultrasadslut)** de ces messieurs, comme par exemple madame **Paula Guastella** avec monsieur **Renaud Hericord**.
   
