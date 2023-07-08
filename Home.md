@@ -30,7 +30,9 @@ L'affaire Nahel et le complexe de Domination (cf. Gérald Darmanin et le mdma a 
 # Urbanisme
 ## Trajectoires
 ### Chaos
-[Lien](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#le-hasard)
+[Lien]
+ 
+ (https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#le-hasard)
 ![0_vignette](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/a17a022b-7573-4dc3-b7bb-16f62939c543)
 
 
