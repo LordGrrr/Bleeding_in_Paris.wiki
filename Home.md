@@ -27,9 +27,10 @@ Même si les chem-sexers Homos ont développé leur pratique en Arts, le phénom
 
 L'homo-sexualité homme n'est pas la même que l'homo-sexualité féminine. Chez les primates, l'homo-séxualité mâle à une fonction social. Un Homo-sexuel Homme le sait dès le début de la puberté alors que les femmes sont attirées dés le début par le sensuel inter genre, le sensuel Humain.
   
-Dans les deux cas, l'altérité et la tendresse sont au cœur du processus, comme pour l'Hétéro-sexualité.
+Les femmes ont un besoin Vitale de _regénérer_ leur **matrice affective** bien plus que les garçons.
   
-Les femmes ont un besoin Vitale de _regénérer_ leur matrice affective bien plus que les garçons.
+Dans les deux cas, l'**altérité** et la **tendresse** sont au cœur du processus, comme pour l'Hétéro-sexualité.
+
 ### Synthèse
 D'un point de vue **Biologique**, les Amphétamines sont une **Pollution Environnementale**.
   
