@@ -14,8 +14,11 @@ Non, c'est aux élus de nous protéger POINT.
 ### C.à.d. la Jeunesse au Présent
 ## Opportunités
 ### Chemsex Hétéro
-Grâce à l'[Ecstasy](https://www.sfmu.org/toxin/DROGUES/MONOGRAP/ECSTASY/ECSTASY0.HTM), les femmes sont renvoyées à l'état de femelles et deviennent la [serpillère sexuelle](https://fr.pornhub.com/model/ultrasadslut) de ces messieurs, comme par exemple madame Paula Guastella avec monsieur Renaud Hericord.
-Les garçons, quand à eux, deviennent leur seul élément référenciel dans leur mode de vie et ne ressente plus de compassion pour qui ou quoi que ce soit [(cf. **S**alopes **S**adiques Nazis)](https://www.google.com/search?q=ss+nazi&tbm=isch).
+Grâce à l'[Ecstasy](https://www.sfmu.org/toxin/DROGUES/MONOGRAP/ECSTASY/ECSTASY0.HTM), les femmes sont renvoyées à l'état de femelles et deviennent la **[serpillère sexuelle](https://fr.pornhub.com/model/ultrasadslut)** de ces messieurs, comme par exemple madame **Paula Guastella** avec monsieur **Renaud Hericord**.
+Les garçons, quand à eux, deviennent leur seul élément référenciel dans leur mode de vie et ne ressentent plus de compassion pour qui ou quoi que ce soit [(cf. **S**alopes **S**adiques Nazis)](https://www.google.com/search?q=ss+nazi&tbm=isch) tellement leur Ego ne se reconnait plus en autrui tel Narcisse ne reconnaissant pas son propre reflet.
+  
+[![260px-Michelangelo_Caravaggio_065](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/69578a4a-f9e1-419f-ae59-23d8900da763)](https://it.wikipedia.org/wiki/Michelangelo_Buonarroti)
+[![260px-Benczur-narcissus](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/c24e2d94-9d74-4f06-947f-4c9c6370aee1)](https://sk.wikipedia.org/wiki/J%C3%BAlius_Benc%C3%BAr)
 
 D'un point de vue **Biologique**, les Amphétamines sont une **Pollution Environnementale**. Se détruisant l'intellect, filles et garçons redeviennent un Instrument de la Nature qui les plongent inextricablement dans Eros afin de Transporter le vivant. L'effet collatéral est qu'ils _fondent_ littéralement **Pathos** et que **Logos** se fige au plus petit dénominateur commun par phénomène de Bio-mimétisme très présent à l'adolescence. La résultante étant des quingénaires au comportement adolescent avec la gente féminine et activement agressif avec les autres mâles.
 
