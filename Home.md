@@ -2,7 +2,8 @@ Welcome to the Bleeding_in_Paris wiki!
 ## Under CONSTRUCTION!
 
 ## Purpose
-Implanting and following Human Project into ze City
+Implanting and following Human Project into ze City.
+
 ##
 # V-ème République
 ## Un système-Central peuplé de _liberaux_
@@ -22,11 +23,11 @@ Les garçons, quand à eux, deviennent leur seul élément référenciel dans le
 
 D'un point de vue **Biologique**, les Amphétamines sont une **Pollution Environnementale**. Se détruisant l'intellect, filles et garçons redeviennent un **Instrument de la Nature** qui les plongent inextricablement dans Eros afin de Transporter le Vivant. L'effet collatéral est qu'ils _fondent_ littéralement **Pathos** et que **Logos** se fige au plus petit dénominateur commun par phénomène de Bio-mimétisme très présent à l'adolescence. La résultante étant des quingénaires au comportement puérile avec la gente féminine et activement agressif avec les autres mâles à la moindre interaction social inattendu (perte du _Savoir Vivre_).
 
-### Les Hommes perdent leur âmes et les femmes leur dignités.
+_**Les Hommes perdent leur âmes et les femmes leur dignités.**_
   
 Si la toxicité se transporte à l'échelle de la Culture urbaine, les femelles engendre de plus en plus de femelles (sous-entendu, _on verra plus tard_)
 
-### Etat tueur
+## Etat tueur
 Mort par administration interposé avant 18 ans.
 
 ### L'effet Run-away
@@ -36,10 +37,38 @@ L'affaire Nahel et le complexe de Domination (cf. Gérald Darmanin, Emanuel Macr
 ## Trajectoires
 ### Chaos
 [Lien](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#le-hasard)
+  
 ![0_vignette](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/a17a022b-7573-4dc3-b7bb-16f62939c543)
 
+Les masses Inertielles en déplacement dans la Cité se mélange avec Mamie. Les poussettes en mouvement deviennent un référentiel spatial pour les individus équipés de démultiplicateurs Inertiels.
+```
+Espace Urbain 
+   ├─ Unité (21)
+   │    ├─ Maman et Papa (Responsables)
+   │    │    └─ Enfants (Trajectoires imprédictibles)
+   │    │         └─ Adolescents (Véloces)
+   │    └─ Mamie et Papy
+   └─ Technologie (11)
+        └─ Béquille
+             └─ Tricycle 
+                  └─ Trottinette
+                       └─ Fauteuil roulant
+                            └─ Skateboard
+                                 └─ Vélo
+                                      └─ Trottinette électrique
+                                           └─ Mono-cycle électrique
+                                                └─ Vélo électrique
+                                                     └─ Scooter
+
+```
 
 # Culture
+## Culture Urbaine
+### La _Chaine_ Générationnelle
+Une ascendance **trop _serrée_** d'un groupe multi-générationnel empêche les plus jeunes de s'harmoniser entre eux, à leur présents.
+
+### Le _Tissu_ Générationnel
+
 # Liberalisme
 # Sex
 # Tourisme
