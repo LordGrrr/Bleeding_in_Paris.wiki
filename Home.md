@@ -87,6 +87,8 @@ Une ascendance **trop _serrée_** d'un groupe multi-générationnel empêche les
 ## Retour à l'échelle Humaine
 ### L'Échelle des _pieds_.
 # Sex
-Le besoin d'étendre la **_Sophistication**_.
+Le besoin d'étendre la **_Sophistication_**.
 # Tourisme
-# Generations
+## Manque de Sympathie, donc de Savoir-Vivre
+## Arnaques à Gogos
+# Générations
