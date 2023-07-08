@@ -48,7 +48,7 @@ Si la toxicité se transporte à l'échelle de la Culture urbaine, les femelles 
 ## Etat tueur _(Time-Stamp: Juillet 2023)_
 Mort par prévention administrative avant 18 ans ou les dégâts collatéraux de l'**Eugénisme**.
 
-### L'effet Run-away
+### L'effet [Run-away](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Annexe#run-away)
 L'affaire Nahel et le complexe de Domination (cf. Gérald Darmanin, Emanuel Macron et le mdma a gogo).
 
 # Urbanisme
