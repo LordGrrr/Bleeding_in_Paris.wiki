@@ -15,6 +15,7 @@ Non, c'est aux élus de nous protéger POINT.
 Grâce à l'[Ecstasy](https://www.sfmu.org/toxin/DROGUES/MONOGRAP/ECSTASY/ECSTASY0.HTM), les femmes sont renvoyées à l'état de femelles et deviennent la [serpillère sexuelle](https://fr.pornhub.com/model/ultrasadslut) de ces messieurs, comme par exemple madame Paula Guastella avec monsieur Renaud Hericord.
 Les garçon, quand à eux, deviennent leur seul élément référenciel et ne ressente plus de compassion pour qui ou quoi que ce soit [(cf. Salopes Sadiques Nazis)](https://www.google.com/search?q=ss+nazi&tbm=isch).
 
+
 # Urbanisme
 ## Trajectoires
 ### Chaos
