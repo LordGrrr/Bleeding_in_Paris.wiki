@@ -18,6 +18,8 @@ Grâce à l'[Ecstasy](https://www.sfmu.org/toxin/DROGUES/MONOGRAP/ECSTASY/ECSTAS
 Les garçons, quand à eux, deviennent leur seul élément référenciel dans leur mode de vie et ne ressente plus de compassion pour qui ou quoi que ce soit [(cf. **S**alopes **S**adiques Nazis)](https://www.google.com/search?q=ss+nazi&tbm=isch).
 
 D'un point de vue Biologique, les amphétamines sont une Pollution Environnementale. Se détruisant l'intellect, fille et garçons redeviennent un Instrument de la Nature qui les plongent inextricablement dans Eros afin de Transporter le vivant. L'effet collatéral est qu'ils _fondent_ litteralement Pathos et que Logos se fige au plus petit dénominateur commun.
+
+  Les Hommes perdent leur âmes et les femmes leur dignités.
   
 Si la toxicité se transporte à l'échelle de la Culture urbaine, les femelles engendre de plus en plus de femelles (sous-entendu, _on verra plus tard_)
 
