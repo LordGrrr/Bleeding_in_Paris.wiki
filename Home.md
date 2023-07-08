@@ -93,7 +93,9 @@ Une ascendance **trop _serrée_** d'un groupe multi-générationnel empêche les
 # Sexe
 Le besoin d'étendre la **_Sophistication_**.
 # Tourisme
-## Manque de Sympathie, donc de Savoir-Vivre
 ## Arnaques à Gogos
+## Environnement _Fake_ dit _"pour la photo"_
+## Manque de Sympathie, donc de Savoir-Vivre
+
 # Générations
 ## Un Tissu en voie de disparition...
