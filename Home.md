@@ -65,11 +65,14 @@ Espace Urbain
 # Culture
 ## Culture Urbaine
 ### La _Chaine_ Générationnelle
-Une ascendance **trop _serrée_** d'un groupe multi-générationnel empêche les plus jeunes de s'harmoniser entre eux, à leur présents.
+Une ascendance **trop _serrée_** d'un groupe multi-générationnel empêche les plus jeunes de s'harmoniser entre eux et à leur présents.
 
 ### Le _Tissu_ Générationnel
 
 # Liberalisme
+## Retour à l'échelle Humaine
+### L'Échelle des _pieds_.
 # Sex
+Le besoin d'étendre la **_Sophistication**_.
 # Tourisme
 # Generations
