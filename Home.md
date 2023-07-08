@@ -23,7 +23,7 @@ Les garçons, quand à eux, deviennent leur seul élément référenciel dans le
 ### Chem-sex Homo et Trans-Genre
 [![260px-Benczur-narcissus](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/c24e2d94-9d74-4f06-947f-4c9c6370aee1)](https://sk.wikipedia.org/wiki/J%C3%BAlius_Benc%C3%BAr)
   
-Même si les chem-sexers Homos ont développé leur pratique en Arts, le phénomène de vieillissement ne les épargnent pas, avec un facteur aggravant au niveau du système endocrinien pour les trans-genres.
+Même si les chem-sexers Homos ont développé leur pratique en Arts, le phénomène de vieillissement ne les épargnent pas, avec un facteur aggravant au niveau du **système endocrinien** pour les trans-genres.
 
 L'homo-sexualité homme n'est pas la même que l'homo-sexualité féminine. Chez les primates, l'homo-séxualité mâle à une fonction social. Un Homo-sexuel Homme le sait dès le début de la puberté alors que les femmes sont attirées dés le début par le sensuel. Dans les deux cas, l'altérité et la tendresse sont au cœur du processus.
   
