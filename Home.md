@@ -1,8 +1,8 @@
 Welcome to the Bleeding_in_Paris wiki!
 ## Under CONSTRUCTION!
 
-## Purpose
-Implanting and following Human Project into ze City.
+## Avant-Propos
+To Do
 
 ##
 # V-ème République
