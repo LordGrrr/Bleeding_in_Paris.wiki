@@ -53,6 +53,12 @@ Mort par prévention administrative avant 18 ans ou les dégâts collatéraux de
   
 Eugénisme dont voici le leader: [Maurice Godelier](https://www.google.com/search?q=maurice+godelier). A la Sorbonne, l'[Anthropologie](https://www.google.com/search?q=anthropologie+d%C3%A9finition) aurait du disparaitre au profit de l'[Éthnologie](https://www.google.com/search?q=ethnologie), et ce, dès les années 90.
 
+> Frédéric Bault, Co-directeur de HavasEvent, est le _diffuseur_ de cette vision eugéniste , à travers la soumission sexuelle total de la Femme vers l'Homme.
+> 
+> Monsieur Emmanuel Macron et son ami Darmanin en sont les référenciels du Présent.
+> 
+> Monsieur Maurice Dugomier en est l'architecte, le _générateur_.
+
 ### L'effet [Run-away](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Annexe#run-away)
 L'affaire Nahel et le complexe de Domination (cf. Gérald Darmanin, Emanuel Macron et le mdma a gogo).
   
