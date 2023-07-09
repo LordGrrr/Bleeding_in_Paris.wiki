@@ -64,7 +64,7 @@ Mort par prévention administrative avant 18 ans ou les dégâts collatéraux de
 ### L'effet [Run-away](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Annexe#run-away)
 L'affaire Nahel et le complexe de Domination (cf. Gérald Darmanin, Emanuel Macron et le mdma a gogo).
   
-**Force doit rester à la Loi** en fonction d'un contexte. L'arme ne sert qu'a une réponse **Direct** (cf. _Taxi driver_)
+**Force doit rester à la Loi** en fonction d'un contexte. L'arme ne sert qu'a une réponse **Direct** (cf. _Taxi driver_).
   
 Le principe de Domination ramène ici l'Individu à son Corps, à sa Hiérarchie (type pyramidale) et doit s'effacer au **Profit** du [_**Tronc-Commun**_](https://www.google.com/search?q=tronc+commun).
 
