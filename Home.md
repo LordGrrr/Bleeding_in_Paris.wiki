@@ -55,7 +55,7 @@ Eugénisme dont voici le leader: [Maurice Godelier](https://www.google.com/searc
 
 > Frédéric Bault, Co-directeur de HavasEvent, est le _diffuseur_ de cette vision eugéniste , à travers la soumission sexuelle total de la Femme vers l'Homme.
 > 
-> Monsieur Emmanuel Macron et son ami Darmanin en sont les référenciels du Présent.
+> Monsieur Emmanuel Macron et son ami Darmanin en sont les référenciels Culturel du Présent.
 > 
 > Monsieur Maurice Dugomier en est l'architecte, le _générateur_.
 
