@@ -1,3 +1,7 @@
+### Le regard de l'autre n'_EXISTE_ pas. C'est une Construction.
+### Le Regard de l'autre est une Sensation. Ça, ça _EXISTE_.
+##
+
 ### Les petits cerveaux jugent plus qu'ils ne réfléchissent.
 Sous-entendu pas besoin d'aller vérifier ou même encore de demander les yeux dans les yeux.
 ### A force de prendre les autres pour des cons, on en oubli que l'on l'est soi-même.
