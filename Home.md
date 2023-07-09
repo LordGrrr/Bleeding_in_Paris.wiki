@@ -40,6 +40,8 @@ Se détruisant l'intellect, filles et garçons redeviennent un **Instrument de l
   
 L'effet collatéral est qu'ils _fondent_ littéralement **Pathos** et que **Logos** se fige au plus petit dénominateur commun (à l'inverse du [PGCD](https://www.mathematiquesfaciles.com/pgcd-ppcm-retrouver-les-nombres-de-depart_2_85698.htm)) par phénomène de Bio-mimétisme très présent à l'adolescence.
   
+Ils comme Elles, fondent leur capacité à accrocher le réel, à intégrer l'instant.
+  
 La résultante étant des quingénaires au comportement puérile avec la gente féminine et activement agressif avec les autres mâles à la moindre interaction social inattendu (perte du _Savoir Vivre_).
 
 _**Les Hommes perdent leur âmes et les Femmes leur dignités.**_
