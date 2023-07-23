@@ -59,7 +59,7 @@ Mort par prévention administrative avant 18 ans ou les dégâts collatéraux de
 > 
 > Monsieur Emmanuel Macron et son ami Darmanin en sont les référenciels Culturel du Présent.
 > 
-> Monsieur Maurice Dugomier en est l'architecte, le _générateur_.
+> Monsieur Maurice Dugomier en est l'architecte par défaut, le _générateur_.
 
 ### L'effet [Run-away](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Annexe#run-away)
 L'affaire Nahel et le complexe de Domination (cf. Gérald Darmanin, Emanuel Macron et le mdma a gogo).
