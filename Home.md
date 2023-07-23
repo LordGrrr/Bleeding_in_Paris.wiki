@@ -38,7 +38,7 @@ D'un point de vue **Biologique**, les Amphétamines sont une **Pollution Environ
   
 Se détruisant l'intellect, filles et garçons redeviennent un **Instrument de la Nature** qui les plongent inextricablement dans Eros afin de **Transporter le Vivant** au plus **efficient**.
   
-L'effet collatéral est qu'ils _fondent_ littéralement **Pathos** et que **Logos** se fige au plus petit dénominateur commun (à l'inverse du [PGCD](https://www.mathematiquesfaciles.com/pgcd-ppcm-retrouver-les-nombres-de-depart_2_85698.htm)) par phénomène de Bio-mimétisme très présent à l'adolescence.
+L'effet collatéral est qu'ils _fondent_ littéralement **Pathos** et que **Logos** se fige au plus petit dénominateur commun (à l'inverse du [PGCD](https://www.mathematiquesfaciles.com/pgcd-ppcm-retrouver-les-nombres-de-depart_2_85698.htm)) par phénomène de Bio-mimétisme très présent à l'adolescence et qui du faite perdure dans l'âge adulte. Le jeune singe devient vieux prématurément.
   
 Ils comme Elles, fondent leur capacité à accrocher le réel, à intégrer l'instant.
   
