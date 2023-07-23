@@ -77,7 +77,7 @@ Le principe de Domination ramène ici l'Individu à son Corps, à sa Hiérarchie
   
 Les masses Inertielles en déplacement dans la Cité se mélange avec Mamie. Les poussettes en mouvement deviennent un référentiel spatial pour les individus équipés de démultiplicateurs Inertiels.
 ```
-Espace Urbain (22)
+Espace Urbain (21)
    ├─ Unité (21)
    │    ├─ Maman et Papa (Responsables) (11)
    │    │    └─ Enfants (Trajectoires imprédictibles)
