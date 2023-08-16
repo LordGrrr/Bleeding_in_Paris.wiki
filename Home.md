@@ -78,7 +78,9 @@ Le principe de Domination ramène ici l'Individu à son Corps, à sa Hiérarchie
   
 [Lien](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#le-hasard)
   
-Les masses Inertielles en déplacement dans la Cité se mélange avec Mamie. Les poussettes en mouvement deviennent un référentiel spatial pour les individus équipés de démultiplicateurs Inertiels.
+Les masses Inertielles en déplacement dans la Cité se mélange avec Mamie. Les poussettes en mouvement deviennent un référentiel spatial pour les individus équipés de démultiplicateurs Inertiels.  
+Les personnes âgées ont la perception sensorielle du mouvement en fonction de leur capacités à réagir musculairement. Elles sont donc, par Principe, le Référenciel à prendre en compte avant toute projection dans le réel.
+
 ```
 Espace Urbain (21)
    ├─ Unité (21)
