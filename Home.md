@@ -79,8 +79,9 @@ Le principe de Domination ramène ici l'Individu à son Corps, à sa Hiérarchie
 [Lien](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#le-hasard)
   
 Les masses Inertielles en déplacement dans la Cité se mélange avec Mamie. Les poussettes en mouvement deviennent un référentiel spatial pour les individus équipés de démultiplicateurs Inertiels.  
-Les personnes âgées ont la perception sensorielle du mouvement en fonction de leur capacités à réagir musculairement. Elles sont donc, par Principe, le Référenciel à prendre en compte avant toute projection dans le réel.
-
+Les personnes âgées ont la perception sensorielle du mouvement en fonction de leur capacités à réagir musculairement. Elles sont donc, par Principe, le Référenciel à prendre en compte avant toute projection dans le réel.  
+Il est à noté que le comportement dans l'espaces des trajectoires ne pose problème que chez les Garçons et amène les Filles à être moins vigilantes. 
+Dans la Nature, la Femme est le référenciel Sédentaire de l'homme. Dans l'Espace, le déplacement, le référenciel s'inverse. Quand pour la première foi j'ai voyagé à Miami avec Paula, j'ai vu Une Femme qui était le référenciel en mouvement. J'ai vu la suite de notre évolution sociale.
 ```
 Espace Urbain (21)
    ├─ Unité (21)
