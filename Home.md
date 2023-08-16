@@ -19,7 +19,7 @@ _**"L'ecstasy purifie l'âme des Femmes et détruit celle des hommes."**_
 > Conséquence: Madame vie dans les tours de salauds.
 ### Chem-sex Hétéro
 
-Grâce à l'[Ecstasy](https://www.sfmu.org/toxin/DROGUES/MONOGRAP/ECSTASY/ECSTASY0.HTM), les Femmes sont renvoyées à l'état de femelles et deviennent la **[serpillère sexuelle](https://fr.pornhub.com/model/ultrasadslut)** de ces messieurs, comme par exemple madame **Paula Guastella** avec monsieur **Renaud Hericord**.
+Grâce à l'[Ecstasy](https://www.sfmu.org/toxin/DROGUES/MONOGRAP/ECSTASY/ECSTASY0.HTM), les Femmes sont renvoyées à l'état de femelles et deviennent la **[serpillère sexuelle](https://fr.pornhub.com/model/ultrasadslut)** de ces messieurs, comme par exemple madame **[Paula Guastella](https://github.com/LordGrrr/Cube-Kicker)** avec monsieur **Renaud Hericord**.
   
 Les garçons, quand à eux, deviennent leur seul élément référenciel dans leur mode de vie et ne ressentent plus de compassion pour qui ou quoi que ce soit [(cf. **S**alopes **S**adiques Nazis)](https://www.google.com/search?q=ss+nazi&tbm=isch) tellement leur Ego ne se reconnait plus en autrui tel Narcisse ne reconnaissant pas son propre reflet.
   
