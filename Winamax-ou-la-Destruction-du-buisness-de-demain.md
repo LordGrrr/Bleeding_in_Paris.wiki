@@ -27,7 +27,7 @@ _"Mais qui a vraiment créé [le site de paris sportifs Winamax](https://www.clu
 
 
 ## Des mots MAGIQUES au "Foutage de Gueule" littéral
-Il est vrai que le mot Éthique est écrit mais est-il vrai que cela soit Éthique?  
+Il est vrai que le mot **Éthique** est écrit mais est-il vrai que cela soit Éthique?  
 ![winamax ethique](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/818fd9e4-3c84-43f6-b881-c521fb7b7d0b)
 
 ![mentione légales](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/7cb01fbd-00b3-49e2-a125-87a1b6a1e2a8)  
