@@ -11,7 +11,7 @@ Ici sur cette affiche, on observe clairement une équipe de jeune actif dans un 
 Au passage, le graphisme est chouette.
 
 ## La destruction organiser de la jeunesse par Havas Interactive alias Havas et le _Social Design_
-Créateur du Concept _Social Design_: **Frédérique Bault** (HavasEvent) dit _le Goebbels défoncer d'anus_.
+Créateur du Concept _Social Design_: **Frédérique Bault** (HavasEvent) dit _le Goebbels défonceur d'anus_.
 Rajoutez à cela Le président Macron et son appétence pour les enfant perdant la vie, vous obtenez l'horreur que personne ne veut voir.  
 La France est devenu un pays de lâches, d'avortons et de vaniteux. Bref le berceau de l'Eugénisme ne récupère que ce qu'il mérite...
 
