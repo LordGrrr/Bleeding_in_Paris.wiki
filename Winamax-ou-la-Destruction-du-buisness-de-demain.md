@@ -13,6 +13,7 @@
 * **2010**: Winamax.fr obtient un agrément de l’Autorité de régulation des jeux en ligne **([ARJEL](https://anj.fr/)) pour la catégorie “jeux de cercle” (N°003-PO-2010-06-05)**
 * 2014 : Winamax débarque sur le marché des paris sportifs avec un nouvel agrément ARJEL (N°003-PS-2014-05-14)
 * **2018 : Winamax s’implante sur le marché espagnol et revendique une part de marché de 21% sur le marché français des paris sportifs**
+![Gouvernement](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/8b6e4c39-2865-4ac2-a343-e4953a4fa2c7)
 
 ##
 _"Mais qui a vraiment créé [le site de paris sportifs Winamax](https://www.clubpronostics.com/bookmakers/winamax) ? Quel était le rôle exact de Patrick Bruel dans le développement de cette société ? Qui sont ces mystérieux “cadres de la société Havas Interactive” présents au commencement de Winamax.com ? Autant de questions pour lesquels il est difficile de trouver des réponses, et ce, malgré la profusion des docteurs es “histoire des paris sportifs”."_ [link](https://www.clubpronostics.com/les-fondateurs-de-winamax/)  
