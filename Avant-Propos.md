@@ -9,7 +9,7 @@ Pour toute réalisation dans le [réel](https://youtu.be/56OfzHnkH6g), :wolf:**L
 * :skull::skull::skull:A propos de Jacqueline Hericord Senior :skunk::skunk:[**Lien Utile**](https://www.departement06.fr/documents/A-votre-service/Solidarite-Social/enfance/cg06-relais_journal-relais8.pdf):skunk::skunk::skull::skull::skull:
 
 ##
-**Ordre d'Importance:**
+**Ordre d'Importance:**  
 0. Kolinka Alexendre (boris?) mano 2 mano.
 1. :skull:**[Renaud HERICORD](https://www.facebook.com/renol7)** (rejeton de **Jacqueline HERICORD** de Nice, anciennement Conseillère générale UMP des [Alpes-Maritimes](https://www.departement06.fr/documents/A-votre-service/Solidarite-Social/enfance/cg06-relais_journal-relais8.pdf):skull:
 2. :skull::poop:Greg (le pote de **[Renaud HERICORD](https://www.facebook.com/renol7)**):poop::skull:
