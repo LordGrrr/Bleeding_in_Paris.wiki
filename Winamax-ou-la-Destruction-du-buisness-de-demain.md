@@ -29,6 +29,6 @@ _"Mais qui a vraiment créé [le site de paris sportifs Winamax](https://www.clu
 ## Des mots MAGIQUES au "Foutage de Gueule" littéral
 ![winamax ethique](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/818fd9e4-3c84-43f6-b881-c521fb7b7d0b)
 ![mentione légales](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/7cb01fbd-00b3-49e2-a125-87a1b6a1e2a8)
-
+Un Spirit d'équipe dans l'affichage pour des jeux en ligne Mono-utilisateur.  
 ![graphisme_spirit](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/68fc67d6-f6af-4be7-91ef-d053d45445ff)  
 ![winamax(1)](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/9b6eb589-7982-42f3-869d-2f96dad263e8)
