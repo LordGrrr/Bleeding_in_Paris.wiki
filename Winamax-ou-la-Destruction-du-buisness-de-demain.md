@@ -20,8 +20,9 @@ _"Mais qui a vraiment créé [le site de paris sportifs Winamax](https://www.clu
 ## La dictature Macronnienne
 ![autorité de controle](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/ffdf4be7-b714-4182-9f02-a08ae21361af)
 
+
 ## Des mots MAGIQUES au "Foutage de Gueule" littéral
-![winamax ethique](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/bbd872de-4028-40ff-93e3-e2a1383a49f9)  
+![winamax ethique](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/818fd9e4-3c84-43f6-b881-c521fb7b7d0b)
 ![mentione légales](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/7cb01fbd-00b3-49e2-a125-87a1b6a1e2a8)
 
 ![graphisme_spirit](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/68fc67d6-f6af-4be7-91ef-d053d45445ff)  
