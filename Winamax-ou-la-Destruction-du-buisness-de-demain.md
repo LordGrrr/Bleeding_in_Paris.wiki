@@ -2,6 +2,8 @@
 **En construction**  
 ##
  
+![affichage](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/772f0870-d507-417b-b36a-5dadde418bf3)
+
 ## La destruction organiser de la jeunesse par Havas Interactive
 ### [Les grandes dates de l'histoire de Winamax](https://www.clubpronostics.com/bookmakers/winamax)
 * 1999 : création du site Winamax.com par **Max Derhy (ancien de Havas Interactive jusqu'en 1999)**
