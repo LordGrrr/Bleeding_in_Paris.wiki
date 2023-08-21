@@ -43,7 +43,7 @@ Il est vrai que le mot **Éthique** est écrit mais est-il vrai que cela soit É
 
 ![mentione légales](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/7cb01fbd-00b3-49e2-a125-87a1b6a1e2a8)  
 
-## Un Spirit d'équipe dans l'affichage pour des jeux en ligne Mono-utilisateur.  
+## Un Spirit d'équipe dans l'affichage pour des jeux en ligne Mono-utilisateur sans aucun but ni cheminement.  
 
 Un graphisme **Manga et Gaming** pour attirer **les plus jeunes** à suivre un fil rouge vide de sens les menants dans **la gueule du loup.**  
 ![graphisme_spirit](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/68fc67d6-f6af-4be7-91ef-d053d45445ff)  
