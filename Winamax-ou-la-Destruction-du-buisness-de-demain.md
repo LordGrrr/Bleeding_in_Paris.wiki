@@ -10,7 +10,8 @@ Le **fil rouge** est un fil uni-personnel. Il représente la barrière de Sang e
 Ici sur cette affiche, on observe clairement une équipe de jeune actif dans un "escape-game" getant une pelotte de laine rouge pour l'ensemble du collectif essayant de naviguer dans un égout.  
 Au passage, le graphisme est chouette.
 
-## La destruction organiser de la jeunesse par Havas Interactive
+## La destruction organiser de la jeunesse par Havas Interactive alias Havas et le _Social Design_
+Créateur du Concept _Social Design_ :Frédérique Bault (HavasEvent) dit _le Goebbels defonceur d'anus_.
 ### [Les grandes dates de l'histoire de Winamax](https://www.clubpronostics.com/bookmakers/winamax)
 * 1999 : création du site Winamax.com par **Max Derhy (ancien de Havas Interactive jusqu'en 1999)**
 * 2000 : Robert Louis Dreyfus injecte 2.000.000€ dans Winamax LTD
