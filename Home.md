@@ -109,7 +109,9 @@ Espace Urbain (21)
 Une ascendance **trop _serrée_** d'un groupe multi-générationnel empêche les plus jeunes de s'harmoniser entre eux et à leur présents. Les liens du groupe se fondent avec les liens de l'individu et le Présent efface petit à petit les liens de la Famille, des Origines...
 
 ### Le _Tissu_ Générationnel
-L'_Information_ vient de la jeunesse. Alors que le _Champs_ vient de l'Ainesse.
+L'_Information_ vient de la jeunesse. Alors que le _Champs_ vient de l'Ainesse.  
+Les "vieux", dont maintenant je suis, perçoivent ce qu'ils connaissent et offre le champs aux jeunes adultes qui fabriquent le présent. Sans oublier les enfants qui lise le présent tel qu'il est.
+
 # Libéralisme
 ## Retour à l'échelle Humaine
 ### L'Échelle des _pieds_
