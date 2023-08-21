@@ -10,9 +10,9 @@ Pour toute réalisation dans le [réel](https://youtu.be/56OfzHnkH6g), :wolf:**L
 
 ##
 **Ordre d'Importance:**  
-0. Kolinka Alexendre (boris?) mano 2 mano.
-1. :skull:**[Renaud HERICORD](https://www.facebook.com/renol7)** (rejeton de **Jacqueline HERICORD** de Nice, anciennement Conseillère générale UMP des [Alpes-Maritimes](https://www.departement06.fr/documents/A-votre-service/Solidarite-Social/enfance/cg06-relais_journal-relais8.pdf):skull:
-2. :skull::poop:Greg (le pote de **[Renaud HERICORD](https://www.facebook.com/renol7)**):poop::skull:
+1. Kolinka Alexandre (boris?) mano 2 mano.
+2. :skull:**[Renaud HERICORD](https://www.facebook.com/renol7)** (rejeton de **Jacqueline HERICORD** de Nice, anciennement Conseillère générale UMP des [Alpes-Maritimes](https://www.departement06.fr/documents/A-votre-service/Solidarite-Social/enfance/cg06-relais_journal-relais8.pdf):skull:
+3. :skull::poop:Greg (le pote de **[Renaud HERICORD](https://www.facebook.com/renol7)**):poop::skull:
 
 ##
 Plus le temps passe, plus Beysson s'en cogne de vos cervelles fondues. Je ne fais que passer et mon but n'est que de me barré de ce pays de Merde que vous êtes ;)
