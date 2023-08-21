@@ -17,3 +17,6 @@ Pour toute réalisation dans le [réel](https://youtu.be/56OfzHnkH6g), :wolf:**L
 Plus le temps passe, plus Beysson s'en cogne de vos cervelles fondues. Je ne fais que passer et mon but n'est que de me barré de ce pays de Merde que vous êtes ;)
 
 p.s.: :skunk::skunk:[**Lien Utile**](https://www.departement06.fr/documents/A-votre-service/Solidarite-Social/enfance/cg06-relais_journal-relais8.pdf):skunk::skunk:
+
+##
+[![Viol drawio](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/a4aead12-9bec-4e96-a5c8-0dfea87cc1ad)](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/SECURITY#psych%C3%A9-de-toa-paula-etou-de-moa-loran)
