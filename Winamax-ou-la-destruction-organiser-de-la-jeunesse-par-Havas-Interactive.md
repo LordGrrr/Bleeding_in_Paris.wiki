@@ -1,3 +1,5 @@
+**Draft Page**  
+** En construction**
 _"Mais qui a vraiment créé [le site de paris sportifs Winamax](https://www.clubpronostics.com/bookmakers/winamax) ? Quel était le rôle exact de Patrick Bruel dans le développement de cette société ? Qui sont ces mystérieux “cadres de la société Havas Interactive” présents au commencement de Winamax.com ? Autant de questions pour lesquels il est difficile de trouver des réponses, et ce, malgré la profusion des docteurs es “histoire des paris sportifs”."_ [link](https://www.clubpronostics.com/les-fondateurs-de-winamax/)  
 
 ## [Les grandes dates de l'histoire de Winamax](https://www.clubpronostics.com/bookmakers/winamax)
