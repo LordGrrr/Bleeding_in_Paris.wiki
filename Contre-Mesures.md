@@ -16,7 +16,7 @@ To do:
 
 ### Je cherche une cohérence et non une Vérité.
 Sinon, ca va? Et si oui, ca ne va pas?
-### Au dessus de la Justice il n'y a que la Barbarie.
+### Au dessus de la Justice il n'y a que la Barbarie, alias de la sauvagerie organisée.
 ### Il n'y a rien à gagner et tout à perdre.
 ### Macron à un problème de physiologie lié au faite de s'être développer trop longtemps dans [son Cul](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/Contre-Mesures#a-force-de-prendre-les-autres-pour-des-cons-on-en-oubli-que-lon-lest-soi-m%C3%AAme).
 [Pet Scan](https://www.american-hospital.org/examen/petscan).
