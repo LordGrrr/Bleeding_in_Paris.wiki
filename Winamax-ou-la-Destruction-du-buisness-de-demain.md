@@ -7,7 +7,7 @@ Il se mimétise au milieu des interactions humaine et donc social. Propose des p
 ![affichage](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/772f0870-d507-417b-b36a-5dadde418bf3)  
 Le **fil rouge** est un fil uni-personnel. Il représente la barrière de Sang entre la mère et l'enfant. Le système sanguin d'un mamifère lui est unicitaire.    
 
-Ici sur cette affiche, on observe clairement une équipe de jeune actif dans un "escape-game" getant une pelotte de laine rouge pour l'ensemble du collectif essayant de naviguer dans un égout. Le **fil rouge** n'est clairement pas le leur et donc inévitablement celui du **loup** aguicheur.
+Ici sur cette affiche, on observe clairement une équipe de jeune actif dans un "escape-game" getant une pelotte de laine rouge pour l'ensemble du collectif essayant de naviguer dans un égout. Le **fil rouge** n'est clairement pas le leur et donc inévitablement celui du **loup** aguicheur.  
 Au passage, le graphisme est chouette.
 
 ## La destruction organiser de la jeunesse par Havas Interactive alias Havas et le _Social Design_
