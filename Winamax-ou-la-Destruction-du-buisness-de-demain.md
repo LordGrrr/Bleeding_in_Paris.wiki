@@ -32,6 +32,12 @@ _"Mais qui a vraiment créé [le site de paris sportifs Winamax](https://www.clu
 ## La dictature Macronnienne
 ![autorité de controle](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/ffdf4be7-b714-4182-9f02-a08ae21361af)
 
+Pour bien comprendre la communication du Gouvernement à travers les glyphes de la langue française, il est important de décrire le cheminement conscient des mots dans l'esprit de chacun.  
+
+Exemple pour Mr Macron Emmanuel:  
+"**Je** démissionne et **je** ferme ma gueule."  
+![anj](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b45a5ce6-8a96-43a3-b07a-ca8e0bf06c7d)
+
 
 ## Des mots MAGIQUES au "Foutage de Gueule" littéral
 Il est vrai que le mot **Éthique** est écrit mais est-il vrai que cela soit Éthique?  
