@@ -2,8 +2,8 @@
 **En construction**  
 ##
 ## L'animal non-humain ne prend pas en compte la conscience de l'autre
-Il se mimétise au milieu des interactions humaine et donc social. Propose des psycho-réponses instantanés approprier et ne se soucis en rien de l'impact autant que des conséquences sur autrui.
-** L'animal non-humain est doté d'un bug, il ne mémorise pas son propre comportement.**
+Il se mimétise au milieu des interactions humaine et donc social. Propose des psycho-réponses instantanés approprier et ne se soucis en rien de l'impact autant que des conséquences sur autrui.  
+**L'animal non-humain est doté d'un bug, il ne mémorise pas son propre comportement.**
 
 ![affichage](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/772f0870-d507-417b-b36a-5dadde418bf3)  
 Le **fil rouge** est un fil uni-personnel. Il représente la barrière de Sang entre la mère et l'enfant. Le système sanguin d'un mamifère lui est unicitaire.    
