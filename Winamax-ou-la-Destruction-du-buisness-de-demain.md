@@ -46,5 +46,7 @@ Il est vrai que le mot **Éthique** est écrit mais est-il vrai que cela soit É
 ## Un Spirit d'équipe dans l'affichage pour des jeux en ligne Mono-utilisateur sans aucun but ni cheminement.  
 
 Un graphisme **Manga et Gaming** pour attirer **les plus jeunes** à suivre un fil rouge vide de sens les menants dans **la gueule du loup.**  
+Une communication orienter explicitement vers les plus jeunes.  
+
 ![graphisme_spirit](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/68fc67d6-f6af-4be7-91ef-d053d45445ff)  
 ![winamax(1)](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/9b6eb589-7982-42f3-869d-2f96dad263e8)
