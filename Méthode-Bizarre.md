@@ -25,4 +25,6 @@ Set-Director: FB
 ### Tokyo Hit
 [![digiFB](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/dfef0b08-ba02-4629-a4f6-f7a1a5d18c5a)](https://www.facebook.com/lbeysson)
 
-[![japon](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/79185edd-ecca-4cdf-bd37-428cd0c54a0d)](https://fb.watch/mBuBvCm0EP/)
+[![japon](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/79185edd-ecca-4cdf-bd37-428cd0c54a0d)](https://fb.watch/mBuBvCm0EP/)  
+
+[https://blowfactory.com/project/japon/ **???**](https://blowfactory.com/project/japon/) 
