@@ -3,7 +3,7 @@
 ```ruby
 Commander-SS: EM  
 Transfert-Unit: AK  
-Seeker: D? (de Havas)
+Seeker: D? (ancien de E.T.C. et de Havas)
 Set-Director: FB  
 ```
 
