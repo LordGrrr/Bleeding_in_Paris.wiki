@@ -4,7 +4,7 @@
 Commander-SS: EM  
 Transfert-Unit: AK  
 Seeker: D? (ancien de E.T.C. et de Havas)
-Set-Director: FB  
+Set-Director: FB (sous-directeur d'Havas) 
 ```
 
 ##
