@@ -1,4 +1,13 @@
-## Physiologie avant psychologie.
+## Physiologie avant Psychologie
+```
+               Cosmos
+                 │○│
+Physiologie ── Psyché ── Psychologie 
+                 │○│
+              L'Humain
+                 │○│
+              Le Vivant
+```
 ### La vérité des uns sur la Vie des autres devenant un véritable problème social, la Méthode Bizarre ce veut non-psychologique.
 
 # No_Name
