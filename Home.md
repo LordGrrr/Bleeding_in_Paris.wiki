@@ -1,7 +1,5 @@
 Welcome to the Bleeding_in_Paris wiki!
   
-***Under CONSTRUCTION!***
-
 ## Avant-Propos
 [Jump](https://github.com/LordGrrr/Bleeding_in_Paris/wiki#urbanisme)
 
