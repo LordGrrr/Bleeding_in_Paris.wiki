@@ -3,7 +3,7 @@
 
 **L'animal non-humain est doté d'un bug, il ne mémorise pas son propre comportement.**
 
-Il se mimétise au milieu des interactions humaine et donc social. Propose des psycho-réponses instantanés approprier et ne se soucis en rien de l'impact autant que des conséquences sur autrui.  
+Il se mimétise au milieu des interactions humaine et donc social. Propose des psycho-réponses instantanés appropriées et ne se soucis en rien de l'impact autant que des conséquences sur autrui.  
 
 
 ![affichage](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/772f0870-d507-417b-b36a-5dadde418bf3)  
