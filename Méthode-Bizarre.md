@@ -11,12 +11,17 @@
                 <La Matière>
 ```
 
+## Psychologie Sauvage où le début de la Sauvagerie Organisé
+La psychologie est un **inter** pour thérapeute. Elle est là pour aider ceux qui veulent aider avec les sens en présence.  
+  
+L'**Interprétation** avec absence de vérification où tout simplement avec impossibilité de vérifier, n'engendre qu'un climat délétère et emmène l'altérité dans le négatif.
+
+**La vérité des uns sur la Vie des autres devenant un véritable problème social, la Méthode Bizarre ce veut non-psychologique.**
+
 ## L'opposé de l' Amour
 **Le Dégoût** 
-
-### La vérité des uns sur la Vie des autres devenant un véritable problème social, la Méthode Bizarre ce veut non-psychologique.
-
-
+##
+##
 # No_Name
 [![Transfert psychique](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/2c72d3a9-9d47-44b6-bbc1-fb50b414fff8)](https://drive.google.com/file/d/17LhPZX2cZXfIFSzdfnznTHP88_A17IEK/view?usp=drive_link)
 ```ruby
