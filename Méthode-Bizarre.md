@@ -33,7 +33,6 @@ Seeker: D? (ancien de E.T.C. et de Havas)
 Set-Director: FB (sous-directeur d'Havas) 
 ```
 
-##
 ## Drôle de Config
 ![Drôle de Config (2)](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b36cc30a-ce5c-46a6-93b3-6ec6976c083c)
 
