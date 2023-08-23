@@ -14,13 +14,13 @@ Director-Set: FB
 ![passeport](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/f666ae32-764a-4c4b-aada-e7ebef182fff)
 
 ## Nuit Blanche
-### Fundation EDF Paris
+### Fundation EDF Paris (2016-2017?)
 [![Nuit_Blanche_a](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/17b8862b-00f3-46f7-9fc2-b0519635b61d)
 ![Nuit_Blanche_b](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/1d367d8d-7071-4d15-828a-dab4b8f7ad31)
 ![Nuit_Blanche_c](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/51965e25-8040-4cc9-ae3c-faaaffd35495)
 ![Nuit_Blanche_4](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/4189ac88-bae8-4f8d-9deb-db48343f02fa)](https://blowfactory.com/project/nuit-blanche/)
 
-## Maison du Japon
+## Maison du Japon (2017)
 ### Tokyo Hit
 [![digiFB](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/dfef0b08-ba02-4629-a4f6-f7a1a5d18c5a)](https://www.facebook.com/lbeysson)
 
