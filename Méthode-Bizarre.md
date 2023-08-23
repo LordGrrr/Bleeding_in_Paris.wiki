@@ -1,3 +1,21 @@
 # No_Name
 [![Transfert psychique](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/2c72d3a9-9d47-44b6-bbc1-fb50b414fff8)](https://drive.google.com/file/d/17LhPZX2cZXfIFSzdfnznTHP88_A17IEK/view?usp=drive_link)
+##
+# Blowfactory Dot Com with LordGrrr
 
+![01PG](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/110af903-4544-4a1c-80ee-98ced5ff7b52)
+  
+![passeport](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/f666ae32-764a-4c4b-aada-e7ebef182fff)
+
+## Nuit Blanche
+### Fundation EDF Paris
+[![Nuit_Blanche_a](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/17b8862b-00f3-46f7-9fc2-b0519635b61d)
+![Nuit_Blanche_b](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/1d367d8d-7071-4d15-828a-dab4b8f7ad31)
+![Nuit_Blanche_c](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/51965e25-8040-4cc9-ae3c-faaaffd35495)
+![Nuit_Blanche_4](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/4189ac88-bae8-4f8d-9deb-db48343f02fa)](https://blowfactory.com/project/nuit-blanche/)
+
+## Maison du Japon
+### Tokyo Hit
+[![digiFB](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/dfef0b08-ba02-4629-a4f6-f7a1a5d18c5a)](https://www.facebook.com/lbeysson)
+
+[![japon](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/79185edd-ecca-4cdf-bd37-428cd0c54a0d)](https://fb.watch/mBuBvCm0EP/)
