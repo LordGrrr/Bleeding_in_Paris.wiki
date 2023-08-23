@@ -1,6 +1,4 @@
-**Draft Page**  
-**En construction**  
-##
+
 ## L'animal non-humain ne prend pas en compte la conscience de l'autre
 
 **L'animal non-humain est doté d'un bug, il ne mémorise pas son propre comportement.**
