@@ -4,6 +4,7 @@
 **L'animal non-humain est doté d'un bug, il ne mémorise pas son propre comportement.**
 
 Il se mimétise au milieu des interactions humaine et donc social. Propose des psycho-réponses instantanés appropriées et ne se soucis en rien de l'impact autant que des conséquences sur autrui.  
+  
 Se devant de se mémoriser ces erreurs et fautes, l'animal non-humain ne peut retenir, et donc mémoriser, ses propres réactions face au autres. Rapidement, la seule réaction devient **autoritaire**.
 
 ![affichage](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/772f0870-d507-417b-b36a-5dadde418bf3)  
