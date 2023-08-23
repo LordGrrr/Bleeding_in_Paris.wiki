@@ -8,6 +8,12 @@ Set-Director: FB
 ```
 
 ##
+## Drôle de Config
+![Drôle de Config (1)](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e41cc064-3de7-4261-abb9-7c7b0154ab3b)
+
+
+##
+##
 # Blowfactory Dot Com with LordGrrr
 
 ![01PG](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/110af903-4544-4a1c-80ee-98ced5ff7b52)
