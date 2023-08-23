@@ -9,7 +9,8 @@ Set-Director: FB (sous-directeur d'Havas)
 
 ##
 ## Drôle de Config
-![Drôle de Config (1)](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e41cc064-3de7-4261-abb9-7c7b0154ab3b)
+![Drôle de Config (2)](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b36cc30a-ce5c-46a6-93b3-6ec6976c083c)
+
 
 
 ##
