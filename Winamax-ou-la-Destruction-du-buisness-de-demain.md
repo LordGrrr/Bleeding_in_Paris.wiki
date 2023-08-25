@@ -49,7 +49,7 @@ Il est vrai que le mot **Éthique** est écrit mais est-il vrai que cela soit É
 ## Merci Président DuCon
 * Perte d'argent.
 * Conflit Familiaux.
-* Addiction.
+* [Addiction](https://github.com/LordGrrr/Bleeding_in_Paris/wiki#chem-sex-h%C3%A9t%C3%A9ro).
 
 ![mentione légales](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/7cb01fbd-00b3-49e2-a125-87a1b6a1e2a8)  
 
