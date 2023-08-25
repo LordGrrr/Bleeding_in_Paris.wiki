@@ -19,6 +19,8 @@ altérité positive/négative
 * j'imagine que j'imagine
 
 Celui qui lit ça est un con (_sous-entendu, à commencer par celui qui l'a écrit_).  
+  
+Jean de la Fontaine en mode Auteur. 
 
 ### Deux étapes qui n'en font qu'une
 {1}(instant) {+}(suivi) **d'**{1}(autre instant) {=}(résultant) **en** {1}(seule chose)
@@ -30,6 +32,8 @@ Sur deux personnes, au moins une est autre que soi.
 * réponse de madame: " Je pense que vous êtes chiant monsieur."
 
 * J'imagine que vous imaginez que je et pas toi.
+
+Jean de la Fontaine lu par un... lecteur.
 
 ## L'articulation verbale, la notion de Transitif et de non-Transitif
 
