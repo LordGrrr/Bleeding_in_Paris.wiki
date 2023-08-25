@@ -26,7 +26,7 @@ La France est devenu un pays de lâches, d'avortons et de vaniteux. Bref le berc
 * 2009 : le quatuor Bruel - Simoncini - Schaming - Roos et leur société Table 14 se porte candidate pour une licence ARJEL
 * **2010**: Winamax.fr obtient un agrément de l’Autorité de régulation des jeux en ligne **([ARJEL](https://anj.fr/))** pour la catégorie “jeux de cercle” (N°003-PO-2010-06-05)**
 * 2014 : Winamax débarque sur le marché des paris sportifs avec un nouvel agrément **[ARJEL](https://anj.fr/)** (N°003-PS-2014-05-14)
-* **2018 : Winamax s’implante sur le marché espagnol et revendique une part de marché de 21% sur le marché français des paris sportifs**
+* **2018 : Winamax s’implante sur le marché espagnol et revendique une part de marché de 21% sur le marché français des paris sportifs**  
 ![Gouvernement](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/8b6e4c39-2865-4ac2-a343-e4953a4fa2c7)
 
 ##
