@@ -6,7 +6,8 @@ Alfred Korzybski
 https://en.wikipedia.org/wiki/Alfred_Korzybski   
 
 
-![laborit_tableau](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/d1241217-7ee6-4c92-b7ce-cf87eee3404f)   
+![laborit_tableau](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/d1241217-7ee6-4c92-b7ce-cf87eee3404f)  
+[Pour être bien dans sa peau et dans sa tête - Discussion autour d'un repas avec Henri Laborit](https://youtu.be/TqsmoujwFzI?si=OqYmPb6XE1dQ07vA)
 Professeur Henri Laborit  
 # Questionnement social exempt d'eugénisme
 ##  Environnement
