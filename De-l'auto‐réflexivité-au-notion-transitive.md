@@ -1,0 +1,35 @@
+**Draft Page**
+
+![alfred Korzybski](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/3843eb72-247c-4eea-93f6-b84240c750f0)  
+
+Alfred Korzybski  
+https://en.wikipedia.org/wiki/Alfred_Korzybski   
+
+Professeur Henri Laborit  
+![laborit_tableau](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/d1241217-7ee6-4c92-b7ce-cf87eee3404f)   
+
+# Questionnement social exempt d'eugénisme
+##  Environnement
+altérité positive/négative
+
+
+
+## L'Auto-Réflexivité
+* Je pense que je pense
+* j'imagine que j'imagine
+
+Celui qui lit ça est un con (_sous-entendu, à commencer par celui qui l'a écrit_).  
+
+### Deux étapes qui n'en font qu'une
+{1}(instant) {+}(suivi) **d'**{1}(autre instant) {=}(résultant) **en** {1}(seule chose)
+
+## la notion de Transitif
+Sur deux personnes, au moins une est autre que soi.
+
+* monsieur à madame: "Je pense que vous pensez qu'il pense que nous pensons que vous pensez qu'elles pensent.
+* réponse de madame: " Je pense que vous êtes chiant monsieur."
+
+* J'imagine que vous imaginez que je et pas toi.
+
+## L'articulation verbale, la notion de Transitif et de non-Transitif
+
