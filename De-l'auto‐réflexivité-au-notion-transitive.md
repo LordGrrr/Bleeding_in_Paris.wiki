@@ -5,9 +5,9 @@
 Alfred Korzybski  
 https://en.wikipedia.org/wiki/Alfred_Korzybski   
 
-Professeur Henri Laborit  
-![laborit_tableau](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/d1241217-7ee6-4c92-b7ce-cf87eee3404f)   
 
+![laborit_tableau](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/d1241217-7ee6-4c92-b7ce-cf87eee3404f)   
+Professeur Henri Laborit  
 # Questionnement social exempt d'eugénisme
 ##  Environnement
 altérité positive/négative
