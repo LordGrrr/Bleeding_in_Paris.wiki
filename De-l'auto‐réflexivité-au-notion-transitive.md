@@ -24,7 +24,7 @@ Celui qui lit ça est un con (_sous-entendu, à commencer par celui qui l'a écr
 
 
 ### Deux étapes qui n'en font qu'une
-{1}(instant) {+}(suivi) **d'**{1}(autre instant) {=}(résultante) **en** {1}(seule chose)
+{1}(instant) {+}(suivi) **d'**{1}(autre instant) {=}(résultante) {1}(seule chose)
 
 ## la notion de Transitif
 > Jean de la Fontaine lu par un... lecteur.
