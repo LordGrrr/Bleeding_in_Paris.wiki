@@ -35,7 +35,5 @@ Sur deux personnes, au moins une est autre que soi.
 
 * J'imagine que vous imaginez que je et pas toi.
 
-
-
 ## L'articulation verbale, la notion de Transitif et de non-Transitif
 
