@@ -1,5 +1,5 @@
 **Draft Page**
-#  De l'auto‐réflexivité au notion transitive
+#  De l'Auto‐Réflexivité aux notions Transitives
 ![alfred Korzybski](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/3843eb72-247c-4eea-93f6-b84240c750f0)  
 
 Alfred Korzybski  
