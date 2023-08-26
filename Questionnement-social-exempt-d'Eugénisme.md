@@ -58,3 +58,5 @@ Sur deux personnes, au moins une est autre que soi.
 * **A:** _"J'en ai plus que marre de la race des Connards!"_
 * **B:** _"Dit-donc toi, tu veux te battre?"_
 * **A:** _"Pourquoi, vous en faite parti?"_
+* **B:** _"..."_
+* **A** _"Sinon, vous saurez que la porte de **l'espèce Humaine** est grande ouverte."_
