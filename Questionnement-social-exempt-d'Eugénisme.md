@@ -17,7 +17,7 @@ Discussion autour d'un repas avec Henri Laborit](https://youtu.be/TqsmoujwFzI?si
 
 L'**altérité** est un concept utilisé dans de nombreuses disciplines comme la philosophie, [~~l'anthropologie~~], l'ethnologie et la géographie. Selon Angelo Turco, mais aussi suivant le dictionnaire de Lévy et Lussault, l'altérité est :
 
-« la caractéristique de ce qui est autre, de ce qui est extérieur à un « soi » à une réalité de référence : individu, et par extension groupe, société, chose et lieu[1](https://fr.wikipedia.org/wiki/Alt%C3%A9rit%C3%A9#cite_note-1),[2](https://fr.wikipedia.org/wiki/Alt%C3%A9rit%C3%A9#cite_note-L%C3%A9vy_et_Lussault_p58-59-2). (Elle) s'impose à partir de l'expérience (et elle est) la condition de l'autre au regard de soi[3](https://fr.wikipedia.org/wiki/Alt%C3%A9rit%C3%A9#cite_note-3). ». [link](https://fr.wikipedia.org/wiki/Alt%C3%A9rit%C3%A9)
+« la caractéristique de ce qui est autre, de ce qui est extérieur à un « soi » à une réalité de référence : individu, et par extension groupe, société, chose et lieu. (Elle) s'impose à partir de l'expérience (et elle est) la condition de l'autre au regard de soi ». [link](https://fr.wikipedia.org/wiki/Alt%C3%A9rit%C3%A9)
 
 
 
