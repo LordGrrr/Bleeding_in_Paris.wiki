@@ -8,7 +8,8 @@ https://en.wikipedia.org/wiki/Alfred_Korzybski
 
 ![laborit_tableau](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/d1241217-7ee6-4c92-b7ce-cf87eee3404f)  
 Professeur Henri Laborit  
-[Pour être bien dans sa peau et dans sa tête - Discussion autour d'un repas avec Henri Laborit](https://youtu.be/TqsmoujwFzI?si=OqYmPb6XE1dQ07vA)
+["_Pour être bien dans sa peau et dans sa tête._"   
+Discussion autour d'un repas avec Henri Laborit](https://youtu.be/TqsmoujwFzI?si=OqYmPb6XE1dQ07vA)
 
 # Questionnement social exempt d'eugénisme
 ##  Environnement
@@ -21,12 +22,14 @@ altérité positive/négative
 * Je pense que je pense
 * j'imagine que j'imagine
 
-Celui qui lit ça est un con (_sous-entendu, à commencer par celui qui l'a écrit_).  
+ 
   
-
 
 ### Deux étapes qui n'en font qu'une
 {1}(instant) {+}(suivi) **d'**{1}(autre instant) {=}(résultante) {1}(seule chose)
+
+## Inter-Zone
+Celui qui lit ça est un con (_sous-entendu, à commencer par celui qui l'a écrit_). 
 
 ## la notion de Transitif
 > Jean de la Fontaine lu par un... lecteur.
