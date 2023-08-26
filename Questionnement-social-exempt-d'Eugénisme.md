@@ -60,4 +60,4 @@ Sur deux personnes, au moins une est autre que soi.
 
 ##
 ##
-_Love 2 Paula & Fede_ ;)
+_Love 2 Paula & Fede_ :two_hearts:
