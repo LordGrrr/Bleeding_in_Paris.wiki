@@ -43,7 +43,7 @@ Jean de la Fontaine](https://fr.wikipedia.org/wiki/Jean_de_La_Fontaine)
 ```
 ## Inter-Zone
 **Celui qui lit ça est un con.**
-> (_sous-entendu, à commencer par celui qui l'a écrit_)
+> sous-entendu, à commencer par celui qui l'a écrit.
 
 ## La notion de Transitif
 > Jean de la Fontaine lu par un... lecteur.
