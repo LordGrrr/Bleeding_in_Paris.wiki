@@ -13,13 +13,17 @@ Discussion autour d'un repas avec Henri Laborit](https://youtu.be/TqsmoujwFzI?si
 
 
 
-##  Environnement
+##  Environnement & Climat
 **Altérité positive/négative**
 
-L'**altérité** est un concept utilisé dans de nombreuses disciplines comme la philosophie, ~~l'anthropologie~~, l'ethnologie et la géographie.  
+L'**altérité** est un concept utilisé dans de nombreuses disciplines comme la **philosophie**, ~~l'anthropologie~~, **l'ethnologie** et la **géographie**.  
 Selon Angelo Turco, mais aussi suivant le dictionnaire de Lévy et Lussault, l'altérité est :  
 _« la caractéristique de ce qui est autre, de ce qui est extérieur à un « soi » à une réalité de référence : individu, et par extension groupe, société, chose et lieu. (Elle) s'impose à partir de l'expérience (et elle est) la condition de l'autre au regard de soi »._ [link](https://fr.wikipedia.org/wiki/Alt%C3%A9rit%C3%A9)
 
+```ruby
+Altérité ++ => Bienveillance
+Altérité -- => Délétère 
+```
 ## Avant-propos
 [![Jean_de_La_Fontaine](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/1bdc70e3-8a16-46b4-8741-c42ad84f404a)  
 Jean de la Fontaine](https://fr.wikipedia.org/wiki/Jean_de_La_Fontaine)  
