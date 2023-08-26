@@ -1,5 +1,5 @@
 **Draft Page**
-
+# Questionnement social exempt d'eugénisme 
 ![alfred Korzybski](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/3843eb72-247c-4eea-93f6-b84240c750f0)  
 
 Alfred Korzybski  
@@ -11,7 +11,7 @@ Professeur Henri Laborit
 ["_Pour être bien dans sa peau et dans sa tête._"   
 Discussion autour d'un repas avec Henri Laborit](https://youtu.be/TqsmoujwFzI?si=OqYmPb6XE1dQ07vA)
 
-# Questionnement social exempt d'eugénisme
+
 ##  Environnement
 altérité positive/négative
 
