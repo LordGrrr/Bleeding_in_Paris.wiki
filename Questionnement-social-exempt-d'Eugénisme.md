@@ -31,8 +31,8 @@ Jean de la Fontaine](https://fr.wikipedia.org/wiki/Jean_de_La_Fontaine)
 
 ## L'Auto-Réflexivité
 > Jean de la Fontaine en mode Auteur. 
-* Je pense que je pense
-* j'imagine que j'imagine
+* _"Je pense que je pense."_
+* _"j'imagine que j'imagine."_
 
  
   
@@ -52,7 +52,7 @@ Sur deux personnes, au moins une est autre que soi.
 * **monsieur à madame**: _"Je pense que vous pensez qu'il pense que nous pensons que vous pensez qu'elles pensent."_
 * * **réponse de madame**: _"Je pense que vous êtes chiant monsieur."_
   
-* **J'imagine que vous imaginez que je et pas toi.**
+* **_"J'imagine que vous imaginez que je et pas toi."_**
 
 ## L'articulation verbale, la notion de Transitif et de non-Transitif
 
