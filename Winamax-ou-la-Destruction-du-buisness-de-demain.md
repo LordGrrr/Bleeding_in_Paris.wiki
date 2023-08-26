@@ -41,7 +41,7 @@ Exemple pour Mr Macron Emmanuel:
 "**Je** démissionne et **je** ferme ma gueule."  
 ![anj](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b45a5ce6-8a96-43a3-b07a-ca8e0bf06c7d)
 
-** On nous fait lire ce que l'on doit penser.**
+**On nous fait lire ce que l'on doit penser.**
 ## Des mots MAGIQUES au "Foutage de Gueule" littéral
 Il est vrai que le mot **Éthique** est écrit mais est-il vrai que cela soit Éthique?  
 ![winamax ethique](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/818fd9e4-3c84-43f6-b881-c521fb7b7d0b)  
