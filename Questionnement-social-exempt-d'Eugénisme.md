@@ -35,7 +35,7 @@ _« la caractéristique de ce qui est autre, de ce qui est extérieur à un « s
 ## Inter-Zone
 Celui qui lit ça est un con (_sous-entendu, à commencer par celui qui l'a écrit_). 
 
-## la notion de Transitif
+## La notion de Transitif
 > Jean de la Fontaine lu par un... lecteur.
 Sur deux personnes, au moins une est autre que soi.
 
