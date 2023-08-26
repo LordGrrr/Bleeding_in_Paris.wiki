@@ -42,7 +42,8 @@ Jean de la Fontaine](https://fr.wikipedia.org/wiki/Jean_de_La_Fontaine)
 {1}(instant) {+}(suivi) ~d'~ {1}(autre instant) {=}(résultante) {1}(seule chose)
 ```
 ## Inter-Zone
-Celui qui lit ça est un con (_sous-entendu, à commencer par celui qui l'a écrit_). 
+**Celui qui lit ça est un con.**
+> (_sous-entendu, à commencer par celui qui l'a écrit_)
 
 ## La notion de Transitif
 > Jean de la Fontaine lu par un... lecteur.
