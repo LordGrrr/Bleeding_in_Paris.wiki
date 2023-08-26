@@ -15,7 +15,7 @@ Discussion autour d'un repas avec Henri Laborit](https://youtu.be/TqsmoujwFzI?si
 ##  Environnement
 **Altérité positive/négative**
 
-L'**altérité** est un concept utilisé dans de nombreuses disciplines comme la philosophie, [~~l'anthropologie~~], l'ethnologie et la géographie. Selon Angelo Turco, mais aussi suivant le dictionnaire de Lévy et Lussault, l'altérité est :
+L'**altérité** est un concept utilisé dans de nombreuses disciplines comme la philosophie, ~~l'anthropologie~~, l'ethnologie et la géographie. Selon Angelo Turco, mais aussi suivant le dictionnaire de Lévy et Lussault, l'altérité est :
 
 « la caractéristique de ce qui est autre, de ce qui est extérieur à un « soi » à une réalité de référence : individu, et par extension groupe, société, chose et lieu. (Elle) s'impose à partir de l'expérience (et elle est) la condition de l'autre au regard de soi ». [link](https://fr.wikipedia.org/wiki/Alt%C3%A9rit%C3%A9)
 
