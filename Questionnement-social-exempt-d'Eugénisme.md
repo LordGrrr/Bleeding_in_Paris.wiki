@@ -51,8 +51,8 @@ Sur deux personnes, au moins une est autre que soi.
 
 * **monsieur à madame**: _"Je pense que vous pensez qu'il pense que nous pensons que vous pensez qu'elles pensent."_
 * * **réponse de madame**: _"Je pense que vous êtes chiant monsieur."_
-
-* J'imagine que vous imaginez que je et pas toi.
+  
+* **J'imagine que vous imaginez que je et pas toi.**
 
 ## L'articulation verbale, la notion de Transitif et de non-Transitif
 
