@@ -55,4 +55,6 @@ Sur deux personnes, au moins une est autre que soi.
 * **_"J'imagine que vous imaginez que je et pas toi."_**
 
 ## L'articulation verbale, la notion de Transitif et de non-Transitif
-
+* **A:** _"J'en ai plus que marre de la race des Connards!"_
+* **B:** _"Dit-donc toi, tu veux te battre?"_
+* **A:** _"Pourquoi, vous en faite parti?"_
