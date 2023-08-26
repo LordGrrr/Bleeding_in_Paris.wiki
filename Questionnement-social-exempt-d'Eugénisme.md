@@ -13,7 +13,7 @@ Discussion autour d'un repas avec Henri Laborit](https://youtu.be/TqsmoujwFzI?si
 
 
 ##  Environnement
-Altérité positive/négative
+**Altérité positive/négative**
 
 L'**altérité** est un concept utilisé dans de nombreuses disciplines comme la [philosophie](https://fr.wikipedia.org/wiki/Philosophie), [~~l'anthropologie~~](https://fr.wikipedia.org/wiki/Anthropologie), l'[ethnologie](https://fr.wikipedia.org/wiki/Ethnologie) et la [géographie](https://fr.wikipedia.org/wiki/G%C3%A9ographie). Selon Angelo Turco, mais aussi suivant le dictionnaire de Lévy et Lussault, l'altérité est :
 
