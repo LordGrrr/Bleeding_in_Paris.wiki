@@ -35,7 +35,7 @@ Jean de la Fontaine](https://fr.wikipedia.org/wiki/Jean_de_La_Fontaine)
 
 ### Deux étapes qui n'en font qu'une
 ```ruby
-{1}(instant) {+}(suivi) **d'**{1}(autre instant) {=}(résultante) {1}(seule chose)
+{1}(instant) {+}(suivi) ~d'~ {1}(autre instant) {=}(résultante) {1}(seule chose)
 ```
 ## Inter-Zone
 Celui qui lit ça est un con (_sous-entendu, à commencer par celui qui l'a écrit_). 
@@ -44,8 +44,8 @@ Celui qui lit ça est un con (_sous-entendu, à commencer par celui qui l'a écr
 > Jean de la Fontaine lu par un... lecteur.
 Sur deux personnes, au moins une est autre que soi.
 
-* monsieur à madame: _"Je pense que vous pensez qu'il pense que nous pensons que vous pensez qu'elles pensent."_
-* * réponse de madame: _"Je pense que vous êtes chiant monsieur."_
+* **monsieur à madame**: _"Je pense que vous pensez qu'il pense que nous pensons que vous pensez qu'elles pensent."_
+* * **réponse de madame**: _"Je pense que vous êtes chiant monsieur."_
 
 * J'imagine que vous imaginez que je et pas toi.
 
