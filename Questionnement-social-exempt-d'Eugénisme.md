@@ -21,7 +21,7 @@ Selon Angelo Turco, mais aussi suivant le dictionnaire de Lévy et Lussault, l'a
 _« la caractéristique de ce qui est autre, de ce qui est extérieur à un « soi » à une réalité de référence : individu, et par extension groupe, société, chose et lieu. (Elle) s'impose à partir de l'expérience (et elle est) la condition de l'autre au regard de soi »._ [link](https://fr.wikipedia.org/wiki/Alt%C3%A9rit%C3%A9)
 
 ## Avant-propos
-[![Jean_de_La_Fontaine](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/1bdc70e3-8a16-46b4-8741-c42ad84f404a)
+[![Jean_de_La_Fontaine](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/1bdc70e3-8a16-46b4-8741-c42ad84f404a)  
 Jean de la Fontaine](https://fr.wikipedia.org/wiki/Jean_de_La_Fontaine)  
 
 
@@ -34,8 +34,9 @@ Jean de la Fontaine](https://fr.wikipedia.org/wiki/Jean_de_La_Fontaine)
   
 
 ### Deux étapes qui n'en font qu'une
+```ruby
 {1}(instant) {+}(suivi) **d'**{1}(autre instant) {=}(résultante) {1}(seule chose)
-
+```
 ## Inter-Zone
 Celui qui lit ça est un con (_sous-entendu, à commencer par celui qui l'a écrit_). 
 
