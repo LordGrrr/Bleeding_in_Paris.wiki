@@ -34,9 +34,6 @@ Jean de la Fontaine](https://fr.wikipedia.org/wiki/Jean_de_La_Fontaine)
 * _"Je pense que je pense."_
 * _"j'imagine que j'imagine."_
 
- 
-  
-
 ### Deux étapes qui n'en font qu'une
 ```ruby
 {1}(instant) {+}(suivi) ~d'~ {1}(autre instant) {=}(résultante) {1}(seule chose)
@@ -55,8 +52,13 @@ Sur deux personnes, au moins une est autre que soi.
 * **_"J'imagine que vous imaginez que je et pas toi."_**
 
 ## L'articulation verbale, la notion de Transitif et de non-Transitif
-* **A:** _"J'en ai plus que marre de la race des Connards!"_
+* **A:** _"J'en ai plus que marre de la **`race des Connards`**!"_
 * **B:** _"Dit-donc toi, tu veux te battre?"_
 * **A:** _"Pourquoi, vous en faite parti?"_
 * **B:** _"..."_
-* **A** _"Sinon, vous saurez que la porte de **l'espèce Humaine** est grande ouverte."_
+* **A** _"Sinon, vous saurez que la porte de **`l'espèce Humaine`** est grande ouverte."_
+
+
+##
+##
+Love 2 Paula & Fede ;)
