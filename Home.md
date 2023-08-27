@@ -1,4 +1,5 @@
-Welcome to the Bleeding_in_Paris wiki!
+# Welcome to the Bleeding_in_Paris wiki!
+_It's gonna be bloody!_
   
 ## Avant-Propos
 [Jump](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/Avant-Propos-(2023))
