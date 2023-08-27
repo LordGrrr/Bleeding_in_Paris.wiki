@@ -4,6 +4,10 @@ _It's gonna be bloody!_
 ## Avant-Propos
 [Jump](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/Avant-Propos-(2023))
 
+Je prône une **destruction** de la France Macronienne et Eugéniste. Avec elle, le démontage de la Vème république.  
+**Sauvons ce qu'il reste...**
+
+_**Laurent BEYSSON**_
 ##
 # V ème République
 ## Un système-Central peuplé de [_liberaux_](https://fr.wikipedia.org/wiki/Arts_lib%C3%A9raux)
