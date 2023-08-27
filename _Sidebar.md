@@ -1,6 +1,5 @@
-[Ron Mueck](https://en.wikipedia.org/wiki/Ron_Mueck)
+[Ron Mueck](https://en.wikipedia.org/wiki/Ron_Mueck)  
 ![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e1edba34-2c03-4724-bb16-4765c78f2dd5)  
-![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/46a87bfb-58dc-45e5-9e0f-0f5b14e264bf)  
 ![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/c2e7751b-bea1-491f-953d-238debf205ec)  
 ![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/0875bf2b-9538-4f77-84b5-0570dd3cfaa7)  
 ![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/cf85e561-1872-4bd9-80ba-43b65ae47b8e)  
