@@ -35,7 +35,8 @@ _"Mais qui a vraiment créé [le site de paris sportifs Winamax](https://www.clu
 ## La dictature Macroniène
 
 ### La Macronie prône une paresse intellectuelle amplifié par drogue de synthèse
-Le **_Darwinisme Social_** de la Macronie place les avortons les plus médiocres au postes les plus en vue et bloque l'ensemble de la Société ainsi que ses Services. En résulte une **Désynchronisation** de l'ensemble des services avec comme résultante, une incapacité à lire le présent.
+Le **_Darwinisme Social_** de la Macronie place les avortons les plus médiocres au postes les plus en vue et bloque l'ensemble de la Société ainsi que ses Services. En résulte une **Désynchronisation** de l'ensemble des services avec comme résultante, une incapacité à lire le présent.  
+
 ![autorité de controle](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/ffdf4be7-b714-4182-9f02-a08ae21361af)
 
 Pour bien comprendre la communication du Gouvernement à travers les glyphes de la langue française, il est important de décrire le cheminement conscient des mots dans l'esprit de chacun.  
