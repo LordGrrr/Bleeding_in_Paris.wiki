@@ -32,7 +32,7 @@ D'un point de vue plus global, les garçons, quand à eux, deviennent leur seul 
 [![2b41a-ron-mueck-skulls-antidote](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/ce70c2c0-78cc-4b97-95a3-3df3946f54a7)](https://www.google.com/search?sca_esv=560498928&sxsrf=AB5stBhEglKQFUug8y7kvypgvw3axWotaw:1693147637021&q=ron+mueck&tbm=isch&source=lnms)    
 [**Ron Mueck Google Image**](https://www.google.com/search?sca_esv=560498928&sxsrf=AB5stBhEglKQFUug8y7kvypgvw3axWotaw:1693147637021&q=ron+mueck&tbm=isch&source=lnms)  
   
-Les femmes sont misent en soumission physiologique et deviennent incapable de sélectionner leur partenaire relationnel que cela soit sexuel où simplement relationnel. **Le problème des chemSexeurs Herero ne sont ni plus ni moins que les Hommes eux-mêmes!**  
+Les femmes sont misent en soumission physiologique et deviennent incapable de sélectionner leur partenaire relationnel que cela soit sexuel où simplement relationnel. **Le problème des Chem-sexeurs Herero ne sont ni plus ni moins que les Hommes eux-mêmes!**  
 ### LES FEMMES EN SONT LES VICTIMES DANS LEUR ENSEMBLE.
 
 Une fois ménopausée, elle ne font qu'entretenir l'ambiance de l'Actuelle, motivé par la _Gloriolite_ aigu masculine des eugénistes les plus véloces.  
@@ -43,7 +43,7 @@ Une fois ménopausée, elle ne font qu'entretenir l'ambiance de l'Actuelle, moti
 ### Chem-sex Homo et Trans-Genre
 [![260px-Benczur-narcissus](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/c24e2d94-9d74-4f06-947f-4c9c6370aee1)](https://sk.wikipedia.org/wiki/J%C3%BAlius_Benc%C3%BAr)
   
-Même si les chem-sexers Homos ont développé leur pratique en Arts, le phénomène de vieillissement ne les épargnent pas, avec un facteur aggravant au niveau du **système endocrinien** pour les trans-genres.
+Même si les chem-sexeurs Homos ont développé leur pratique en Arts, le phénomène de vieillissement ne les épargnent pas, avec un facteur aggravant au niveau du **système endocrinien** pour les trans-genres.
 
 **L'homo-sexualité Homme n'est pas la même que l'homo-sexualité féminine**. Chez les primates, l'homo-séxualité mâle à une fonction social. Un Homo-sexuel Homme le sait dès le début de la puberté alors que les Femmes sont attirées dés le début par le sensuel inter genre, le sensuel Humain.
   
