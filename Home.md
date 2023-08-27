@@ -28,6 +28,8 @@ D'un point de vue plus global, les garçons, quand à eux, deviennent leur seul 
 Les femmes sont misent en soumission physiologique et deviennent incapable de sélectionner leur partenaire relationnel que cela soit sexuel où simplement relationnel. **Le problème des chemSexeurs Herero sont ni plus ni moins que le Hommes!**  
 ### LES FEMMES EN SONT LES VICTIMES DANS LEUR ENSEMBLE.
 
+Une fois ménopausée, elle ne font qu'entretenir l'ambiance de l'Actuelle, motivé par la _Gloriolite_ aigu masculine des eugénistes les plus véloces.  
+
 
 
 
