@@ -16,6 +16,7 @@ Depuis le  4 octobre 1958, **soit 12 ans après la libération de Paris** par la
 _**"L'ecstasy purifie l'âme des Femmes et détruit celle des hommes."**_  
 > Conséquence: Madame vie dans les tours de salauds.
 ### Chem-sex Hétéro
+[![260px-Michelangelo_Caravaggio_065](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/69578a4a-f9e1-419f-ae59-23d8900da763)](https://it.wikipedia.org/wiki/Michelangelo_Buonarroti)
 
 Grâce à l'[Ecstasy](https://www.sfmu.org/toxin/DROGUES/MONOGRAP/ECSTASY/ECSTASY0.HTM), les Femmes sont renvoyées à l'état de femelles et deviennent la **[serpillère sexuelle](https://fr.pornhub.com/model/ultrasadslut)** de ces messieurs, comme par exemple madame **[Paula Guastella](https://github.com/LordGrrr/Cube-Kicker)** originaire d'Argentine, avec monsieur **Renaud Hericord**.  
 
@@ -23,10 +24,12 @@ J'affirme, pour l'avoir vécu aux bureau pendant 14 mois, que la famille Hericor
   
 D'un point de vue plus global, les garçons, quand à eux, deviennent leur seul élément référenciel dans leur mode de vie et ne ressentent plus de compassion pour qui ou quoi que ce soit [(cf. **S**alopes **S**adiques Nazis)](https://www.google.com/search?q=ss+nazi&tbm=isch) tellement leur Ego ne se reconnait plus en autrui tel Narcisse ne reconnaissant pas son propre reflet. (De l'Optique à l'Ego et vice et versa).
   
+[![2b41a-ron-mueck-skulls-antidote](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/ce70c2c0-78cc-4b97-95a3-3df3946f54a7)](https://www.google.com/search?sca_esv=560498928&sxsrf=AB5stBhEglKQFUug8y7kvypgvw3axWotaw:1693147637021&q=ron+mueck&tbm=isch&source=lnms)    
+Les femmes sont misent en soumission physiologique et deviennent incapable de sélectionner leur partenaire relationnel que cela soit sexuel où simplement relationnel. **Le problème des chemSexeurs Herero sont ni plus ni moins que le Hommes!**  
+### LES FEMMES EN SONT LES VICTIMES DANS LEUR ENSEMBLE.
 
-Les femmes sont misent en soumission physiologique et deviennent incapable de sélectionner leur partenaire relationnel que cela soit sexuel où simplement relationnel. **Le problème des chemSexeur Herero sont ni plus ni moins que le Hommes!**
 
-[![260px-Michelangelo_Caravaggio_065](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/69578a4a-f9e1-419f-ae59-23d8900da763)](https://it.wikipedia.org/wiki/Michelangelo_Buonarroti)
+
 
 ### Chem-sex Homo et Trans-Genre
 [![260px-Benczur-narcissus](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/c24e2d94-9d74-4f06-947f-4c9c6370aee1)](https://sk.wikipedia.org/wiki/J%C3%BAlius_Benc%C3%BAr)
