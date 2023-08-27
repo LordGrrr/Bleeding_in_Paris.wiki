@@ -7,6 +7,8 @@ _It's gonna be bloody!_
 Je prône une **destruction** de la France Macronienne et Eugéniste. Avec elle, **le démontage de la Vème république**.  
 **Sauvons ce qu'il reste...**
 
+### Car j'accuse Emmanuel Macron d'être un tueur d'enfants.
+
 _**Laurent BEYSSON**_
 ##
 # V ème République
