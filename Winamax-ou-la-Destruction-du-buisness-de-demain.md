@@ -8,7 +8,7 @@ Il se mimétise au milieu des interactions humaine et donc social. Propose des p
 Se devant de mémoriser ses erreurs et ses fautes, l'animal non-humain ne peut retenir, et donc mémoriser, ses propres réactions face au autres. Rapidement, la seule réaction devient **autoritaire**.
 
 ![affichage](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/772f0870-d507-417b-b36a-5dadde418bf3)  
-Le **fil rouge** est un fil uni-personnel. Il représente la barrière de Sang entre la mère et l'enfant. Le système sanguin d'un mamifère lui est unicitaire.    
+Le [**fil rouge** est un fil uni-personnel](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience#par-conscience-fil-rouge). Il représente la barrière de Sang entre la mère et l'enfant. Le système sanguin d'un mamifère lui est unicitaire.    
 
 Ici sur cette affiche, on observe clairement une équipe de jeune actif dans un "escape-game" jetant une pelotte de laine rouge pour l'ensemble du collectif essayant de naviguer dans un égout. Le **fil rouge** n'est clairement pas le leur et donc inévitablement celui du **loup** aguicheur. 
    
