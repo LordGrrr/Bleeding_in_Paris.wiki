@@ -32,9 +32,10 @@ La France est devenu un pays de lâches, d'avortons et de vaniteux. Bref le berc
 ##
 _"Mais qui a vraiment créé [le site de paris sportifs Winamax](https://www.clubpronostics.com/bookmakers/winamax) ? Quel était le rôle exact de Patrick Bruel dans le développement de cette société ? Qui sont ces mystérieux “cadres de la société Havas Interactive” présents au commencement de Winamax.com ? Autant de questions pour lesquels il est difficile de trouver des réponses, et ce, malgré la profusion des docteurs es “histoire des paris sportifs”."_ [link](https://www.clubpronostics.com/les-fondateurs-de-winamax/)  
 
-## La dictature Macronnienne
+## La dictature Macroniène
 
-### La Macronnie prône une paresse intellectuelle amplifié par drogue de synthèse
+### La Macronie prône une paresse intellectuelle amplifié par drogue de synthèse
+Le **_Darwinisme Social_** de la Macronie place les avortons les plus médiocres au postes les plus en vue et bloque l'ensemble de la Société ainsi que ses Services. En résulte une **Désynchronisation** de l'ensemble des services avec comme résultante, une incapacité à lire le présent.
 ![autorité de controle](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/ffdf4be7-b714-4182-9f02-a08ae21361af)
 
 Pour bien comprendre la communication du Gouvernement à travers les glyphes de la langue française, il est important de décrire le cheminement conscient des mots dans l'esprit de chacun.  
