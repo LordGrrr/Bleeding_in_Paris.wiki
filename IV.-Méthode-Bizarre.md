@@ -38,7 +38,7 @@ Set-Director: FB (sous-directeur d'Havas)
 
 ##
 # Blowfactory Dot Com with LordGrrr the Gamer
-## ¿Quieres casarte conmigo? 
+
 ![Madame Guastella](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/449bfbff-6c3c-4dce-ac94-8a2da230f7d0)  
 _Merci Markus_
   
