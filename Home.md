@@ -18,8 +18,8 @@ Depuis le  4 octobre 1958, **soit 12 ans après la libération de Paris** par la
 ## Faut-il protéger les élus?
 **Non**, c'est aux élus de nous protéger POINT.
 # Futur
-### C.à.d. la Jeunesse au Présent
-## Opportunités, les Drogues de Synthèse
+## C.à.d. la Jeunesse au Présent
+### Opportunités, les Drogues de Synthèse
 _**"L'ecstasy purifie l'âme des Femmes et détruit celle des hommes."**_  
 > Conséquence: Madame vie dans les tours de salauds.
 ### Chem-sex Hétéro
