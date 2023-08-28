@@ -11,6 +11,7 @@ Pour toute réalisation dans le [réel](https://youtu.be/56OfzHnkH6g), :wolf:**L
 
 ##
 **Ordre d'Importance:**  
+1. Vincent Coutelin
 1. Kolinka Alexandre (boris?) mano 2 mano.
 2. :skull:**[Renaud HERICORD](https://www.facebook.com/renol7)** (rejeton de **Jacqueline HERICORD** de Nice, anciennement Conseillère générale UMP des [Alpes-Maritimes](https://www.departement06.fr/documents/A-votre-service/Solidarite-Social/enfance/cg06-relais_journal-relais8.pdf):skull:
 3. :skull::poop:Greg (le pote de **[Renaud HERICORD](https://www.facebook.com/renol7)**):poop::skull:
