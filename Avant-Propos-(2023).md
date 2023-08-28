@@ -1,6 +1,7 @@
 Pour toute réalisation dans le [réel](https://youtu.be/56OfzHnkH6g), :wolf:**Laurent BEYSSON**:wolf: doit IMPÉRATIVEMENT être confronté à ses accusateurs.
 
 **Ordre Chronologique:**
+1. Vincent Coutelin
 1. :cursing_face::skull:Boris-Alexandre Kolinka, _de light-sonic (visuel-audio)_:skull::cursing_face:
 2. :skunk::smiling_imp:~~Frédéric Bault, _Sous-Directeur de HavasEvent_~~:smiling_imp::skunk:
 3. :skull:**[Renaud HERICORD](https://www.facebook.com/renol7)** (rejeton de Jacqueline HERICORD de Nice, anciennement Conseillère générale UMP de [Cannes Est](https://www.departement06.fr/documents/A-votre-service/Solidarite-Social/enfance/cg06-relais_journal-relais8.pdf):skull:
