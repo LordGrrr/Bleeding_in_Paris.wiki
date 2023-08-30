@@ -54,3 +54,8 @@ to do
 ## Ron Mueck à la fondation Cartier
 [![cartier](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e227b1ee-3b03-462c-8f1b-5db2764aff79)  
 Expo](https://www.fondationcartier.com/expositions/ron-mueck-2023)
+
+
+## Coming next
+
+AC3 studio, Frédéric Bault, HavasEvent et la mère de ma fille...
