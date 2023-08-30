@@ -37,8 +37,10 @@ Sur ce sujet, la Vérité des uns sur la vie des autres ne donne que l'envie de 
 ## Macronie et confinement 
 Une bombe à retardement: **la jeunesse d'aujourd'hui!**
 
-## Laurent BEYSSON et l'environnement de Madame _Guastelle_ ONZARI
-Personnes, absolument personnes, n'osent se présenter face à moi!
+## Laurent BEYSSON et Madame _Guastelle_ ONZARI
+Dans son environnement Franco-français, personnes, absolument personnes, n'osent se présenter face à moi!
+
+N'est-ce pas monsieur **Boris-Alexandre Kolinka**?
  
 ## Alors, un peu d'Algorithmie: 
 ```ruby
