@@ -6,3 +6,5 @@
 **Et tant d'autres...**
 
 # 10, 20, 30 ans après, les jeunes sont devenus vieux.
+
+Je tiens à rappeler à toutes et à tous, que Madame Paula Guastella **Onzari**, originaire d'[Argentine](https://fr.wikipedia.org/wiki/%C3%89quipe_d%27Argentine_de_football) est arrivé en France après avoir rencontré Renaud Hericord, fils de Jacqueline Hericord (animal politique de la côte d'Azur) et que son passage dans cette famille lui à été FATAL. Elle à dû apprendre et intégrer la Culture Française en un seule mouvement là ou nous y avons Naturellement poussé...
