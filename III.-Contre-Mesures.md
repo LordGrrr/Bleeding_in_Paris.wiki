@@ -40,6 +40,6 @@ Coucou Bleeders.
 Bonne chance pour certains plus que d'autres.
 ### Les 4B-1
 * Bestiale (Propulsé par Nature)
-* non-Bâtard (Absence de mélange)
+* **non-Bâtard (Absence de mélange)**
 * Barbare (Sauvagerie Organisée)
 * Belliqueux (Qui aime la guerre)
