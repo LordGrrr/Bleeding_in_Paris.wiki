@@ -49,3 +49,6 @@ N'est-ce pas monsieur **Vincent Coutelin**?
 ```ruby
 to do
 ```
+
+## Ron Mueck à la fondation Cartier
+[![2be06376472721065d854d5c42b8a685](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/3de5d923-d2d9-452e-8879-56e73138d691)](https://www.fondationcartier.com/expositions/ron-mueck-2023)
