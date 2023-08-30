@@ -39,9 +39,11 @@ Sur ce sujet, la Vérité des uns sur la vie des autres ne donne que l'envie de 
 
 
 ## Laurent BEYSSON et Madame _Guastella_ ONZARI
-Dans son environnement Franco-français, personnes, absolument personnes, n'osent se présenter face à moi!
+Dans son environnement Franco-français, personne, **absolument personne**, n'osent se présenter face à moi!
 
-N'est-ce pas monsieur **Boris-Alexandre Kolinka**?
+N'est-ce pas monsieur **Renaud Hericord**?  
+N'est-ce pas monsieur **Boris-Alexandre Kolinka**?  
+N'est-ce pas monsieur **Vincent Coutelin**?  
  
 # Alors, un peu d'Algorithmie
 ```ruby
