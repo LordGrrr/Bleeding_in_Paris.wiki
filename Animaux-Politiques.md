@@ -3,6 +3,6 @@
   
 « Si à cinquante ans, on n'a pas une Rolex, on a quand même raté sa vie ! » 2006 [link](https://fr.wikipedia.org/wiki/Jacques_S%C3%A9gu%C3%A9la#:~:text=Si%20%C3%A0%20cinquante%20ans%2C%20on%20n'a%20pas%20une%20Rolex%2C%20on%20a%20quand%20m%C3%AAme%20rat%C3%A9%20sa%20vie%20!%20»)
    
-Et tant d'autres...
+**Et tant d'autres...**
 
-# 10, 20 ans après, les jeunes sont devenus vieux.
+# 10, 20, 30 ans après, les jeunes sont devenus vieux.
