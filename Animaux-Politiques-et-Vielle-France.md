@@ -19,7 +19,7 @@ Tel [**Renaud Hericord**](https://www.google.com/search?q=renauld+hericord), dig
 Comme le décrit très bien [**jean-marc Jancovici**](https://jancovici.com/), L'éducation forme les cerveau avec des problèmes bien posés qui n'acceptes qu'une seule solution, là ou le réel se présente à l'inverse.  
  
 # Le monde politique et les éléments de langage
-« responsable mais pas coupable » 1991 [link](https://fr.wikipedia.org/wiki/Georgina_Dufoix#:~:text=Sa%20d%C3%A9claration%20sur%20TF1%2C%20le,par%20une%20formule%20devenue%20c%C3%A9l%C3%A8bre)  
+« Responsable mais pas coupable » 1991 [link](https://fr.wikipedia.org/wiki/Georgina_Dufoix#:~:text=Sa%20d%C3%A9claration%20sur%20TF1%2C%20le,par%20une%20formule%20devenue%20c%C3%A9l%C3%A8bre)  
   
 « Si à cinquante ans, on n'a pas une Rolex, on a quand même raté sa vie ! » 2006 [link](https://fr.wikipedia.org/wiki/Jacques_S%C3%A9gu%C3%A9la#:~:text=Si%20%C3%A0%20cinquante%20ans%2C%20on%20n'a%20pas%20une%20Rolex%2C%20on%20a%20quand%20m%C3%AAme%20rat%C3%A9%20sa%20vie%20!%20»)
    
