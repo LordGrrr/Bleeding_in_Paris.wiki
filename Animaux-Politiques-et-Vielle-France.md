@@ -20,7 +20,7 @@ Comme le décrit très bien [**jean-marc Jancovici**](https://jancovici.com/), L
  
 
 Le comportement des soi-disant élites _policée_ ne cache qu'une attitude de _langue de pute_ ou jalousie et querelles n'engendre qu'un climat délétère qui se répand par phénomène de **RUISSELEMENT** dans la cité, dans le pays, dans le monde. 
-# Le monde politique et les éléments de langage
+## Le monde politique et les éléments de langage
 « Responsable mais pas coupable » 1991 [link](https://fr.wikipedia.org/wiki/Georgina_Dufoix#:~:text=Sa%20d%C3%A9claration%20sur%20TF1%2C%20le,par%20une%20formule%20devenue%20c%C3%A9l%C3%A8bre)  
   
 « Si à cinquante ans, on n'a pas une Rolex, on a quand même raté sa vie ! » 2006 [link](https://fr.wikipedia.org/wiki/Jacques_S%C3%A9gu%C3%A9la#:~:text=Si%20%C3%A0%20cinquante%20ans%2C%20on%20n'a%20pas%20une%20Rolex%2C%20on%20a%20quand%20m%C3%AAme%20rat%C3%A9%20sa%20vie%20!%20»)
@@ -29,7 +29,7 @@ Le comportement des soi-disant élites _policée_ ne cache qu'une attitude de _l
 ## Macronie et confinement 
 Une bombe à retardement: **la jeunesse d'aujourd'hui!**
 
-# 10, 20, 30 ans après, les jeunes sont devenus vieux.
+## 10, 20, 30 ans après, les jeunes sont devenus vieux.
 
 Je tiens à rappeler à toutes et à tous, que **Madame Paula _Guastella_ Onzari**, originaire d'[Argentine](https://fr.wikipedia.org/wiki/%C3%89quipe_d%27Argentine_de_football) et polyglotte, est arrivé en France après avoir rencontré Renaud Hericord à Barcelone, fils de Jacqueline Hericord (animal politique de la côte d'Azur), et que son passage dans cette famille lui à été FATAL. Elle à dû apprendre à vivre et intégrer la Culture Française en un seule mouvement là ou nous y avons Naturellement poussé...
 
@@ -43,7 +43,7 @@ Dans son environnement Franco-français, personnes, absolument personnes, n'osen
 
 N'est-ce pas monsieur **Boris-Alexandre Kolinka**?
  
-## Alors, un peu d'Algorithmie: 
+# Alors, un peu d'Algorithmie
 ```ruby
 to do
 ```
