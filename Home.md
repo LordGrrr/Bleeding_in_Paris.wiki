@@ -80,7 +80,7 @@ Mort par prévention administrative avant 18 ans ou les dégâts collatéraux de
 > 
 > Monsieur Maurice Dugomier en est l'architecte par défaut, le _générateur_.
 
-### L'effet [Run-away](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Annexe#run-away)
+### L'effet [Run-away](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#les-configuration-polaris%C3%A9es)
 L'affaire Nahel et le complexe de Domination (cf. Gérald Darmanin, Emanuel Macron et le mdma a gogo).
   
 **Force doit rester à la Loi** en fonction d'un contexte. L'arme ne sert qu'a une réponse **Direct** (cf.[ _Taxi driver_](https://en.wikipedia.org/wiki/Taxi_Driver)).
