@@ -18,6 +18,8 @@ Tel [**Renaud Hericord**](https://www.google.com/search?q=renauld+hericord), dig
   
 Comme le décrit très bien [**jean-marc Jancovici**](https://jancovici.com/), L'éducation forme les cerveau avec des problèmes bien posés qui n'acceptes qu'une seule solution, là ou le réel se présente à l'inverse.  
  
+
+Le comportement des soi-disant élites _policée_ ne cache qu'une attitude de _langue de pute_ ou jalousie et querelles n'engendre qu'un climat délétère. 
 # Le monde politique et les éléments de langage
 « Responsable mais pas coupable » 1991 [link](https://fr.wikipedia.org/wiki/Georgina_Dufoix#:~:text=Sa%20d%C3%A9claration%20sur%20TF1%2C%20le,par%20une%20formule%20devenue%20c%C3%A9l%C3%A8bre)  
   
