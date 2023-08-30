@@ -27,7 +27,7 @@ Sinon, ca va? Et si oui, ca ne va pas?
 Faut-il le préciser?
 ### Réfléchir ce que tu ne connais pas et mettre à jour le reste.
 _"J'ai gagné au LoTo."_
-### Je suis le Maître du temps mais de ma Bite seulement.
+### Je suis le Maître du temps mais de ma Bite seulement. _(oh boy)_
 ### Si tu parles à tes pieds, ils ne vont pas te répondre avec des mots. Ils vont te faire marcher. Si cela fonctionne (et seulement si), tu commences à marcher (tchou-tchou le petit train 1+1=1 enclencher par Conscience).
 ### La vache dans le couloir ne peut se voir car elle apparait INVISIBLE à l'observateur. On dit alors qu'il s'agit d'une Auto-Hypnose.
 ### Nous avons tous la même Psyché et _In facto_ elle nous dissocie les uns des autres.
