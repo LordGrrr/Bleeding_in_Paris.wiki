@@ -33,7 +33,7 @@ D'un point de vue plus global, les garçons, quand à eux, deviennent leur seul 
 [![2b41a-ron-mueck-skulls-antidote](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/ce70c2c0-78cc-4b97-95a3-3df3946f54a7)](https://www.google.com/search?sca_esv=560498928&sxsrf=AB5stBhEglKQFUug8y7kvypgvw3axWotaw:1693147637021&q=ron+mueck&tbm=isch&source=lnms)    
 [**Ron Mueck Google Image**](https://www.google.com/search?sca_esv=560498928&sxsrf=AB5stBhEglKQFUug8y7kvypgvw3axWotaw:1693147637021&q=ron+mueck&tbm=isch&source=lnms)  
   
-Les femmes sont misent en soumission physiologique et deviennent incapable de sélectionner leur partenaire relationnel que cela soit sexuel où simplement relationnel. **Le problème des Chem-sexeurs Herero ne sont ni plus ni moins que les Hommes eux-mêmes!**  
+Les femmes sont misent en soumission physiologique et deviennent incapable de sélectionner leur partenaire relationnel que cela soit sexuel où simplement relationnel. **Le problème des Chem-sexeurs Hétéros ne sont ni plus ni moins que les Hommes eux-mêmes!**  
 ### LES FEMMES EN SONT LES VICTIMES DANS LEUR ENSEMBLE.
 
 Une fois ménopausée, elle ne font qu'entretenir l'ambiance de l'Actuelle, motivé par la _Gloriolite_ aigu masculine des eugénistes les plus véloces.  
