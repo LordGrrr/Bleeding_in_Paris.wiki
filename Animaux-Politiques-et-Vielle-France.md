@@ -26,6 +26,8 @@ Le comportement des soi-disant élites _policée_ ne cache qu'une attitude de _l
 « Si à cinquante ans, on n'a pas une Rolex, on a quand même raté sa vie ! » 2006 [link](https://fr.wikipedia.org/wiki/Jacques_S%C3%A9gu%C3%A9la#:~:text=Si%20%C3%A0%20cinquante%20ans%2C%20on%20n'a%20pas%20une%20Rolex%2C%20on%20a%20quand%20m%C3%AAme%20rat%C3%A9%20sa%20vie%20!%20»)
    
 **Et tant d'autres...**
+## Macronie et confinement 
+Une bombe à retardement: **la jeunesse d'aujourd'hui!**
 
 # 10, 20, 30 ans après, les jeunes sont devenus vieux.
 
@@ -34,8 +36,7 @@ Je tiens à rappeler à toutes et à tous, que **Madame Paula _Guastella_ Onzari
 **Le traitement de type _lavage de cerveau_ qu'elle à subit révèle le traitement que plein d'autre jeunes femmes subissent une fois capturé dans nos frontières.**  
   
 Sur ce sujet, la Vérité des uns sur la vie des autres ne donne que l'envie de **tout détruire**!
-## Macronie et confinement 
-Une bombe à retardement: **la jeunesse d'aujourd'hui!**
+
 
 ## Laurent BEYSSON et Madame _Guastelle_ ONZARI
 Dans son environnement Franco-français, personnes, absolument personnes, n'osent se présenter face à moi!
