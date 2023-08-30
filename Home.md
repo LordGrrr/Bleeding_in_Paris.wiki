@@ -4,10 +4,10 @@ _It's gonna be bloody!_
 ## Avant-Propos
 [Jump](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/Avant-Propos-(2023))
 
-Je prône une **destruction** de la France Macronienne et Eugéniste. Avec elle, **le démontage de la Vème république**.  
+Je prône une **destruction** de la France Macronienne et Eugéniste. Avec elle, **le démontage de la Vème république** qui à malheureusement laissée passé la Macronie.  
 **Sauvons ce qu'il reste...**
 
-### Car j'accuse Emmanuel Macron d'être un tueur d'enfants.
+### Car j'accuse d'avoir de fort soupçons qu'Emmanuel Macron soit un tueur d'enfants. (juridiquement subtile n'est-ce pas?) 
 
 _**Laurent BEYSSON**_
 ##
