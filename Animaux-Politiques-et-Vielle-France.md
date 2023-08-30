@@ -32,6 +32,8 @@ Je tiens à rappeler à toutes et à tous, que **Madame Paula** Guastella **Onza
 **Le traitement de type _lavage de cerveau_ qu'elle à subit révèle le traitement que plein d'autre jeunes femmes subissent une fois capturé dans nos frontières.**  
   
 Sur ce sujet, la Vérité des uns sur la vie des autres ne donne que l'envie de **tout détruire**!
+## Macronie et confinement 
+Une bombe à retardement: **la jeunesse d'aujourd'hui!**
 
 ## Alors, un peu d'Algorithmie: 
 ```ruby
