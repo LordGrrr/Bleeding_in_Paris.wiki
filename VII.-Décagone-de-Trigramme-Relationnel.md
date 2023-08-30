@@ -6,7 +6,7 @@ _Laurent BEYSSON (1971)_, **Virginie BEYSSON (1978)** et _Thiphanie BEYSSON (198
 _Adèle (nom d'artiste)_, **Laurent** et _:heartbeat:Corinna:heartbeat: (nom de naissance)_
 > (50% + 50%) = 100%
 
-### 3.Le Triangle Requiem 4 a Dream-Team that will NOT happen!
+### 3.Le Triangle Requiem (that will NOT happen) 4 a Dream-Team
 :heartbeat:_Federica (IT)_, **Laurent (FR)** et _Paula (AR)_:heartbeat:
 > (33% + (**33.33333...%** + 33%)) = 99.33333...%
 
