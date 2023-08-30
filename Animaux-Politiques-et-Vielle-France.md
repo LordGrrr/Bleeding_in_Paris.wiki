@@ -29,7 +29,7 @@ Le comportement des soi-disant élites _policée_ ne cache qu'une attitude de _l
 
 # 10, 20, 30 ans après, les jeunes sont devenus vieux.
 
-Je tiens à rappeler à toutes et à tous, que **Madame Paula** Guastella **Onzari**, originaire d'[Argentine](https://fr.wikipedia.org/wiki/%C3%89quipe_d%27Argentine_de_football) et polyglotte, est arrivé en France après avoir rencontré Renaud Hericord à Barcelone, fils de Jacqueline Hericord (animal politique de la côte d'Azur) et que son passage dans cette famille lui à été FATAL. Elle à dû apprendre à vivre et intégrer la Culture Française en un seule mouvement là ou nous y avons Naturellement poussé...
+Je tiens à rappeler à toutes et à tous, que **Madame Paula _Guastella_ Onzari**, originaire d'[Argentine](https://fr.wikipedia.org/wiki/%C3%89quipe_d%27Argentine_de_football) et polyglotte, est arrivé en France après avoir rencontré Renaud Hericord à Barcelone, fils de Jacqueline Hericord (animal politique de la côte d'Azur) et que son passage dans cette famille lui à été FATAL. Elle à dû apprendre à vivre et intégrer la Culture Française en un seule mouvement là ou nous y avons Naturellement poussé...
 
 **Le traitement de type _lavage de cerveau_ qu'elle à subit révèle le traitement que plein d'autre jeunes femmes subissent une fois capturé dans nos frontières.**  
   
