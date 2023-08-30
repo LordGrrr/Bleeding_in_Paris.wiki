@@ -11,26 +11,26 @@ _Adèle (nom d'artiste)_, **Laurent** et _:heartbeat:Corinna:heartbeat: (nom de 
 > (33% + (**33.33333...%** + 33%)) = 99.33333...%
 
 ### 4.Le triangle Administratif
-_Emmanuel Macron_ _(Président de la République française)_, **Paula GUASTELLA (Creative Director)** et _Gérald Darmanin (Ministre des DOM-TOM et de l'intérieur)_
+~~_Emmanuel Macron_ _(Président de la République française)_~~, **Paula GUASTELLA (Creative Director)** et ~~_Gérald Darmanin (Ministre des DOM-TOM et de l'intérieur)_~~
 > (16% + **33%** + 16%) = 65%
 
 ### 5.Le Triangle Court de récré
-:skull:_Vincent Bolloré_:skull: _(Industriel)_, :godmode:**Laurent BEYSSON:godmode: (Au Revenu de Solidarité Active)** et :skull:_Bernard Arnault_ :skull: _(Chef d'entreprise)_
+~~_Vincent Bolloré_:~~ _(Industriel)_, **Laurent BEYSSON (Au Revenu de Solidarité Active mais pas pour longtemps)** et ~~_Bernard Arnault_~~ _(Chef d'entreprise)_
 > ((16% + 33%) + **1%** + (16% + 33%)) = 99%
 
 ### 6.Le Triangle maudit de Garçon 
-💩💀_**Boris-Alexandre KOLINKA, Renaud HERICORD , Frédéric BAULT**_💀💩
+~~_**Boris-Alexandre KOLINKA, Renaud HERICORD , Frédéric BAULT**~~
 > (100%( 
 
 ### 7.Le Triangle maudit de Fille [(Solitude)](https://www.google.com/search?q=solitude&tbm=isch)
-_Virginie Krief_, **Corentine Buron** et _Maud Siri_
+_Virginie Krief_, ~~**Corentine Buron**~~ et _Maud Siri_
 > (25% + **50%** + 25%) = 100%
 
 ### 8.  Free slot 
 > (90% + (9% + 1%)) = 100%
 
 ### 9. Le Triangle maudit du passé toujours présent alias _le Bouchon_ (08/2023)
-_Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)** et _Maurice Godelier_
+~~_Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)** et _Maurice Godelier_~~
 > (33.33333...% + **33.33333...%** + 33.33333...%) = 100%
 
 ### 10. Always Free 
