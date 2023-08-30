@@ -132,11 +132,12 @@ Une ascendance **trop _serrée_** d'un groupe multi-générationnel empêche les
 L'_Information_ vient de la jeunesse, alors que le _Champs_ vient de l'Ainesse.  
 Les "Vieux", dont maintenant je suis (51), perçoivent ce qu'ils connaissent et offre le champs aux jeunes adultes qui fabriquent le présent. Sans oublier les enfants qui lise le présent tel qu'il est.
 
-# Libéralisme
+# Libéralisme et Anarchie
+**Un Homme à le besoin Vital de pouvoir se débrouiller par lui-même.*
 ## Retour à l'échelle Humaine
-### L'Échelle des _pieds_
-Un Homme à le besoin Vital de pouvoir se débrouiller par lui-même.
-
+## _Anarchy is Chaos_
+[![anarchy-symbol-punk-s-not-dead-vector](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/5213960f-570f-41bb-8d17-4992fb235c98)](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/IV.-Les-Jeux#probabilit%C3%A9s-et-statistiques) 
+### Pourquoi organiser ce qui fonctionne Naturellement?
 # Sexe
 Le besoin d'étendre la **_Sophistication_**.
 # Tourisme
