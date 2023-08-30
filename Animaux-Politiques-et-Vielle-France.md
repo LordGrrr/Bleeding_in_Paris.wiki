@@ -16,7 +16,7 @@ Science-Po (alias _la pensée circulaire_) et l'ENA n'enseignent plus les maths 
   
 Tel [**Renaud Hericord**](https://www.google.com/search?q=renauld+hericord), digne héritier de sa famille [nécrophile](https://www.google.com/search?q=n%C3%A9crophile).  
   
-Comme le décrit très bien [**jean-marc Jancovici**](https://jancovici.com/), L'éducation forme les cerveau avec des problèmes bien posés qui n'acceptes qu'une seule solution, là ou le réel se présente à l'inverse.  
+Comme le décrit très bien [**jean-marc Jancovici**](https://jancovici.com/), L'éducation forme les cerveaux avec des problèmes bien posés qui n'acceptes qu'une seule solution, là ou le réel se présente à l'inverse.  
  
 
 Le comportement des soi-disant élites _policée_ ne cache qu'une attitude de _langue de pute_ ou jalousie et querelles n'engendre qu'un climat délétère qui se répand par phénomène de **RUISSELEMENT** dans la cité, dans le pays, dans le monde. 
