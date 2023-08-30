@@ -133,7 +133,7 @@ L'_Information_ vient de la jeunesse, alors que le _Champs_ vient de l'Ainesse.
 Les "Vieux", dont maintenant je suis (51), perçoivent ce qu'ils connaissent et offre le champs aux jeunes adultes qui fabriquent le présent. Sans oublier les enfants qui lise le présent tel qu'il est.
 
 # Libéralisme et Anarchie
-**Un Homme à le besoin Vital de pouvoir se débrouiller par lui-même.** 
+**Un Homme à le besoin Vital de pouvoir se débrouiller par lui-même.**   
 Ne serait ce que pour nourrir sa famille.  
 
 ## Retour à l'échelle Humaine
