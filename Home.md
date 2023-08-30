@@ -92,7 +92,6 @@ Le principe de Domination ramène ici l'Individu à son Corps, à sa Hiérarchie
 ### Chaos
 ![0_vignette](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/a17a022b-7573-4dc3-b7bb-16f62939c543)
   
-[Lien](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#le-hasard)
   
 Les masses Inertielles en déplacement dans la Cité se mélange avec Mamie. Les poussettes en mouvement deviennent un référentiel spatial pour les individus équipés de démultiplicateurs Inertiels.  
 Les personnes âgées ont la perception sensorielle du mouvement en fonction de leur capacités à réagir musculairement. Elles sont donc, par Principe, le Référenciel à prendre en compte avant toute projection dans le réel.  
