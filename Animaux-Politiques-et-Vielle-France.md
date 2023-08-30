@@ -40,6 +40,7 @@ Sur ce sujet, la Vérité des uns sur la vie des autres ne donne que l'envie de 
 
 ## Laurent BEYSSON et Madame _Guastella_ ONZARI
 Dans son environnement Franco-français, personne, **absolument personne**, n'osent se présenter face à moi!
+![LB Photo Permis Conduire](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/3b684752-27f0-4361-b82f-5c2fc0cf4020)
 
 N'est-ce pas monsieur **Renaud Hericord**?  
 N'est-ce pas monsieur **Boris-Alexandre Kolinka**?  
