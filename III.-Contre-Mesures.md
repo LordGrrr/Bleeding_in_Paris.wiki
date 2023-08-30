@@ -38,3 +38,8 @@ Dermerdez-vous Bleeders.
 Coucou Bleeders.
 ### Ne pas dire à l'autre ce qu'il doit faire ou même encore ce qu'il doit ÊTRE.
 Bonne chance pour certains plus que d'autres.
+### Les 4B
+* Bestiale (Propulsé par Nature)
+* Bâtard (Mauvais mélange)
+* Barbare (Sauvagerie Organisée)
+* Belliqueux (Qui aime la guerre)
