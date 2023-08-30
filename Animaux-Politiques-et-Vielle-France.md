@@ -29,6 +29,7 @@ Comme le décrit très bien [**jean-marc Jancovici**](https://jancovici.com/), L
 
 Je tiens à rappeler à toutes et à tous, que **Madame Paula** Guastella **Onzari**, originaire d'[Argentine](https://fr.wikipedia.org/wiki/%C3%89quipe_d%27Argentine_de_football) et polyglotte, est arrivé en France après avoir rencontré Renaud Hericord à Barcelone, fils de Jacqueline Hericord (animal politique de la côte d'Azur) et que son passage dans cette famille lui à été FATAL. Elle à dû apprendre et intégrer la Culture Française en un seule mouvement là ou nous y avons Naturellement poussé...
 
+**Le traitement de type _lavage de cerveau_ qu'elle à subit révèle le traitement que plein d'autre jeunes femmes subisse une fois capturé dans nos frontières.**
 ## Alors, un peu d'Algorithmie: 
 ```ruby
 to do
