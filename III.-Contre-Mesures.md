@@ -35,7 +35,7 @@ Dermerdez-vous Bleeders.
 ### La Confiance, c'est comme le parachute, ce n'est pas celui qui le pli qui s'en sert.
 (oops)
 ### Physiologie avant Psyché, Psyché avant Conscience et Conscience avant Volonté.
-Coucou Bleeders.
+Coucou Bleeders. La psychologie N'est PAS le sujet.
 ### Ne pas dire à l'autre ce qu'il doit faire ou même encore ce qu'il doit ÊTRE.
 Bonne chance pour certains plus que d'autres.
 ### Les 4B-1
