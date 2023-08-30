@@ -37,6 +37,9 @@ Sur ce sujet, la Vérité des uns sur la vie des autres ne donne que l'envie de 
 ## Macronie et confinement 
 Une bombe à retardement: **la jeunesse d'aujourd'hui!**
 
+## Laurent BEYSSON et l'environnement de Madame _Guastelle_ ONZARI
+Personnes, absolument personnes, n'osent se présenter face à moi!
+ 
 ## Alors, un peu d'Algorithmie: 
 ```ruby
 to do
