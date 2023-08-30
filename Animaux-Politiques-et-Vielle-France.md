@@ -38,7 +38,7 @@ Je tiens à rappeler à toutes et à tous, que **Madame Paula _Guastella_ Onzari
 Sur ce sujet, la Vérité des uns sur la vie des autres ne donne que l'envie de **tout détruire**!
 
 
-## Laurent BEYSSON et Madame _Guastelle_ ONZARI
+## Laurent BEYSSON et Madame _Guastella_ ONZARI
 Dans son environnement Franco-français, personnes, absolument personnes, n'osent se présenter face à moi!
 
 N'est-ce pas monsieur **Boris-Alexandre Kolinka**?
