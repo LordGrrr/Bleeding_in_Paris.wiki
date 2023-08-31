@@ -35,7 +35,7 @@ Jean de la Fontaine](https://fr.wikipedia.org/wiki/Jean_de_La_Fontaine)
 
 ### Deux étapes qui n'en font qu'une
 ```ruby
-{1}(instant) {+}(suivi) ~d'~ {1}(autre instant) {=}(résultante) {1}(seule chose)
+{1}(instant) {+}(suivi) ~d~:': {1}(autre instant) {=}(résultante) {1}(seule chose)
 ```
 ## Inter-Zone
 **Celui qui lit ça est un con.**
