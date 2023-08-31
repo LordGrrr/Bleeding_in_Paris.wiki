@@ -23,7 +23,7 @@ _Adèle (nom d'artiste)_, **Laurent** et _:heartbeat:Corinna:heartbeat: (nom de 
 > (100%( 
 
 ### 7.Le Triangle maudit de Fille [(Solitude)](https://www.google.com/search?q=solitude&tbm=isch)
-_Virginie Krief_, ~~**Corentine Buron**~~ et _Maud Siri_
+~~_Virginie Krief_, **Corentine Buron** et _Maud Siri_~~
 > (25% + **50%** + 25%) = 100%
 
 ### 8.  Free slot 
