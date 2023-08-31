@@ -7,7 +7,7 @@ _Adèle (nom d'artiste)_, **Laurent** et _:heartbeat:Corinna:heartbeat: (nom de 
 > (50% + 50%) = 100%
 
 ### 3.Le Triangle 4 a Dream-Team 
-~~_Federica (IT)_,~~ **Laurent (FR)** et ~~_Paula (AR)_~~
+~~_Federica (IT)_, **Laurent (FR)** et _Paula (AR)_~~
 > (33% + (**33.33333...%** + 33%)) = 99.33333...%
 
 ### 4.Le triangle Administratif
