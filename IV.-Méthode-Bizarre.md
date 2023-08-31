@@ -21,7 +21,7 @@ L'**Interprétation** avec absence de vérification où tout simplement avec imp
 ## L'opposé de l' Amour
 **Le Dégoût** 
 ## Face au Dégoût
-Il nous faudra garder **la Raison**. C.à.d. par cheminement et déduction.
+Il nous faudra garder **la Raison**. C.à.d. par **le** cheminement _(masculin)_ et **la** déduction _(féminin)_ .
 ##
 # Topologie Primitive
 ## No_Name
