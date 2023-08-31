@@ -13,8 +13,8 @@ Ego-narcissisme (cf. Mon Cul)
 To do: 
   
 1. Laisser BEYSSON Récupérer sa [**Dream-Team**](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Vrac#3le-triangle-dream-team-4-escape-game-tech-workout).
-3. ** Créer [un escargot](https://fr.wikipedia.org/wiki/Arrondissements_de_Paris) de police municipale ayant comme effectif _**min.75%**_ de LOCAL avec équipe de **jour** et équipe de **nuit**.**
-2. Extraire du Terrains des **L**imiers **F**il **B**lanc avec permis de **TUER**.
+3. **Créer [un escargot](https://fr.wikipedia.org/wiki/Arrondissements_de_Paris) de police municipale ayant comme effectif _**min.75%**_ de LOCAL avec équipe de **jour** et équipe de **nuit**.**
+2. Extraire du Terrains des **L**imiers **F**il **B**lanc avec permis de **TUER** les animaux non-humains (licence triple zéro _000_).
 4. Butéz IDALGO au plus vite avec un Bazooka. Dans le cul de préférence (cf. [Settings](https://www.google.com/search?q=settings&tbm=isch)).
 
 ### Je cherche une cohérence et non une Vérité.
@@ -43,3 +43,4 @@ Bonne chance pour certains plus que d'autres.
 * **non-Bâtard (Absence de mélange)**
 * Barbare (Sauvagerie Organisée)
 * Belliqueux (Qui aime la guerre)
+> Fuck bobos Land!
