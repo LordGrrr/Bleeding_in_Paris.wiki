@@ -11,7 +11,7 @@ _Adèle (nom d'artiste)_, **Laurent** et _:heartbeat:Corinna:heartbeat: (nom de 
 > (33% + (**33.33333...%** + 33%)) = 99.33333...%
 
 ### 4.Le triangle Administratif
-~~_Emmanuel Macron_ _(Président de la République française)_~~, :heartbeat::heartbeat:**Paula GUASTELLA (Creative Director)**:heartbeat::heartbeat: et ~~_Gérald Darmanin (Ministre des DOM-TOM et de l'intérieur)_~~
+~~_Emmanuel Macron_ _(Président de la République française)_, **Paula GUASTELLA (Creative Director)**et _Gérald Darmanin (Ministre des DOM-TOM et de l'intérieur)_~~
 > (16% + **33%** + 16%) = 65%
 
 ### 5.Le Triangle Court de récré
