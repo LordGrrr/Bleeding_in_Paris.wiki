@@ -34,5 +34,5 @@ Une actualité en chassant une autre, un présent sans hier allant nul-part-aill
 Derrière le rideau, la bourgeoisie est tout simplement à vomir.
 
 ### Dormez braves gens La Macronie mange vos enfants
-Un rumeur cour autour d'Emmanuel Macron. Il aurait assassiné sa propre mère...
+Une rumeur court autour d'Emmanuel Macron. Il aurait assassiné sa propre mère...
 
