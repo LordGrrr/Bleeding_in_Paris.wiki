@@ -3,11 +3,11 @@
 
 
 
-22% du XXIème de cramé. (1/09/2023)  
-Un véritable désert de **Larme**.  
-Le Vivant convertie en objet pour possédant et donc **jetable**.  
-Un théâtre médiatique à ciel ouvert ou l'illusion est reine.   
-Une conscience de Nous-tous qui se nourrie de l'émotion des autres sous forme d'Élite Vampirisant les rêves, les envies, les idées, et toutes forme de notion humaines qui tiennent à cœur.  (cf. Amphétamine, mdma, et toutes sortes de trucs qui défonce la gueule).
+* 22% du XXIème de cramé. (1/09/2023)  
+* Un véritable désert de **Larme**.  
+* Le Vivant convertie en objet pour possédant et donc **jetable**.  
+* Un théâtre médiatique à ciel ouvert ou l'illusion est reine.   
+* Une conscience de Nous-tous qui se nourrie de l'émotion des autres sous forme d'Élite Vampirisant les rêves, les envies, les idées, et toutes forme de notion humaines qui tiennent à cœur.  (cf. Amphétamine, mdma, et toutes sortes de trucs qui défonce la gueule).
    
 ![info-jdd-pourquoi-emmanuel-macron-a-change-de-slogan-de-campagne-sur-son-affiche-officielle](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/74828ba2-c79a-45e6-9c08-ab6328edd85f)
 
@@ -22,6 +22,15 @@ Une actualité en chassant une autre, un présent sans hier allant nul-part-aill
 > non-debrief: Pas d'hier, pas de demain.
 # Paris
 **Les mœurs de la sphère Politique mélanger à l'ambiance petite ville bourgeoise de Province**  
-A travers les drogues de synthèse, l'horreur se prépare. Attention au levé de rideau, Sodome et Gomorrhe dans toute sa splendeur!  
+* "Qui ne dit rien consent."
+* "Caché moi ce sein que je ne serais voir."
+* "Mettre la poussière sous le tapis."
+* "Politique de la terre-brulée."
+* ... Bref, les eugéniste et leur vision de cervelle fondue.
+
+**A travers les drogues de synthèse, l'horreur se prépare. Attention au levé de rideau, Sodome et Gomorrhe dans toute sa splendeur!**  
 ![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e4ca76bc-e9d4-4b7e-9de9-4c3ba650d693)
+
+### Dormez braves gens La Macronie mange vos enfants
+Un rumeur cour autour d'Emmanuel Macron. Il aurait assassiné sa propre mère...
 
