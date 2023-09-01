@@ -15,6 +15,12 @@
 
 Macron n'est pas de _Rothschild_ mais du [lycée Charlemagne](https://fr.wikipedia.org/wiki/Lyc%C3%A9e_Charlemagne) où il y fit la rencontre de sa professeur de théâtre, alias Brigitte Trogneux.
 
+Avant:  
+![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/4ce30ee1-d658-48a5-a2b2-a793502b6bc2)  
+
+Après  
+![sss](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/53cd6bf1-01ec-4440-b8c0-afc15fb41e22)
+
 N'ayant aucun pouvoir constitutionnel, La Macronie n'a comme seule fonction de gérer le quotidien à travers sa façade médiatique. Les médias Français, appartenant pour la plus part à des familles Française, n'ont pas évoluer d'un yotta depuis plus de 20 ans. L'ambiance **AB Production** y a bel et bien mit son empreinte.  
 [![HetG](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/66b15a6a-1e17-4f20-9399-dad51dbeea66)](https://www.youtube.com/watch?v=uEobMNGI2pU&ab_channel=G%C3%A9n%C3%A9rationSitcoms)
 
