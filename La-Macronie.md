@@ -12,13 +12,12 @@
 ![info-jdd-pourquoi-emmanuel-macron-a-change-de-slogan-de-campagne-sur-son-affiche-officielle](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/74828ba2-c79a-45e6-9c08-ab6328edd85f)
 
 
-
 Macron n'est pas de _Rothschild_ mais du [lycée Charlemagne](https://fr.wikipedia.org/wiki/Lyc%C3%A9e_Charlemagne) où il y fit la rencontre de sa professeur de théâtre, alias Brigitte Trogneux.
 
-Avant:  
+**Avant**:  
 ![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/4ce30ee1-d658-48a5-a2b2-a793502b6bc2)  
 
-Après  
+**Après**:  
 ![sss](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/53cd6bf1-01ec-4440-b8c0-afc15fb41e22)
 
 N'ayant aucun pouvoir constitutionnel, La Macronie n'a comme seule fonction de gérer le quotidien à travers sa façade médiatique. Les médias Français, appartenant pour la plus part à des familles Française, n'ont pas évoluer d'un yotta depuis plus de 20 ans. L'ambiance **AB Production** y a bel et bien mit son empreinte.  
