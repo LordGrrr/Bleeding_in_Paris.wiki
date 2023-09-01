@@ -40,5 +40,5 @@ Derrière le rideau, la bourgeoisie est tout simplement à vomir.
 ![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b45626f6-74f0-45ce-8db1-2710031fef75)
 
 ### Dormez braves gens La Macronie mange vos enfants
-Une rumeur court autour d'Emmanuel Macron. Il aurait assassiné sa propre mère...
+_Une rumeur court autour d'Emmanuel Macron. Il aurait assassiné sa propre mère..._
 
