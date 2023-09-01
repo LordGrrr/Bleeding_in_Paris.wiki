@@ -37,6 +37,7 @@ Une actualité en chassant une autre, un présent sans hier allant nul-part-aill
 ![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e4ca76bc-e9d4-4b7e-9de9-4c3ba650d693)
 
 Derrière le rideau, la bourgeoisie est tout simplement à vomir.
+![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b45626f6-74f0-45ce-8db1-2710031fef75)
 
 ### Dormez braves gens La Macronie mange vos enfants
 Une rumeur court autour d'Emmanuel Macron. Il aurait assassiné sa propre mère...
