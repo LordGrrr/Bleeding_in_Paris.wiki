@@ -1,7 +1,7 @@
 
 ![762760~1](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/85600d0d-6004-480f-97b0-ab98e57acfa1)  
 
-
+# 
 
 * 22% du XXIème de cramé. (1/09/2023)  
 * Un véritable désert de **Larme**.  
@@ -20,7 +20,7 @@ N'ayant aucun pouvoir constitutionnel, La Macronie n'a comme seule fonction de g
 
 Une actualité en chassant une autre, un présent sans hier allant nul-part-ailleurs que dans l'oubli...
 > non-debrief: Pas d'hier, pas de demain.
-# Paris
+# Paris & le _Social Design_
 **Les mœurs de la sphère Politique mélanger à l'ambiance petite ville bourgeoise de Province**  
 * "Qui ne dit rien consent."
 * "Caché moi ce sein que je ne serais voir."
@@ -30,6 +30,8 @@ Une actualité en chassant une autre, un présent sans hier allant nul-part-aill
 
 **A travers les drogues de synthèse, l'horreur se prépare. Attention au levé de rideau, Sodome et Gomorrhe dans toute sa splendeur!**  
 ![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e4ca76bc-e9d4-4b7e-9de9-4c3ba650d693)
+
+Derrière le rideau, la bourgeoisie est tout simplement à vomir.
 
 ### Dormez braves gens La Macronie mange vos enfants
 Un rumeur cour autour d'Emmanuel Macron. Il aurait assassiné sa propre mère...
