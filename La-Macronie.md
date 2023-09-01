@@ -1,3 +1,8 @@
+
+![762760~1](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/85600d0d-6004-480f-97b0-ab98e57acfa1)  
+
+
+
 22% du XXIème de cramé. (1/09/2023)  
 Un véritable désert de **Larme**.  
 Le Vivant convertie en objet pour possédant et donc **jetable**.  
