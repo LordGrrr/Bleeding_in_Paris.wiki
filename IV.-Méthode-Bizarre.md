@@ -38,9 +38,6 @@ Set-Director: FB (sous-directeur d'Havas)
 
 ##
 # Blowfactory Dot Com with LordGrrr the Gamer
-
-![Madame Guastella](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/449bfbff-6c3c-4dce-ac94-8a2da230f7d0)  
-_Merci Markus_
   
 ![passeport](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/f666ae32-764a-4c4b-aada-e7ebef182fff)
 
