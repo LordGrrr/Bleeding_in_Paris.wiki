@@ -1,1 +1,2 @@
-![20141209_09_Paula Guastella (Operatrice des videoprojections) et Etienne, soundcheck](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/478ad3bd-f323-48f7-86d9-4f8815b03dea)
+[![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/635c8b8c-f052-4560-be38-69113df11446)  Link](https://youtu.be/ESy_JHrT-d4?si=joRiIGip59cfOES6)
+
