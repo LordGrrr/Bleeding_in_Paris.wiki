@@ -42,3 +42,6 @@ Derrière le rideau, la bourgeoisie est tout simplement à vomir.
 ### Dormez braves gens La Macronie mange vos enfants
 _Une rumeur court autour d'Emmanuel Macron. Il aurait assassiné sa propre mère..._
 
+# Data Vrac
+## Recherche Google
+* [_médecin de emmanuel macron_](https://www.google.com/search?q=m%C3%A9decin+de+emmanuel+macron&sca_esv=562123659&source=lnt&tbs=qdr:y&sa=X&ved=2ahUKEwj_7-XWnIuBAxVMTqQEHZTxAQ8QpwV6BAgBECc&biw=1502&bih=729)
