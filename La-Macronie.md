@@ -53,6 +53,6 @@ _"Le Président de la République a souligné à son homologue argentin l'opport
 **L'accolade du diable**  
 ![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/18044653-1873-4b20-bf85-a1a99b2f40c6)
 ###
-Make my day and more to come...  
-_LordGrrr_ (alias monsieur Coluche)
+**Make my day and more to come...**  
+_**LordGrrr**_ (alias monsieur [Coluche](https://www.artphotolimited.com/themes/cinema/acteur/acteur-francais/coluche/photo/collection-christophel/coluche-a-moto-kawasaki-900-z1))
 
