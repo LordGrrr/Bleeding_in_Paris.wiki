@@ -44,6 +44,7 @@ _Une rumeur court autour d'Emmanuel Macron. Il aurait assassiné sa propre mère
 
 # Data Vrac
 ## Recherche Google
+### [Tout n'est pas relatif](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/IV.-Les-Jeux#carabistouilles-detector)
 * [_Médecin de emmanuel macron_](https://www.google.com/search?q=m%C3%A9decin+de+emmanuel+macron&sca_esv=562123659&source=lnt&tbs=qdr:y&sa=X&ved=2ahUKEwj_7-XWnIuBAxVMTqQEHZTxAQ8QpwV6BAgBECc&biw=1502&bih=729)
 * [_Procedure-de-destitution-du-president-de-la-republique_](https://www.vie-publique.fr/fiches/19425-la-procedure-de-destitution-du-president-de-la-republique)
 ### France & Argentine
