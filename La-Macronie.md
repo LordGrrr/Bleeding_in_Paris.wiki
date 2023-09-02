@@ -46,4 +46,8 @@ _Une rumeur court autour d'Emmanuel Macron. Il aurait assassiné sa propre mère
 ## Recherche Google
 * [_Médecin de emmanuel macron_](https://www.google.com/search?q=m%C3%A9decin+de+emmanuel+macron&sca_esv=562123659&source=lnt&tbs=qdr:y&sa=X&ved=2ahUKEwj_7-XWnIuBAxVMTqQEHZTxAQ8QpwV6BAgBECc&biw=1502&bih=729)
 * [_Procedure-de-destitution-du-president-de-la-republique_](https://www.vie-publique.fr/fiches/19425-la-procedure-de-destitution-du-president-de-la-republique)
+### France & Argentine
 * [Paula Guastella Onzari Hericord](https://www.elysee.fr/emmanuel-macron/2022/05/13/declaration-du-president-emmanuel-macron-et-du-president-de-la-republique-argentine-alberto-fernandez) [**Analyse**](https://www.google.com/search?q=foutage+de+gueule&oq=foutage+de+gueule&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQABiABDIHCAIQABiABDIHCAMQABiABDIHCAQQABiABDIHCAUQABiPAtIBCDY4NDVqMWo0qAIAsAIA&sourceid=chrome&ie=UTF-8)
+
+**L'accolade du diable**  
+![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/18044653-1873-4b20-bf85-a1a99b2f40c6)
