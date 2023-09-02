@@ -3,6 +3,6 @@
 Link](https://youtu.be/ESy_JHrT-d4?si=joRiIGip59cfOES6) 
    
 [**Après 2018** - atelier des lumières](https://serielimitee.lesechos.fr/culture/agenda/la-soiree-serie-limitee-a-latelier-des-lumieres-1778538)  
-[![image](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/035937a7-5db9-4966-888a-ec1879c4662b)  
+[  ![image](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/4599099a-46c7-4bfd-a3f0-0eab9ad0fe04)  
 Aucune trace...](https://www.google.com/search?q=paula+guastella&&tbm=isch&ved=2ahUKEwiJw4WaqYuBAxWEmicCHU3vAHEQ2-cCegQIABAA&oq=paula+guastella&gs_lcp=CgNpbWcQAzIFCAAQgARQ7QdY7QdgrA9oAHAAeACAATSIAVySAQEymAEAoAEBqgELZ3dzLXdpei1pbWfAAQE&sclient=img&ei=PNnyZIm1FoS1nsEPzd6DiAc&bih=961&biw=1239#imgrc=p502PT2QLuyD3M)
 
