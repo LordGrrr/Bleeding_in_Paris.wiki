@@ -1,3 +1,7 @@
+* La pollution environnementale liée à l'industrie pharmaceutique.
+* Usage de drogue de synthèse pendant la puberté.
+* Utilisation d'hormones de croissance par pression social.
+* ...
 # Main Judge
 ![agiphy](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/5c6bfa24-0988-4f2e-b1ed-a9ad231b2e8f)
 ## Com.Protocol.Ladies
