@@ -143,6 +143,7 @@ Les "Vieux", dont maintenant je suis (51), perçoivent ce qu'ils connaissent et 
 # Libéralisme et Anarchie
 **Un Homme à le besoin Vital de pouvoir se débrouiller par lui-même.**   
 Ne serait ce que pour nourrir sa famille.  
+> De nos jours, les Femmes aussi!
 
 ## Retour à l'échelle Humaine
 ## _Anarchy is Chaos_
