@@ -35,3 +35,10 @@ Attention, âme sensible s'abstenir.](https://www.google.com/search?q=toture+fem
 ![downdqzload](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/77f1d478-f0ee-469a-b8f4-c908e75a0554)  
 
 ![downlqzdqzoad](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e5acdd5d-d554-476b-96fa-13d952e205a3)
+
+## Eco-Système
+
+![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/eb530306-b8e8-4029-ba3a-cea3510b979b)
+
+Le problème de la chimie de synthèse dans notre environnement est connu depuis longtemps.  
+Dans la recherche spatiale, la seule chose qui ne peut-être filtrée à travers les rejets humain sont les molécules de synthèse...
