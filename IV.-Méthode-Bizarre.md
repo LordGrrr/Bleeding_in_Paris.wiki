@@ -23,7 +23,7 @@ L'**Interprétation** avec absence de vérification où tout simplement avec imp
 ## Face au Dégoût
 Il nous faudra garder **la Raison**. C.à.d. par **le** cheminement _(masculin)_ et **la** déduction _(féminin)_ .
 ##
-# Topologie Primitive
+# Topologie Primitive Yeurky
 ## No_Name
 [![Transfert psychique](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/2c72d3a9-9d47-44b6-bbc1-fb50b414fff8)](https://drive.google.com/file/d/17LhPZX2cZXfIFSzdfnznTHP88_A17IEK/view?usp=drive_link)
 ```ruby
@@ -37,6 +37,9 @@ Set-Director: FB (sous-directeur d'Havas)
 ![Drôle de Config (2)](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b36cc30a-ce5c-46a6-93b3-6ec6976c083c)
 
 ## Yark NexusZero [Loran:2] - Paula:3 - Fede:2
+
+![agiphy](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/0964e5d3-8d71-453f-982b-e7908f8fb6d0)  
+
 [![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/2d20fe15-e035-4a53-a762-0ab6b3a08ab9)](https://drive.google.com/file/d/1aslpZjfcM9qK0vkmUXIm-MkCunQAoaPL/view?usp=sharing)
 
 ##
