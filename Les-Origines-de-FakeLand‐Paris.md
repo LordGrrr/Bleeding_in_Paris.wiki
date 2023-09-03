@@ -1,5 +1,5 @@
 **Ces messieurs de _la Haute_ semblent avoir trouver une faille psycho-sexuelle chez madame.  
-Démontage de la Société en Cours (Work in progress).**
+Démontage de la Société en Cours (Work in progress)...**
 
 * La pollution environnementale liée à l'industrie pharmaceutique.
 * Usage de drogue de synthèse pendant la puberté.
