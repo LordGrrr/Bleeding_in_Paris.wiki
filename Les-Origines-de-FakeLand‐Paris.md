@@ -4,11 +4,16 @@ Démontage de la Société en Cours (Work in progress)...**
 * La pollution environnementale liée à l'industrie pharmaceutique.
 * Usage de drogue de synthèse pendant la puberté.
 * Utilisation d'hormones de croissance par pression social.
-* ...
+* ...  
+  
+![200](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/23a910e1-0ba9-4e42-8451-9bb716f05889)
+
+
 # Main Judge
 ![agiphy](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/5c6bfa24-0988-4f2e-b1ed-a9ad231b2e8f)
 ## Com.Protocol.Ladies
 ![Gril's code](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/d4b1a02b-3f1a-47b6-b1a5-0ff768fef801)
+# Hétéro-agressif
 ## Problème de chez ces Messieurs
 ### Non-Gentleman Behavior Origin 
 ![imqdzzages](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/4f4dbe61-7a22-43ff-8900-849fb69c4cfb)  
