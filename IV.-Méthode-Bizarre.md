@@ -36,7 +36,7 @@ Set-Director: FB (sous-directeur d'Havas)
 ## Drôle de Config
 ![Drôle de Config (2)](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b36cc30a-ce5c-46a6-93b3-6ec6976c083c)
 
-## Yark NexusZero Loran:2 - Paula:3 - Fede:2
+## Yark NexusZero [Loran:2] - Paula:3 - Fede:2
 [![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/2d20fe15-e035-4a53-a762-0ab6b3a08ab9)](https://drive.google.com/file/d/1aslpZjfcM9qK0vkmUXIm-MkCunQAoaPL/view?usp=sharing)
 
 ##
