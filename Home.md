@@ -81,7 +81,9 @@ Mort par prévention administrative avant 18 ans ou les dégâts collatéraux de
 > Monsieur Maurice Dugomier en est l'architecte par défaut, le _générateur_.
 
 ### L'effet [Run-away](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#les-configuration-polaris%C3%A9es)
-L'affaire Nahel et le complexe de Domination (cf. Gérald Darmanin, Emanuel Macron et le mdma a gogo).
+![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/80ee1638-50e4-49c1-8415-8aeea5ded8dc)  
+
+[L'affaire Nahel MERZOUK](https://www.google.com/search?sca_esv=562398817&q=nahel&tbm=isch&source=lnms&sa=X&ved=2ahUKEwiepveIy4-BAxVdZaQEHQFSBQYQ0pQJegQICxAB&biw=1663&bih=881&dpr=1#imgrc=qDaqFMne64ohdM) et le complexe de Domination (cf. Gérald Darmanin, Emanuel Macron et le mdma a gogo).
   
 **Force doit rester à la Loi** en fonction d'un contexte. L'arme ne sert qu'a une réponse **Direct** (cf.[ _Taxi driver_](https://en.wikipedia.org/wiki/Taxi_Driver)).
   
