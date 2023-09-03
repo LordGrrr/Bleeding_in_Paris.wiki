@@ -1,4 +1,10 @@
 # Welcome to the Bleeding_in_Paris wiki!
+```ruby
+Last update
+01:38
+lundi 4 septembre 2023 (UTC+2)
+Heure (Paris)
+```
 _It's gonna be bloody!_
   
 ## Avant-Propos
