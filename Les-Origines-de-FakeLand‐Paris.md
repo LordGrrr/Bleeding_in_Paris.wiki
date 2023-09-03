@@ -1,0 +1,32 @@
+# Main Judge
+![agiphy](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/5c6bfa24-0988-4f2e-b1ed-a9ad231b2e8f)
+## Com.Protocol.Ladies
+![Gril's code](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/d4b1a02b-3f1a-47b6-b1a5-0ff768fef801)
+## Problème de chez ces Messieurs
+![imqdzzages](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/4f4dbe61-7a22-43ff-8900-849fb69c4cfb)  
+![doqzdqzwnload](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/93e5a84a-3806-44c2-be7f-c1d7afef5a49)  
+ 
+
+
+[![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/8aacd54a-31cf-48d1-8c23-e2557f2fcf3c)  
+Attention, âme sensible s'abstenir.](https://www.google.com/search?q=toture+femme++petit+penis&&tbm=isch&ved=2ahUKEwip4eKx-o2BAxWhpicCHW70AHQQ2-cCegQIABAA&oq=toture+femme++petit+penis&gs_lcp=CgNpbWcQA1CzCVjiL2DnMGgAcAB4AIABlQGIAd0FkgEEMTMuMZgBAKABAaoBC2d3cy13aXotaW1nwAEB&sclient=img&ei=zDr0ZKnLNaHNnsEP7uiDoAc&bih=847&biw=1559&hl=fr)  
+
+![imazzqges](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/1010d7bc-3465-42d6-9ab3-2c33268a9f16)
+## Police Scientifique vs Médecine 
+
+![imadges](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/243070a6-abc7-454d-b6ad-06c1fc6ddb2a)
+  
+![imdqzdages](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/484f0b2c-d96f-415c-924b-6954ffc5ae12)  
+![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/bc7aaef6-b08b-43ee-8c8f-e11601889a46) 
+
+## Liste de Toutes les Targets Autorisées (TTA):
+![dowzzqnload](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b2c3b4e8-fed2-480b-9cee-77057617d2e8)  
+![z](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e1feb3e2-9d4f-4310-8b89-1246ee1a76bf)  
+
+![dowdnload](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/79c1ae7b-8adb-4488-9e63-4667ecbbc782)
+
+## Une situation loin d'être nouvelle
+  
+![downdqzload](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/77f1d478-f0ee-469a-b8f4-c908e75a0554)  
+
+![downlqzdqzoad](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e5acdd5d-d554-476b-96fa-13d952e205a3)
