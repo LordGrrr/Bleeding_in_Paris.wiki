@@ -10,8 +10,8 @@
 * Un théâtre médiatique à ciel ouvert ou l'illusion est reine.   
 * Une conscience de Nous-tous qui se nourrie de l'émotion des autres sous forme d'Élite Vampirisant les rêves, les envies, les idées, et toutes forme de notions humaines qui tiennent à cœur.  (cf. Amphétamine, mdma, et toutes sortes de trucs qui défonce la gueule).
    
-![info-jdd-pourquoi-emmanuel-macron-a-change-de-slogan-de-campagne-sur-son-affiche-officielle](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/74828ba2-c79a-45e6-9c08-ab6328edd85f)
-
+![info-jdd-pourquoi-emmanuel-macron-a-change-de-slogan-de-campagne-sur-son-affiche-officielle](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/74828ba2-c79a-45e6-9c08-ab6328edd85f)  
+Nous Tous(A) -> Sous-entendu: _Et les autres?_(B)
 
 Macron n'est pas de _Rothschild_ mais du [lycée Charlemagne](https://fr.wikipedia.org/wiki/Lyc%C3%A9e_Charlemagne) où il y fit la rencontre de sa professeur de théâtre, alias Brigitte Trogneux.
 
