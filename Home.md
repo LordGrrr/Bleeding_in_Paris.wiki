@@ -1,11 +1,12 @@
 # Welcome to the Bleeding_in_Paris wiki!
-[```ruby
+```ruby
 Last update:
 01:38
 lundi 4 septembre 2023 (UTC+2)
 Heure (Paris)
-```](https://www.google.com/search?q=time&sca_esv=562402857&ei=_Rj1ZM2vGPLtkdUPsrGyMA&ved=0ahUKEwiNosKkzo-BAxXydqQEHbKYDAYQ4dUDCA8&uact=5&oq=time)
-_It's gonna be bloody!_
+```
+  
+_**It's gonna be bloody!**_
   
 ## Avant-Propos
 [Jump](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/II.-Avant-Propos-(2023))
