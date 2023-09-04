@@ -53,8 +53,8 @@ Set-Director: FB (sous-directeur d'Havas)
 ##
 # Menteur Psycho-actif ≠ Intelligent
 
-Amphétamine XXL-temporel contenue par MDMA, pour brûler les champs du cohérent avec soi-même et son enfance, son passé.  
-Anxiolytique à gogo pour tout faire passer..
+Amphétamine sur des dizaines d'années contenue par MDMA, pour brûler les champs du cohérent avec soi-même et son enfance, son passé.  
+Anxiolytique à gogo pour mixer le tout, pour faire passer _la pilule_ ...
 
 ## Une conséquence relativement intéressante
 Les **Menteurs Psycho-actif** possèdent un **BUG** en commun, il est de nature temporel...   
