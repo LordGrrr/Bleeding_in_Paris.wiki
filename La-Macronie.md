@@ -32,7 +32,7 @@ N'ayant aucun pouvoir constitutionnel, La Macronie n'a comme seule fonction de g
 ## Doctrine out-dated
 ### Doxas errantes dans les psychés _mâles_ rangées
 * "Qui ne dit rien consent."
-* "Caché moi ce sein que je ne serais voir."
+* "Caché moi ce sein que je ne serais voir." (ça c'est madame)
 * "Mettre la poussière sous le tapis."
 * "Politique de la terre-brulée."
 * "Une _bonne_ guerre, ça relance l'économie." (Pourquoi ? Y aurait-il un problème avec l'économie ?)
