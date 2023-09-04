@@ -41,6 +41,319 @@ Set-Director: FB (sous-directeur d'Havas)
 ![agiphy](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/0964e5d3-8d71-453f-982b-e7908f8fb6d0)  
 
 [![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/2d20fe15-e035-4a53-a762-0ab6b3a08ab9)](https://drive.google.com/file/d/1aslpZjfcM9qK0vkmUXIm-MkCunQAoaPL/view?usp=sharing)
+# Menteur Psycho-actif ≠ Intelligent
+
+Amphétamine XXL-temporel contenue par MDMA, pour brûler les champs du cohérent avec soi-même et son enfance, son passé.  
+Anxiolytique à gogo pour tout faire passer..
+
+## Mister Henry Rollins
+
+[![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b4e75322-79d4-496d-a570-24e8fde8bee0)](https://youtu.be/Y3ts7DbznMI?si=04SMAKrDm8MAAmnP)  
+### Liar (1994)
+**Chanson de Rollins Band**  
+ 
+tu penses que tu vas vivre ta vie seul  
+> you think you're gonna to live your life alone
+  
+dans la noirceur  
+> in darkness
+  
+et l'isolement
+> and seclusion
+
+Ouais je sais
+> yeah I know
+
+tu es allé là-bas
+> you've been out there
+
+j'ai essayé de me mêler à ces animaux
+> tried to mix with those animals
+
+et ça t'a laissé plein de confusion humiliée
+> and it just left you full of humiliated confusion
+
+alors tu rentres à la maison en titubant
+> so you stagger back home
+
+et n'attends rien
+> and wait for nothing
+
+mais le raffinement solitaire de ta chambre te rejette dans la rue
+> but the solitary refinement of your room spits you back out onto the street
+
+et maintenant tu es désespéré
+> and now you're desperate
+
+et qui a besoin de contact humain
+> and in need of human contact
+
+et puis
+> and then
+
+tu me rencontres
+> you meet me
+
+et ton monde entier change
+> and your whole world changes
+
+parce que tout ce que je dis est tout ce que tu as toujours voulu entendre
+> because everything I say is everything you've ever wanted to hear
+
+donc tu abandonnes toutes tes défenses et tu abandonnes toutes tes peurs
+> so you drop all your defenses and you drop all your fears
+
+et tu me fais entièrement confiance
+> and you trust me completely
+
+je suis parfait
+> I'm perfect
+
+dans tous les sens
+> in every way
+
+parce que je te fais sentir si fort et si puissant à l'intérieur
+> cause I make you feel so strong and so powerful inside
+
+tu te sens tellement chanceux
+> you feel so lucky
+
+mais ton ego obscurcit la réalité
+> but your ego obscures reality
+
+et tu ne prends jamais la peine de te demander pourquoi
+> and you never bother to wonder why
+
+les choses vont si bien
+> things are going so well
+
+tu veux savoir pourquoi ?
+> you wanna know why?
+
+parce que je suis un menteur
+> cause I'm a liar
+
+ouais, je suis un menteur
+> yeah I'm a liar
+
+Je vais t'arracher l'esprit
+> I'll tear your mind out
+
+Je vais brûler ton âme
+> I'll burn your soul
+
+Je vais te transformer en moi
+> I'll turn you into me
+
+Je vais te transformer en moi
+> I'll turn you into me
+
+parce que je suis un menteur, un menteur
+> cause I'm a liar, a liar
+
+un menteur, un menteur
+> a liar, a liar
+Je me cacherai derrière un sourire
+> I'll hide behind a smile
+
+et des yeux compréhensifs
+> and understanding eyes
+
+et je te dirai des choses que tu sais déjà
+> and I'll tell you things that you already know
+
+pour que tu puisses dire
+> so you can say
+
+Je m'identifie vraiment à toi, tellement
+> I really identify with you, so much
+
+et tout le temps où tu as besoin de moi
+> and all the time that you're needing me
+
+c'est juste le moment où je te saigne
+> is just the time that I'm bleeding you
+
+tu ne comprends pas encore ?
+> don't you get it yet?
+
+Je viendrai à toi comme une affliction
+> I'll come to you like an affliction
+
+et je te quitterai comme une dépendance
+> and I'll leave you like an addiction
+
+tu ne m'oublieras jamais
+> you'll never forget me
+
+tu veux savoir pourquoi ?
+> you wanna know why?
+
+parce que je suis un menteur
+> cause I'm a liar
+
+ouais, je suis un menteur
+> yeah I'm a liar
+
+Je vais t'arracher l'esprit
+> I'll rip your mind out
+
+Je vais brûler ton âme
+> I'll burn your soul
+
+Je vais te transformer en moi
+> I'll turn you into me
+
+Je vais te transformer en moi
+> I'll turn you into me
+
+parce que je suis un menteur, un menteur
+> cause I'm a liar, a liar
+
+menteur, menteur, menteur, menteur
+> liar, liar, liar, liar
+Je ne sais pas pourquoi je ressens le besoin de mentir
+> I don't know why I feel the need to lie
+
+et te cause tellement de douleur
+> and cause you so much pain
+
+c'est peut-être quelque chose à l'intérieur
+> maybe it's something inside
+
+c'est peut-être quelque chose que je ne peux pas expliquer
+> maybe it's something I can't explain
+
+parce que tout ce que je fais
+> cause all I do
+
+c'est te gâcher et te mentir
+> is mess you up and lie to you
+
+je suis un menteur
+> I'm a liar
+
+oh, je suis un menteur
+> oh, I am a liar
+si tu me donnes une chance de plus
+> if you'll give me one more chance
+
+Je jure que je ne te mentirai plus jamais
+> I swear that I will never lie to you again
+
+parce que maintenant je vois le pouvoir destructeur d'un mensonge
+> because now I see the destructive power of a lie
+
+ils sont plus forts que la vérité
+> they're stronger than truth
+
+Je ne peux pas croire que je t'ai déjà blessé
+> I can't believe I ever hurt you
+
+Je jure
+> I swear
+
+Je ne te mentirai plus jamais, s'il te plaît
+> I will never lie to you again, please
+
+donne-moi juste une chance de plus
+> just give me one more chance
+
+Je ne te mentirai plus jamais
+> I will never lie to you again
+
+Je jure
+> I swear
+
+que je ne mentirai jamais
+> that I will never tell a lie
+
+Je ne mentirai jamais
+> I will never tell a lie
+
+non non
+> no, no
+
+ha ha ha ha ha hah haa haa haa haaa
+> ha ha ha ha ha hah haa haa haa haaa
+
+connard
+> sucker
+
+connard!
+> sucker!
+
+oh, connard
+> oh, sucker
+
+Je suis un menteur
+> I am a liar
+
+ouais, je suis un menteur
+> yeah, I am a liar
+
+Oui j'aime ça
+> yeah I like it
+
+Je me sens bien
+> I feel good
+
+ohh je suis un menteur
+> ohh I am a liar
+
+Ouais
+> yeah
+
+je ments
+> I lie
+
+je ments
+> I lie
+
+je ments
+> I lie
+
+oh, je mens
+> oh, I lie
+
+oh je mens
+> oh I lie
+
+je ments
+> I lie
+
+Ouais
+> yeah
+
+ohhh je suis un menteur
+> ohhh I'm a liar
+
+je ments
+> I lie
+
+Ouais
+> yeah
+
+J'aime ça
+> I like it
+
+Je me sens bien
+> I feel good
+
+je mentirai encore
+> I'll lie again
+
+et encore
+> and again
+
+Je mentirai encore et encore
+> I'll lie again and again
+
+et je continuerai de mentir
+> and I'll keep lying
+
+je promets
+> I promise
 
 ##
 # Blowfactory Dot Com with LordGrrr the Gamer
