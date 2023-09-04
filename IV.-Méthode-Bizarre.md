@@ -58,7 +58,7 @@ Anxiolytique à gogo pour tout faire passer..
 
 ## Mister Henry Rollins
 
-[![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b4e75322-79d4-496d-a570-24e8fde8bee0)](https://youtu.be/Y3ts7DbznMI?si=04SMAKrDm8MAAmnP)  
+[![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b4e75322-79d4-496d-a570-24e8fde8bee0)](https://youtu.be/GhKMVlHz9FQ?si=g_5yvuffcWVUM5J0)  
 ### Liar (1994)
 **Chanson de Rollins Band**  
  
