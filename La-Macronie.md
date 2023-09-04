@@ -36,7 +36,7 @@ N'ayant aucun pouvoir constitutionnel, La Macronie n'a comme seule fonction de g
 * "Mettre la poussière sous le tapis."
 * "Politique de la terre-brulée."
 * "Une _bonne_ guerre, ça relance l'économie." (Pourquoi ? Y aurait-il un problème avec l'économie ?)
-* ... Bref, les eugéniste et leur vision de cervelle fondue.
+* ... Bref, les eugénistes et leur vision de cervelle fondue.
 
 ### A travers les drogues de synthèse, l'horreur se prépare.
 **Attention a la _tombée_ de rideau, Sodome et Gomorrhe dans toute sa splendeur!**  
