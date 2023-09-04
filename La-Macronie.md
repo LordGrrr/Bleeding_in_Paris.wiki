@@ -37,7 +37,7 @@ N'ayant aucun pouvoir constitutionnel, La Macronie n'a comme seule fonction de g
 **A travers les drogues de synthèse, l'horreur se prépare. Attention au levé de rideau, Sodome et Gomorrhe dans toute sa splendeur!**  
 ![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e4ca76bc-e9d4-4b7e-9de9-4c3ba650d693)
 
-Derrière le rideau, la bourgeoisie est tout simplement à vomir.  
+Derrière le rideau, la bourgeoisie.fr est tout simplement à vomir.  
 ![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b45626f6-74f0-45ce-8db1-2710031fef75)
 
 ### Dormez braves gens La Macronie mange vos enfants
