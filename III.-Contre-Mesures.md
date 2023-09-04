@@ -1,4 +1,5 @@
-
+_Message personnel au Connardasses de merde persuader qu'elles peuvent changer la nature des hommes, donc leur regard, par une action endogène:_ 
+**Arrêter de rêver bandes de conne cela est tout simplement IMPOSSIBLE!!!!!!!**
 ### Le regard de l'autre n'_EXISTE_ pas. C'est une Construction.
 ### Le Regard de l'autre est une Sensation. Ça, ça _EXISTE_.
 ##
