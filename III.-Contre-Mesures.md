@@ -2,7 +2,7 @@ _Message personnel aux Connardasses de merde persuader qu'elles peuvent changer 
 **Arrêtez de rêver bandes de connes cela est tout simplement IMPOSSIBLE!!!!!!!**
 
 Vous pêtez tout simplement plus haut que votre cul de merde bandes de sous-merdes à la cervelle défaite!  
-N'est-ce pas Paula et Fede? Je vus garde un chien de ma chienne bande de petites merdeuses 👍 
+N'est-ce pas Paula et Fede? Je vous garde un chien de ma chienne bande de petites merdeuses 👍 
 ##
 ### Le regard de l'autre n'_EXISTE_ pas. C'est une Construction.
 ### Le Regard de l'autre est une Sensation. Ça, ça _EXISTE_.
