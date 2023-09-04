@@ -1,9 +1,18 @@
 
-### Le Conseil n'est pas Payeur.
-du même ordre
-### Les Promesses n'Engagent que ceux qui y Croient.
 
-Du coup, un tiens vaut mieux que deux tu l'auras...
+
+
+
+## Annonce du Livre de Les Nuls:  
+### _"Vous voulez ressembler à Marylin Monroe en 1 heure?"_  
+**Ecrivez à:  
+"J'y crois c'est déjà bien  
+  Cedex zoby la mouche"**
+  
+du même ordre:
+* **Le Conseil n'est pas Payeur.**
+* **Les Promesses n'Engagent que ceux qui y Croient.**  
+> **Du coup, un tiens vaut mieux que deux tu l'auras...**  
 ##
 
 ### Le regard de l'autre n'_EXISTE_ pas. C'est une Construction.
