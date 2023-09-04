@@ -94,7 +94,7 @@ Mort par prévention administrative avant 18 ans ou les dégâts collatéraux de
   
 **Force doit rester à la Loi** en fonction d'un contexte. L'arme ne sert qu'a une réponse **Direct** (cf.[ _Taxi driver_](https://en.wikipedia.org/wiki/Taxi_Driver)).
   
-Le principe de Domination ramène ici l'Individu à son Corps, à sa Hiérarchie (type pyramidale) et doit s'effacer au **Profit** du [_**Tronc-Commun**_](https://www.google.com/search?q=tronc+commun) qui lui s'organise à l'Horizontal.
+Le principe de Domination ramène ici l'Individu à son Corps, à sa Hiérarchie (type pyramidale) et doit s'effacer au **Profit** du _**Tronc-Commun**_ qui lui s'organise à l'Horizontal.
 
 # Urbanisme
 ## Trajectoires
