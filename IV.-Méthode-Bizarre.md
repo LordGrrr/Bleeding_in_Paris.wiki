@@ -61,7 +61,7 @@ Une fois l'Inter psyché-conscience bien _**défoncé**_, [**Volonté**](https:/
 ## Une conséquence relativement intéressante
 Les **Menteurs Psycho-actif** possèdent un **BUG** en commun, il est de nature temporel et impose un _**post-binding**_ plus où moins intense pour coller à l'**Actuel**. 
 
-### Where's my money Bleeders!
+### Laurent Beysson says: _"Where's my money Bleeders!"_
 ![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/f19df1c5-f25d-48e9-bf17-8e5f212dbcb4)
 
 
