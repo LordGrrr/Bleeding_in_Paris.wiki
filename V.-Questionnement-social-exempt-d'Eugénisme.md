@@ -59,6 +59,4 @@ Sur deux personnages, au moins un est autre que soi.
 * **A** _"Sinon, vous saurez que la porte de **`l'espèce Humaine`** est grande ouverte."_
 
 
-##
-##
-_Love 2 Paula & Fede_ :two_hearts:
+## 
