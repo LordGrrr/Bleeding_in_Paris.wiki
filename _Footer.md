@@ -1,6 +1,9 @@
 [**2014** - dahofficial.com](https://dahofficial.com/wordpress/2015/08/life-on-diskonoir-tour-by-etienne/)  
 [![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/635c8b8c-f052-4560-be38-69113df11446)  
-Link](https://youtu.be/ESy_JHrT-d4?si=joRiIGip59cfOES6) 
+Link](https://youtu.be/ESy_JHrT-d4?si=joRiIGip59cfOES6)   
+**2014**  
+![10704064_10153168274939447_6618839542053050265_n](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/95c922a0-4f6f-4a70-bd15-a4eca6f2c405)  
+
    
 [**Après 2018** - atelier des lumières](https://serielimitee.lesechos.fr/culture/agenda/la-soiree-serie-limitee-a-latelier-des-lumieres-1778538)  
 [  ![image](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/4599099a-46c7-4bfd-a3f0-0eab9ad0fe04)  
