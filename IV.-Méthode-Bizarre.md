@@ -52,12 +52,12 @@ Set-Director: FB (sous-directeur d'Havas)
 
 ##
 # Menteur Psycho-actif ≠ Intelligent
-
-Amphétamine sur des dizaines d'années contenue par MDMA, pour brûler les champs du cohérent avec soi-même et son enfance, son passé.  
+## Amphétamine
+**Amphétamine** sur des dizaines d'années contenue par **MDMA**, pour brûler les champs du cohérent avec soi-même et son enfance, son passé.  
 Anxiolytique à gogo pour mixer le tout, pour faire passer _la pilule_ ...
 
 ## Une conséquence relativement intéressante
-Les **Menteurs Psycho-actif** possèdent un **BUG** en commun, il est de nature temporel...   
+Les **Menteurs Psycho-actif** possèdent un **BUG** en commun, il est de nature temporel et impose un post-binding plus où moins intense pour coller à l'**Actuel**. 
 
 ### Where's my money Bleeders!
 ![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/f19df1c5-f25d-48e9-bf17-8e5f212dbcb4)
