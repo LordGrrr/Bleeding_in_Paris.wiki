@@ -53,8 +53,10 @@ Set-Director: FB (sous-directeur d'Havas)
 ##
 # Menteur Psycho-actif ≠ Intelligent
 ## Amphétamine
-**Amphétamine** sur des dizaines d'années contenue par **MDMA**, pour brûler les champs du cohérent avec soi-même et son enfance, son passé.  
-Anxiolytique à gogo pour mixer le tout, pour faire passer _la pilule_ ...
+**Amphétamine** sur des dizaines d'années contenue par **MDMA**, pour brûler les champs du cohérent avec soi-même et son enfance, son passé, de son présent.  
+Anxiolytique à gogo pour mixer le tout, pour faire passer _la pilule_.  
+
+Une fois l'Inter psyché-conscience bien _**défoncé**_, [**Volonté**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#les-programmes-de-la-nature) choisie un peu près ce qu'elle veut!
 
 ## Une conséquence relativement intéressante
 Les **Menteurs Psycho-actif** possèdent un **BUG** en commun, il est de nature temporel et impose un _**post-binding**_ plus où moins intense pour coller à l'**Actuel**. 
