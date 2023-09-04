@@ -23,7 +23,13 @@ L'**Interprétation** avec absence de vérification où tout simplement avec imp
 ## Face au Dégoût
 Il nous faudra garder **la Raison**. C.à.d. par **le** cheminement _(masculin)_ et **la** déduction _(féminin)_ .
 ##
-# Topologie Primitive Yeurky
+## Topologie Primitive
+
+> **Private Content**
+   
+<details>  
+<summary>Yeurky</summary>  
+
 ## No_Name
 [![Transfert psychique](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/2c72d3a9-9d47-44b6-bbc1-fb50b414fff8)](https://drive.google.com/file/d/17LhPZX2cZXfIFSzdfnznTHP88_A17IEK/view?usp=drive_link)
 ```ruby
@@ -41,6 +47,10 @@ Set-Director: FB (sous-directeur d'Havas)
 ![agiphy](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/0964e5d3-8d71-453f-982b-e7908f8fb6d0)  
 
 [![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/2d20fe15-e035-4a53-a762-0ab6b3a08ab9)](https://drive.google.com/file/d/1aslpZjfcM9qK0vkmUXIm-MkCunQAoaPL/view?usp=sharing)
+  
+</details>  
+
+##
 # Menteur Psycho-actif ≠ Intelligent
 
 Amphétamine XXL-temporel contenue par MDMA, pour brûler les champs du cohérent avec soi-même et son enfance, son passé.  
@@ -358,7 +368,8 @@ je promets
 ##
 # Blowfactory Dot Com with LordGrrr the Gamer
   
-![passeport](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/f666ae32-764a-4c4b-aada-e7ebef182fff)
+![passeport](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/f666ae32-764a-4c4b-aada-e7ebef182fff)  
+![14524982_1774419689496792_5118348960332451726_o](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/2f13d196-7d49-41bd-a9e3-c12dba7461a5)
 
 ## Nuit Blanche
 ### Fundation EDF Paris (2016-2017?)
@@ -372,6 +383,5 @@ je promets
 [![digiFB](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/dfef0b08-ba02-4629-a4f6-f7a1a5d18c5a)](https://www.facebook.com/lbeysson)
 
 [![japon](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/79185edd-ecca-4cdf-bd37-428cd0c54a0d)](https://fb.watch/mBuBvCm0EP/)  
+[![17835127_1871170689821691_8046648784684383605_o](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/80ce2815-267e-407c-879d-c0460275f1c6)](https://www.facebook.com/blowfactory.studio/photos/a.1578951272376969/1871170689821691/)
 
-[https://blowfactory.com/project/japon/ **???**](https://blowfactory.com/project/japon/)  
-[Why? and How?](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0%E2%96%A0%E2%96%A0-Need-Feedback-ASAP-before-Demontage-d%C3%A9finitif)
