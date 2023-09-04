@@ -1,4 +1,4 @@
-_Message personnel au Connardasses de merde persuader qu'elles peuvent changer la nature des hommes, donc leur regard, par une action endogène:_ 
+_Message personnel aux Connardasses de merde persuader qu'elles peuvent changer la nature des hommes, donc leur regard, par une action endogène:_ 
 **Arrêtez de rêver bandes de connes cela est tout simplement IMPOSSIBLE!!!!!!!**
 
 Vous pêtez tout simplement plus haut que votre cul de merde bandes de sous-merdes à la cervelle défaite!
