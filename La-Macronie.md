@@ -28,6 +28,8 @@ N'ayant aucun pouvoir constitutionnel, La Macronie n'a comme seule fonction de g
 > non-debrief: Pas d'hier, pas de demain.
 # Paris & le _Social Design_
 **Les mœurs de la sphère Politique mélanger à l'ambiance petite ville bourgeoise de Province**  
+## Doctrine out-dated
+### Doxas errantes dans les psychés _mâles_ rangées
 * "Qui ne dit rien consent."
 * "Caché moi ce sein que je ne serais voir."
 * "Mettre la poussière sous le tapis."
