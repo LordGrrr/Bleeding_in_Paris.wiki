@@ -43,7 +43,8 @@ Jean de la Fontaine](https://fr.wikipedia.org/wiki/Jean_de_La_Fontaine)
 
 ## La notion de Transitif
 > Jean de la Fontaine lu par un... lecteur.  
-Sur deux personnages, au moins une est autre que soi.
+
+Sur deux personnages, au moins un est autre que soi.
 
 * **monsieur à madame**: _"Je pense que vous pensez qu'il pense que nous pensons que vous pensez qu'elles pensent."_
 * * **réponse de madame**: _"Je pense que vous êtes chiant monsieur."_
