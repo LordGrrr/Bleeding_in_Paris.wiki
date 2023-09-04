@@ -4,7 +4,7 @@
 ##
 
 
-## Annonce du Livre de Les Nuls:  
+## Annonce du [ le Livre de Les Nuls](https://www.amazon.fr/Nuls-livre/dp/2226048847):  
 ### _"Vous voulez ressembler à Marylin Monroe en 1 heure?"_  
 **Ecrivez à:  
 "J'y crois c'est déjà bien  
