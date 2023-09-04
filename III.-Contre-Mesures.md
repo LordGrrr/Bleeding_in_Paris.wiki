@@ -1,5 +1,8 @@
 
-
+### Le Conseil n'est pas Payeur.
+du même ordre
+### Les Promesses n'Engagent que ceux qui y Croient
+##
 
 ### Le regard de l'autre n'_EXISTE_ pas. C'est une Construction.
 ### Le Regard de l'autre est une Sensation. Ça, ça _EXISTE_.
