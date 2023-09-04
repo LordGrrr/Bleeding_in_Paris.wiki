@@ -1,7 +1,9 @@
+
+### Le regard de l'autre n'_EXISTE_ pas. C'est une Construction.
+### Le Regard de l'autre est une Sensation. Ça, ça _EXISTE_.
+##
 ### Dans l'ensemble:
 **Il n'y a pas de gentil n'y de méchant. Il n'y a que des mauvais comportements.**
-
-##
 
 
 ## Annonce du [ le Livre de Les Nuls](https://www.amazon.fr/Nuls-livre/dp/2226048847):  
@@ -16,9 +18,6 @@ du même ordre:
 > **Du coup, un tiens vaut mieux que deux tu l'auras...**  
 ##
 
-### Le regard de l'autre n'_EXISTE_ pas. C'est une Construction.
-### Le Regard de l'autre est une Sensation. Ça, ça _EXISTE_.
-##
 
 ### Les petits cerveaux jugent plus qu'ils ne réfléchissent.
 Sous-entendu pas besoin d'aller vérifier ou même encore de demander les yeux dans les yeux.
