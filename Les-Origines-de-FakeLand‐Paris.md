@@ -2,6 +2,7 @@
 Démontage de la Société en Cours (Work in progress)...**
 
 * La pollution environnementale liée à l'industrie pharmaceutique.
+* Education sous anxiolytique pendant la tendre enfance.
 * Usage de drogue de synthèse pendant la puberté.
 * Utilisation d'hormones de croissance par pression social.
 * ...  
