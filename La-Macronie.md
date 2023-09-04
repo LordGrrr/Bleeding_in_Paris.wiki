@@ -37,7 +37,7 @@ N'ayant aucun pouvoir constitutionnel, La Macronie n'a comme seule fonction de g
 * "Une _bonne_ guerre, ça relance l'économie." (Pourquoi ? Y aurait-il un problème avec l'économie ?)
 * ... Bref, les eugéniste et leur vision de cervelle fondue.
 
-**A travers les drogues de synthèse, l'horreur se prépare. Attention au levé de rideau, Sodome et Gomorrhe dans toute sa splendeur!**  
+**A travers les drogues de synthèse, l'horreur se prépare. Attention a la _tombée_de rideau, Sodome et Gomorrhe dans toute sa splendeur!**  
 ![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e4ca76bc-e9d4-4b7e-9de9-4c3ba650d693)
 
 Derrière le rideau, la bourgeoisie.fr est tout simplement à vomir.  
