@@ -1,7 +1,9 @@
 
 ### Le Conseil n'est pas Payeur.
 du même ordre
-### Les Promesses n'Engagent que ceux qui y Croient
+### Les Promesses n'Engagent que ceux qui y Croient.
+
+Du coup, un tiens vaut mieux que deux tu l'auras...
 ##
 
 ### Le regard de l'autre n'_EXISTE_ pas. C'est une Construction.
