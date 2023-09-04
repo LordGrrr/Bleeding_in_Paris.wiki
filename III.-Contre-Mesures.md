@@ -1,7 +1,8 @@
 _Message personnel aux Connardasses de merde persuader qu'elles peuvent changer la nature des hommes, donc leur regard, par une action endogène:_ 
 **Arrêtez de rêver bandes de connes cela est tout simplement IMPOSSIBLE!!!!!!!**
 
-Vous pêtez tout simplement plus haut que votre cul de merde bandes de sous-merdes à la cervelle défaite!
+Vous pêtez tout simplement plus haut que votre cul de merde bandes de sous-merdes à la cervelle défaite!  
+N'est-ce pas Paula et Fede?
 ##
 ### Le regard de l'autre n'_EXISTE_ pas. C'est une Construction.
 ### Le Regard de l'autre est une Sensation. Ça, ça _EXISTE_.
