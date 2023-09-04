@@ -8,6 +8,8 @@
 
 ## Annonce du [ le Livre de Les Nuls](https://www.amazon.fr/Nuls-livre/dp/2226048847):  
 ### _"Vous voulez ressembler à Marylin Monroe en 1 heure?"_  
+![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/122ec229-39d8-4716-a155-ba3bdba67691)  
+
 **Ecrivez à:  
 "J'y crois c'est déjà bien  
   Cedex zoby la mouche"**
