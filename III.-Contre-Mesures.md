@@ -1,6 +1,7 @@
+### Dans l'ensemble:
+**Il n'y a pas de gentil n'y de méchant. Il n'y a que des mauvais comportements.**
 
-
-
+##
 
 
 ## Annonce du Livre de Les Nuls:  
