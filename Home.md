@@ -15,6 +15,9 @@ _**It's gonna be bloody!**_
 Je prône une **destruction** de la France Macronienne et Eugéniste. Avec elle, **le démontage de la Vème république** qui à malheureusement laissée passé la Macronie.  
 **Sauvons ce qu'il reste...**
 
+📦 Décentralisation de l'école. 
+📦 Séparation de l'État sur la Justice et les Médias.
+
 ### Car [j'accuse](https://fr.wikipedia.org/wiki/J%27accuse%E2%80%A6_!) d'avoir de fort soupçons qu'Emmanuel Macron soit un tueur d'enfants avec une petit plus que les autres n'ont pas pour avoir tuer sa propre Maman.
 _(Juridiquement subtile n'est-ce pas ?)_ 
 
