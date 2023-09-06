@@ -1,11 +1,8 @@
-## _Contre Mesure_
+## _Contre Mesure_ / SECURITY
 ![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/575f7254-c2d7-4540-9e50-1e2a9e7a1982)  
 ### Un _Technocrate_, c'est quelqu'un qui te demande ce qu'il te manque pour t'expliquer comment t'en passer.
 
 ***
-
-[![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/4acc15e5-0cd9-4535-99fe-e0a32c05facd)](https://fr.wikipedia.org/wiki/Hellraiser)
-
 
 ##
 * 22% du XXIème de cramé. (1/09/2023)  
@@ -46,12 +43,20 @@ N'ayant aucun pouvoir constitutionnel, La Macronie n'a comme seule fonction de g
 **Attention a la _tombée_ de rideau, Sodome et Gomorrhe dans toute sa splendeur!**  
 ![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e4ca76bc-e9d4-4b7e-9de9-4c3ba650d693)
 
+Soumission de madame à travers la **torture** sous mdma, ecstasy et GHB savamment dosé.  
+Le mdma augmente la rémanence sensorielle.  
+l'Ecstasy active le système nerveux secondaire.  
+Le GHB empêche de mémorisé l'instant présent (amnésie, black-out).
+
+Ainsi, monsieur peut **torturer** le corps de madame qui n'en garde pas de trace consciente et reste sujette **psycho-activement au souvenir de monsieur**.
+  
 ### Derrière le rideau, la bourgeoisie.fr est tout simplement à vomir.  
 [![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b45626f6-74f0-45ce-8db1-2710031fef75)  
 Rage Against the Machine - Killing In The Name - 1993](https://www.youtube.com/watch?v=8de2W3rtZsA&ab_channel=RaymondJE)
 
-### Dormez braves gens La Macronie mange vos enfants
-_Une rumeur court autour d'Emmanuel Macron. Il aurait assassiné sa propre mère..._
+### Dormez braves gens La Macronie mange vos enfants par lot générationnel
+
+[![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/4acc15e5-0cd9-4535-99fe-e0a32c05facd)](https://fr.wikipedia.org/wiki/Hellraiser)
 
 # Data Vrac
 Afin d'éviter que la mACRONIE ne [noie le poisson](https://www.google.com/search?q=noyer+le+poisson&oq=noyer+le+&gs_lcrp=EgZjaHJvbWUqBwgAEAAYgAQyBwgAEAAYgAQyBwgBEAAYgAQyBggCEEUYOTIHCAMQABiABDIHCAQQABiABDIHCAUQABiABDIHCAYQABiABDIHCAcQABiABDIHCAgQLhiABDIHCAkQABiABNIBCDMzOTBqMGo0qAIAsAIA&sourceid=chrome&ie=UTF-8), qqls elts d'Actuel...
