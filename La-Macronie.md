@@ -1,9 +1,13 @@
+## _Contre Mesure_
+![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/575f7254-c2d7-4540-9e50-1e2a9e7a1982)  
+### Un _Technocrate_, c'est quelqu'un qui te demande ce qu'il te manque pour t'expliquer comment t'en passer.
+
+***
 
 [![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/4acc15e5-0cd9-4535-99fe-e0a32c05facd)](https://fr.wikipedia.org/wiki/Hellraiser)
 
 
-# 
-
+##
 * 22% du XXIème de cramé. (1/09/2023)  
 * Un véritable désert de **Larme**.  
 * Le Vivant convertie en objet pour possédant et donc **jetable**.  
@@ -32,7 +36,7 @@ N'ayant aucun pouvoir constitutionnel, La Macronie n'a comme seule fonction de g
 ## Doctrine out-dated
 ### Doxas errantes dans les psychés _mâles_ rangées
 * "Qui ne dit rien consent."
-* "Caché moi ce sein que je ne serais voir." (ça c'est madame)
+* "Caché moi ce sein que je ne serais voir." (derrière le rideau)
 * "Mettre la poussière sous le tapis."
 * "Politique de la terre-brulée."
 * "Une _bonne_ guerre, ça relance l'économie." (Pourquoi ? Y aurait-il un problème avec l'économie ?)
