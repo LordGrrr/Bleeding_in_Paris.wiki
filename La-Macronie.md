@@ -13,7 +13,7 @@
    
 [![info-jdd-pourquoi-emmanuel-macron-a-change-de-slogan-de-campagne-sur-son-affiche-officielle](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/74828ba2-c79a-45e6-9c08-ab6328edd85f)  
 Menteur psycho-actif](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/IV.-M%C3%A9thode-Bizarre#menteur-psycho-actif--intelligent)  
-**A:** Nous Tous >> **B:** _Et les autres?_  
+**Nous Tous** sans les autres, sans les soi-disant inutiles.    
 
 Macron n'est pas de _Rothschild_ mais du [lycée Charlemagne](https://fr.wikipedia.org/wiki/Lyc%C3%A9e_Charlemagne) où il y fit la rencontre de sa professeur de théâtre, alias Brigitte Trogneux.
 
@@ -49,7 +49,9 @@ l'**Ecstasy** active le système nerveux secondaire et fait passé le plus médi
 Le **GHB** empêche progressivement de mémorisé l'instant présent (amnésie, black-out).
 
 Ainsi, monsieur peut **torturer** le corps de madame qui n'en garde pas de trace consciente et reste sujette **psycho-activement au souvenir de monsieur**.
-  
+Le tissu endocrinien féminin étant largement plus dense que celui du masculin, madame devient esclave de son propre corps!  
+Attention à la généralisation de ses pratiques connues depuis les années 90.
+
 ### Derrière le rideau, la bourgeoisie.fr est tout simplement à vomir.  
 [![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b45626f6-74f0-45ce-8db1-2710031fef75)  
 Rage Against the Machine - Killing In The Name - 1993](https://www.youtube.com/watch?v=8de2W3rtZsA&ab_channel=RaymondJE)
