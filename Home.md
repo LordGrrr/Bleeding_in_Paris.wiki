@@ -2,7 +2,7 @@ _Page en Construction (PC)_
 # Welcome to the Bleeding_in_Paris wiki!
 ```ruby
 Last update:
-18:55
+19:00
 mardi 6 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
