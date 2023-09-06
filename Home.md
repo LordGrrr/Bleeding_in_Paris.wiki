@@ -35,7 +35,7 @@ _**"L'ecstasy purifie l'âme des Femmes et détruit celle des hommes."**_
 ### Chem-sex Hétéro
 [![260px-Michelangelo_Caravaggio_065](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/69578a4a-f9e1-419f-ae59-23d8900da763)](https://it.wikipedia.org/wiki/Michelangelo_Buonarroti)
  
-Grâce à l'[Ecstasy](https://www.sfmu.org/toxin/DROGUES/MONOGRAP/ECSTASY/ECSTASY0.HTM), les Femmes sont renvoyées à l'état de femelles et deviennent la ** ⚠️ [serpillère sexuelle](https://fr.pornhub.com/model/ultrasadslut) ⚠️** de ces messieurs, comme par exemple madame **[Paula Guastella](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE))** originaire d'Argentine, avec monsieur **Renaud Hericord**.  
+Grâce à l'[Ecstasy](https://www.sfmu.org/toxin/DROGUES/MONOGRAP/ECSTASY/ECSTASY0.HTM), les Femmes sont renvoyées à l'état de femelles et deviennent la **⚠️ [serpillère sexuelle](https://fr.pornhub.com/model/ultrasadslut) ⚠️** de ces messieurs, comme par exemple madame **[Paula Guastella](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE))** originaire d'Argentine, avec monsieur **Renaud Hericord**.  
   
 J'affirme, pour l'avoir vécu au bureau de BlowFactoryDotCom pendant 14 mois, que la famille Hericord à plongé madame Guastella Onzari dans un _**aquarium à vase psychique**_ afin de l'asservir à leur 4 volontés et empêcher ainsi tout développement de son activité professionnel pour laquelle elle était venu en France.
   
