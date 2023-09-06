@@ -22,5 +22,5 @@ Et le tour est joué. Le reste n'est que **dorure/torture** et **belles paroles/
 Une aventure familiale vers l'enfer ou règne la terreur dans la psyché de madame à chaque seconde...  
 Tout cela n'est pas psychologique, (bandes d'egos de merde), mais **PSYCHO-ACTIF!!**
   
-### BEYSSON n'a qu'une envie, c'est de t'ôter la vie Renaud Hericord.
-_Qu'au moins cela soit dit!_
+### BEYSSON ne comprend pas comment une femme comme elle fait avec un type comme lui depuis le début!
+14 mois de collaboration et plusieurs voyage à travers l'Atlantique ni ont rien fait. Pour moi il y a **Arnaque au Vivant**.
