@@ -44,9 +44,9 @@ N'ayant aucun pouvoir constitutionnel, La Macronie n'a comme seule fonction de g
 ![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e4ca76bc-e9d4-4b7e-9de9-4c3ba650d693)
 
 Soumission de madame à travers la **torture** sous mdma, ecstasy et GHB savamment dosé.  
-Le mdma augmente la rémanence sensorielle.  
-l'Ecstasy active le système nerveux secondaire.  
-Le GHB empêche de mémorisé l'instant présent (amnésie, black-out).
+Le **mdma** augmente la rémanence sensorielle.  
+l'**Ecstasy** active le système nerveux secondaire et fait passé le plus médiocre pour un _Apollon_.  
+Le **GHB** empêche progressivement de mémorisé l'instant présent (amnésie, black-out).
 
 Ainsi, monsieur peut **torturer** le corps de madame qui n'en garde pas de trace consciente et reste sujette **psycho-activement au souvenir de monsieur**.
   
