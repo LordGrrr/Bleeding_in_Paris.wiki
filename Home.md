@@ -109,7 +109,7 @@ Le principe de Domination ramène ici l'Individu à son Corps, à sa Hiérarchie
 ...
 
 ## Laurent ALEXANDRE
-☠️ De jeunes _demi-dieu_ asservi aux et par de vieux chnoques cinoques et mystificateurs ☠️  
+☠️ De jeunes _demi-[dieux](https://youtu.be/yLGS4nJy070?si=phwp0surlq6SmE0d)_ asservi aux et par de vieux chnoques cinoques et mystificateurs ☠️  
 [![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b4ce6ed9-d5fc-4f35-9828-20c9aefc5304)  
 Extrait:_séquences sur les dieux et les inutiles d'Harari_ (3'17")](https://youtu.be/aMUuz99H-9I?si=ZTKPUncZ-w16Hbc9)
 * Mise en relation de la complexité du monde et des Gilets jaunes !?
