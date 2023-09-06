@@ -1,8 +1,9 @@
+_Page en Construction (PC)_
 # Welcome to the Bleeding_in_Paris wiki!
 ```ruby
 Last update:
-00:33
-mardi 5 septembre 2023 (UTC+2)
+18:30
+mardi 6 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
   
@@ -99,6 +100,17 @@ Mort par prévention administrative avant 18 ans ou les dégâts collatéraux de
   
 Le principe de Domination ramène ici l'Individu à son Corps, à sa Hiérarchie (type pyramidale) et doit s'effacer au **Profit** du _**Tronc-Commun**_ qui lui s'organise à l'Horizontal.
 
+# BoboLand _où le Référenciel Optique_
+## Les planques à Bourgeois
+De jeunes _demi-dieu_ asservi aux mystificateur
+### _Science_ Po et l'École Nationale d'Administration
+...  
+### École Médecine contre Ingénieur
+...
+
+## Lurent Alexandre
+☠️ 
+##
 # Urbanisme
 ## Trajectoires
 ### Chaos
