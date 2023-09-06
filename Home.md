@@ -2,8 +2,8 @@ _Page en Construction (PC)_
 # Welcome to the Bleeding_in_Paris wiki!
 ```ruby
 Last update:
-19:00
-mardi 6 septembre 2023 (UTC+2)
+01:31
+mardi 7 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
   
@@ -112,7 +112,7 @@ Le principe de Domination ramène ici l'Individu à son Corps, à sa Hiérarchie
 ## Les planques à Bourgeois
 
 ### _Science_ Po et l'École Nationale d'Administration
-...  
+Eugénisme.
 ### École Médecine contre Ingénieur
 ...
 
