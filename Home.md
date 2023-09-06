@@ -2,7 +2,7 @@ _Page en Construction (PC)_
 # Welcome to the Bleeding_in_Paris wiki!
 ```ruby
 Last update:
-18:48
+18:55
 mardi 6 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -16,8 +16,11 @@ Je prône une **destruction** de la France Macronienne et Eugéniste. Avec elle,
 **Sauvons ce qu'il reste...**
 
 📦 Décentralisation de l'école.  
+📦 Décorrélation des Administration Structurelle (Énergie, transport, ...) et Fonctionnelle (Citoyens et Résidents).  
+📦 Redonner l'autonomie à l'artisanat et aux petits commerces familiaux (mari et femme).  
+📦 Évolution fiscale en relation avec l'évolution Sociale et donc des mœurs (Couples et Trouples).    
 📦 Séparation de l'État sur la Justice et les Médias.  
-📦 Upgrade des Cerveaux franco-francais sur l'informatique et l'état de l'Art  
+📦 Upgrade des Cerveaux franco-francais sur l'informatique et l'état de l'Art.  
 
 ### Car [j'accuse](https://fr.wikipedia.org/wiki/J%27accuse%E2%80%A6_!) d'avoir de fort soupçons qu'Emmanuel Macron soit un tueur d'enfants et de personnes âgées, avec une petit plus que les autres n'ont pas pour avoir tuer sa propre Maman.
 _(Juridiquement subtile n'est-ce pas ?)_ 
