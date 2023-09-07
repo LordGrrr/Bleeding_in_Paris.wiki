@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-17:41
+19:30
 mardi 7 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -32,7 +32,7 @@ Macron n'est pas de _Rothschild_ mais du [lycée Charlemagne](https://fr.wikiped
 **Après**:  
 ![sss](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/53cd6bf1-01ec-4440-b8c0-afc15fb41e22)
 
-N'ayant aucun pouvoir constitutionnel, La Macronie n'a comme seule fonction de gérer le quotidien à travers sa façade médiatique. Les médias Français, appartenant pour la plus part à des familles Française, n'ont pas évoluer d'un yotta depuis plus de 20 ans. L'ambiance **AB Production** y a bel et bien mit son empreinte.  
+N'ayant aucun pouvoir constitutionnel, La Macronie n'a comme seule fonction de gérer le quotidien à travers sa façade médiatique. Les médias Français, appartenant pour la plus part à des familles Française, n'ont pas évoluer d'un yotta depuis plus de 30 ans. L'ambiance **AB Production** y a bel et bien mit son empreinte.  
 [![HetG](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/66b15a6a-1e17-4f20-9399-dad51dbeea66)](https://www.youtube.com/watch?v=uEobMNGI2pU&ab_channel=G%C3%A9n%C3%A9rationSitcoms)
 
 [Une actualité en chassant une autre](https://github.com/LordGrrr/Bleeding_in_Paris/wiki#etat-tueur-time-stamp-juillet-2023), un présent sans hier allant nul-part-ailleurs que dans l'oubli...
