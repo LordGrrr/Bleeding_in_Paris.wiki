@@ -129,7 +129,7 @@ Une sélection dit "Naturelle" ou l'intellect n'est clairement pas mit en avant 
 Extrait:_séquences sur les dieux et les inutiles d'Harari_ (3'17")](https://youtu.be/aMUuz99H-9I?si=ZTKPUncZ-w16Hbc9)
 * Mise en relation de la complexité du monde et des Gilets jaunes !?
 * * About the human world's complexity : [Carl Sagan testifying before Congress in 1985 on climate change](https://youtu.be/Wp-WiNXH6hI?si=Cpl7HBfJnzIERLSr)
-* Mise en avant d' l'intellectualisme flou. C.à.d. sans épistémologie avouée, autrement appeler Eugénisme.
+* Mise en avant de l'intellectualisme flou. C.à.d. sans épistémologie avouée, autrement appeler Eugénisme.
 * * [Albert Einstein said "I agree" , Color Video (par deep-learning)](https://youtu.be/eHk_Y8bu13w?si=-iEs6WGvqxbfBxOK)
 * * [Richard Feynman - The World from another point of view](https://youtu.be/GNhlNSLQAFE?si=bUrysD-P6iKoMmq5)
 * * [Humility - Carl Sagan](https://youtu.be/o8GA2w-qrcg?si=0TsgNjvpd-ivKFC3)
