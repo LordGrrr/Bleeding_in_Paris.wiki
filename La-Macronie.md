@@ -34,6 +34,7 @@ N'ayant aucun pouvoir constitutionnel, La Macronie n'a comme seule fonction de g
 ## Doctrine out-dated
 ### Doxas errantes dans les psychés _mâles_ rangées
 * "Qui ne dit rien consent." (Tais-toi et fait ce qu'on te dit)
+* * A ne pas confondre  avec un "accord tacite " (sous=entendu, pour l'instant,  JE n'es (Jeunet) rien à dire...,etc.)[je n'AI] PUNTO FINAL.
 * "Caché moi ce sein que je ne serais voir." (derrière le rideau)
 * "Mettre la poussière sous le tapis." (Pas vu pas pris)
 * "Politique de la terre-brulée." (C'est comme ça et pas autrement)
