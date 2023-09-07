@@ -22,7 +22,8 @@ Je prône une **destruction** de la France Macronienne et Eugéniste. Avec elle,
 📦 Évolution fiscale en relation avec l'évolution Sociale et donc des mœurs (Couples et Trouples, ...).    
 
 📦 **Upgrade des Cerveaux franco-français sur l'informatique et l'état de l'Art.**  Ne serait-ce que pour éviter ce genre de [chose](https://www.sciencespo.fr/college/fr/formations/bachelor-arts-sciences/ufr-mathematiques-universite-paris)
-
+📦  more and more.  
+  
 _**Laurent BEYSSON**_
 ##
 # Vème République
