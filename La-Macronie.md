@@ -5,12 +5,6 @@ Last update:
 mardi 7 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
-```ruby
-Last update:
-17:41
-mardi 7 septembre 2023 (UTC+2)
-Heure (Paris)
-```
 
 ## _Contre Mesure_ / SECURITY
 [![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/575f7254-c2d7-4540-9e50-1e2a9e7a1982)  
