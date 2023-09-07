@@ -38,6 +38,7 @@ N'ayant aucun pouvoir constitutionnel, La Macronie n'a comme seule fonction de g
 [Une actualité en chassant une autre](https://github.com/LordGrrr/Bleeding_in_Paris/wiki#etat-tueur-time-stamp-juillet-2023), un présent sans hier allant nul-part-ailleurs que dans l'oubli...
 > non-debrief: Pas d'hier, pas de demain.
 # Paris & le _Social Design_
+### HavasEvent et son sous-directeur Frédéric Bault
 **Les mœurs de la sphère Politique mélanger à l'ambiance petite ville bourgeoise de Province**  
 ## Doctrine out-dated
 ### Doxas errantes dans les psychés _mâles_ rangées
