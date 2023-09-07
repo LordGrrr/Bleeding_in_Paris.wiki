@@ -38,7 +38,7 @@ Depuis le  4 octobre 1958, **soit 12 ans après la libération de Paris** par la
 ## Futur, C.à.d. la Jeunesse au Présent
 ### Opportunités, les Drogues de Synthèse
 _**"L'ecstasy purifie l'âme des Femmes et détruit celle des hommes."**_  
-> Conséquence: Madame vie dans les tours de salauds.
+> Conséquence: Madame vie dans les tours de [salauds](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/La-Macronie#a-travers-les-drogues-de-synth%C3%A8se-lhorreur-se-pr%C3%A9pare).
 ### Chem-sex Hétéro
 [![260px-Michelangelo_Caravaggio_065](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/69578a4a-f9e1-419f-ae59-23d8900da763)](https://it.wikipedia.org/wiki/Michelangelo_Buonarroti)
  
