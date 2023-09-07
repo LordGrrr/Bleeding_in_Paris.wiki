@@ -16,7 +16,7 @@ Se devant de mémoriser ses erreurs et ses fautes, l'animal non-humain ne peut r
 ![affichage](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/772f0870-d507-417b-b36a-5dadde418bf3)  
 Le [**fil rouge** est un fil uni-personnel](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience#par-conscience-fil-rouge). Il représente la barrière de Sang entre la mère et l'enfant. Le système sanguin d'un mamifère lui est unicitaire.    
 
-Ici sur cette affiche, on observe clairement une équipe de jeune actif dans un "escape-game" se jetant **(où courant après)** une pelotte de laine rouge pour l'ensemble du collectif _chacun-pour-soi_ essayant de naviguer dans un égout. Le **fil rouge** n'est clairement pas le leur et donc inévitablement celui du **loup** aguicheur. Le masque de chat transpose l'anonymat et l'individu se voit être mise en mouvement tel une [sourie et son fromage](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/IV.-Les-Jeux#le-jeu-du-chat-et-de-la-sourie-et-du-fromage). 
+Ici sur cette affiche, on observe clairement une équipe de jeune actif dans un "escape-game" se jetant **(où courant après)** une pelotte de laine rouge pour l'ensemble du collectif _chacun-pour-soi_ essayant de naviguer dans un égout. Le **fil rouge** n'est clairement pas le leur et donc inévitablement celui du **loup** aguicheur. Le masque de chat transpose l'anonymat et l'individu se voit être mise en mouvement tel une [sourie par son fromage](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/IV.-Les-Jeux#le-jeu-du-chat-et-de-la-sourie-et-du-fromage). 
    
 Au passage, le graphisme est chouette.
 
