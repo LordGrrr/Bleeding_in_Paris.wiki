@@ -20,7 +20,7 @@ Je prône une **destruction** de la France Macronienne et Eugéniste. Avec elle,
 📦 Séparation de l'État **sur** la Justice. (Fuck la fonction _Procureur de la République_, alias la fonction morale du président)  
 📦 Séparation des Familles possédantes et des contenus Médias, séparation du Hardware et du Software.    
 📦 Décorrélation des Administration Structurelle (Énergie, transport, ...) et financière (Gestion) d'avec celles Humaine (Citoyens et Résidents).  
-Les choix du passé sont aujourd'hui dans la gestion, leur évolution est de l'ordre de l'équilibre. Les changement sociaux ne peuvent et ne doivent être décidé par quelques uns sans le regard ni l'avis de tout les autres... 
+Les choix du passé sont aujourd'hui dans la gestion, leur évolution est de l'ordre de l'équilibre. Les changement sociaux ne peuvent et ne doivent être décidé par quelques uns sans le regard ni l'avis de tout les autres...  
 📦 Redonner l'autonomie à l'artisanat et aux petits commerces familiaux (mari et femme) comme par exemple une tva de 2,1% maximum et/où une exonération des charges patronales et administratives sur l'apprentissage.  
 📦 Évolution des foyers fiscaux en relation avec l'évolution Sociale et donc des mœurs (Couples et Trouples, ...).    
 
