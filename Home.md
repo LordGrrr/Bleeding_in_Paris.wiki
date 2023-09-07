@@ -112,11 +112,13 @@ Le principe de Domination ramène ici l'Individu à son Corps, à sa Hiérarchie
 ## Les planques à Bourgeois
 
 ### _Science_ Po et l'École Nationale d'Administration
-Eugénisme.
-### École Médecine contre Ingénieur
-...
+L'Eugénisme Institutionnalisé.  
+Le Fachisme, le Nazisme où encore le Francisme ne sont que des doctrines du passé. [Le Macronisme](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/La-Macronie#paris--le-social-design) relève le défit de faire mieux grâce à la façade "Le retour des jours heureux"
 
-## Laurent ALEXANDRE
+### École Médecine et Ingénieur
+Une sélection dit "Naturelle" ou l'intellect n'est clairement pas mit en avant et où l'environnement financier des parents avantage les moins pertinents. 
+
+## 🦨  Laurent ALEXANDRE 🦨 
 ☠️ De jeunes _demi-[dieux](https://youtu.be/yLGS4nJy070?si=phwp0surlq6SmE0d)_ asservi aux et par de vieux chnoques cinoques et mystificateurs ☠️  
 [![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b4ce6ed9-d5fc-4f35-9828-20c9aefc5304)  
 Extrait:_séquences sur les dieux et les inutiles d'Harari_ (3'17")](https://youtu.be/aMUuz99H-9I?si=ZTKPUncZ-w16Hbc9)
