@@ -182,7 +182,7 @@ Ne serait ce que pour nourrir sa famille.
 [![anarchy-symbol-punk-s-not-dead-vector](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/5213960f-570f-41bb-8d17-4992fb235c98)](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/IV.-Les-Jeux#probabilit%C3%A9s-et-statistiques) 
 ### Pourquoi organiser ce qui fonctionne Naturellement?
 # Sexe
-Le besoin d'étendre la **_Sophistication_**.
+Le besoin d'étendre la **_Sophistication_** et de diminuer les barbituriques avant effondrement de la Civilisation.
 # Tourisme
 ## Arnaques à Gogos
 ## Environnement _Fake_ dit _"pour la photo"_
