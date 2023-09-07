@@ -43,7 +43,7 @@ _**"L'ecstasy purifie l'âme des Femmes et détruit celle des hommes."**_
  
 Grâce à l'[Ecstasy](https://www.sfmu.org/toxin/DROGUES/MONOGRAP/ECSTASY/ECSTASY0.HTM), les Femmes sont renvoyées à l'état de femelles et deviennent la **⚠️ [serpillère sexuelle](https://fr.pornhub.com/model/ultrasadslut) ⚠️** de ces messieurs, comme par exemple madame **[Paula Guastella](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE))** originaire d'Argentine, avec monsieur **Renaud Hericord**.  
   
-J'affirme, pour l'avoir vécu au bureau de BlowFactoryDotCom pendant 14 mois, que la famille Hericord à plongé madame Guastella Onzari dans un _**aquarium à vase psychique**_ afin de l'asservir à leur 4 volontés et empêcher ainsi tout développement de son activité professionnel pour laquelle elle était venu en France.
+J'affirme, pour l'avoir vécu au bureau de BlowFactoryDotCom pendant 14 mois, que [la famille Hericord à plongé madame Guastella Onzari](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/La-Macronie#a-travers-les-drogues-de-synth%C3%A8se-lhorreur-se-pr%C3%A9pare) dans un _**aquarium à vase psychique**_ afin de l'asservir à leur 4 volontés et empêcher ainsi tout développement de son activité professionnel pour laquelle elle était venu en France.
   
 D'un point de vue plus global, les garçons, quand à eux, deviennent leur seul élément référenciel dans leur mode de vie et ne ressentent plus de compassion pour qui ou quoi que ce soit [(cf. **S**alopes **S**adiques Nazis)](https://www.google.com/search?q=ss+nazi&tbm=isch) tellement leur Ego ne se reconnait plus en autrui tel Narcisse ne reconnaissant pas son propre reflet (de l'Optique à l'Ego et vice et versa).
   
