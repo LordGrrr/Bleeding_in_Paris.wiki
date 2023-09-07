@@ -31,7 +31,7 @@ _**Laurent BEYSSON**_
 ## Faut-il protéger les élus?
 **Non**, c'est aux élus de nous protéger POINT.
 ## Un système-Central peuplé de [_liberaux_](https://fr.wikipedia.org/wiki/Arts_lib%C3%A9raux)
-> Un Système-Central [type ex. Union Soviétique](https://fr.wikipedia.org/wiki/Union_des_r%C3%A9publiques_socialistes_sovi%C3%A9tiques).
+> [Un Système-Central type ex. Union Soviétique](https://fr.wikipedia.org/wiki/Union_des_r%C3%A9publiques_socialistes_sovi%C3%A9tiques).
 Depuis le  4 octobre 1958, **soit 12 ans après la libération de Paris** par la Résistance française et Grâce à la venue des Alliés, le Général De Gaulle et son équipe ont du faire face à une problématique purement Franco-française... [Extrait](https://youtu.be/o6pcBGpag2o)
 
 # Futur
