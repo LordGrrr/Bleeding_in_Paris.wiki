@@ -34,8 +34,7 @@ _**Laurent BEYSSON**_
 > [Un Système-Central type ex. Union Soviétique](https://fr.wikipedia.org/wiki/Union_des_r%C3%A9publiques_socialistes_sovi%C3%A9tiques).
 Depuis le  4 octobre 1958, **soit 12 ans après la libération de Paris** par la Résistance française et Grâce à la venue des Alliés, le Général De Gaulle et son équipe ont du faire face à une problématique purement Franco-française... [Extrait](https://youtu.be/o6pcBGpag2o)
 
-# Futur
-## C.à.d. la Jeunesse au Présent
+## Futur, C.à.d. la Jeunesse au Présent
 ### Opportunités, les Drogues de Synthèse
 _**"L'ecstasy purifie l'âme des Femmes et détruit celle des hommes."**_  
 > Conséquence: Madame vie dans les tours de salauds.
@@ -84,7 +83,7 @@ La résultante étant des quingénaires au comportement puérile avec la gente f
 _**Les Hommes perdent leur âmes et les Femmes leur dignités.**_
   
 Si la toxicité se transporte à l'échelle de la Culture urbaine, les femelles engendre de plus en plus de femelles (sous-entendu, _on verra plus tard_)
-
+***
 ## Etat tueur _(Time-Stamp: Juillet 2023)_
 Mort par prévention administrative avant 18 ans ou les dégâts collatéraux de l'**Eugénisme**.
   
