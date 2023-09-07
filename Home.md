@@ -138,7 +138,7 @@ Extrait:_séquences sur les dieux et les inutiles d'Harari_ (3'17")](https://you
 * to do
 * to do
 * ..
-### En Un mot comme en Sang, BEYSSON accepte le combat verbale avec cette merde ;)
+### En Un mot comme en Sang, BEYSSON accepte le combat verbale avec cette monsieur Merde ;)
 ##
 # Urbanisme
 ## Trajectoires
