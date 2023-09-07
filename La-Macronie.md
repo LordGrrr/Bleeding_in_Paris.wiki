@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-19:35
+19:42
 jeudi 7 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -38,7 +38,7 @@ N'ayant aucun pouvoir constitutionnel, La Macronie n'a comme seule fonction de g
 [Une actualité en chassant une autre](https://github.com/LordGrrr/Bleeding_in_Paris/wiki#etat-tueur-time-stamp-juillet-2023), un présent sans hier allant nul-part-ailleurs que dans l'oubli...
 > non-debrief: Pas d'hier, pas de demain.
 # Paris & le _Social Design_
-### HavasEvent et son sous-directeur Frédéric Bault
+### HavasEvent et son sous-directeur [Frédéric Bault](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/VI.-Winamax-ou-la-Destruction-du-buisness-de-demain#la-destruction-organiser-de-la-jeunesse-par-havas-interactive-alias-havas-et-le-social-design)
 [BoboLand](https://github.com/LordGrrr/Bleeding_in_Paris/wiki#boboland-o%C3%B9-le-r%C3%A9f%C3%A9renciel-optique)  
 **Les mœurs de la sphère Politique mélanger à l'ambiance petite ville bourgeoise de Province**  
 ## Doctrine out-dated
