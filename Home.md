@@ -21,7 +21,7 @@ Je prône une **destruction** de la France Macronienne et Eugéniste. Avec elle,
 📦 Séparation des Familles et des Médias, séparation du Hardware et du Software.    
 📦 Décorrélation des Administration Structurelle (Énergie, transport, ...) et financière (Gestion) d'avec celles Humaine (Citoyens et Résidents).  
 📦 Redonner l'autonomie à l'artisanat et aux petits commerces familiaux (mari et femme) comme par exemple une tva de 2,1% maximum et/où une exonération des charges patronales et administratives sur l'apprentissage.  
-📦 Évolution fiscale en relation avec l'évolution Sociale et donc des mœurs (Couples et Trouples, ...).    
+📦 Évolution des foyers fiscaux en relation avec l'évolution Sociale et donc des mœurs (Couples et Trouples, ...).    
 
 📦 **Upgrade des Cerveaux franco-français sur l'informatique et l'état de l'Art.**  Ne serait-ce que pour éviter ce genre de [chose](https://www.sciencespo.fr/college/fr/formations/bachelor-arts-sciences/ufr-mathematiques-universite-paris)  
 📦  more and more.  
