@@ -19,7 +19,7 @@ Je prône une **destruction** de la France Macronienne et Eugéniste. Avec elle,
 📦 Protection de l'école élémentaire **contre** l'Administration.  
 📦 Séparation de l'État **sur** la Justice. (Fuck la fonction _Procureur de la République_, alias la fonction morale du président)  
 📦 Séparation des Familles et des Médias, séparation du Hardware et du Software.    
-📦 Décorrélation des Administration Structurelle (Énergie, transport, ...) et Humaine (Citoyens et Résidents).  
+📦 Décorrélation des Administration Structurelle (Énergie, transport, ...) et financière (Gestion) d'avec celles Humaine (Citoyens et Résidents).  
 📦 Redonner l'autonomie à l'artisanat et aux petits commerces familiaux (mari et femme) comme par exemple une tva de 2,1% maximum.  
 📦 Évolution fiscale en relation avec l'évolution Sociale et donc des mœurs (Couples et Trouples, ...).    
 
