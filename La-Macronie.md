@@ -50,7 +50,7 @@ N'ayant aucun pouvoir constitutionnel, La Macronie n'a comme seule fonction de g
 Soumission de madame à travers la [**torture**](https://www.google.com/search?q=trepalium&tbm=isch&chips=q:trepalium,online_chips:tripalium:iyXO9_QVBq0%3D&hl=fr&sa=X&ved=2ahUKEwiSybDnn5eBAxWjnCcCHSUUAr8Q4lYoAHoECAEQNA&biw=1329&bih=953) sous mdma, ecstasy et GHB savamment dosé.  
 Le **mdma** augmente la rémanence sensorielle.  
 l'**Ecstasy** active le système nerveux secondaire et fait passé le plus médiocre des "petits bites" pour un _Apollon_.  
-Le **GHB** empêche progressivement de mémorisé l'instant présent (amnésie, black-out).
+Le **GHB** empêche progressivement de mémorisé l'instant présent jusqu'au black-out alors que l'individu est toujours conscient de l'environnement direct.
 
 Ainsi, monsieur peut **torturer** le corps de madame qui n'en garde pas de trace consciente et reste sujette **psycho-activement au souvenir de monsieur**.  
 **La mémoire de la chaire** est autrement plus solide que celle de [Conscience](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience)!  
