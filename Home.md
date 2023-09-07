@@ -2,11 +2,12 @@ _Page en Construction (PC)_
 # Welcome to the Bleeding_in_Paris wiki!
 ```ruby
 Last update:
-02:00
+02:07
 mardi 7 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
   
+### Ce wiki est dédié à la fois à Madame Paula Guastella Onzari qu'à un France que je vois disparaitre depuis trop longtemps.
 _**It's gonna be bloody!**_
   
 ## Avant-Propos
