@@ -19,8 +19,8 @@ Un ecstasy (activation du système sensoriel de madame), un sniff de speed (amph
 Action mécanique de tendresse venant de monsieur: _Petite caresse sur [l'hypophyse](https://www.google.com/search?sca_esv=562305725&sxsrf=AB5stBhHQ-xA1F1jzWy4ZFf0QC4mCl_2Iw:1693730032105&q=hypophyse&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjnuqKHhI6BAxXpTKQEHdW7CEoQ0pQJegQIDBAB&biw=1020&bih=911&dpr=1) (entre les yeux)_  
 Et le tour est joué. Le reste n'est que **dorure/torture** et **belles paroles/promesses d'horreurs** (22).
   
-[Une aventure familiale](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/La-Macronie#a-travers-les-drogues-de-synth%C3%A8se-lhorreur-se-pr%C3%A9pare) vers l'enfer ou règne la terreur dans la psyché de madame à chaque seconde...  
+Une aventure familiale](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/La-Macronie#a-travers-les-drogues-de-synth%C3%A8se-lhorreur-se-pr%C3%A9pare) vers l'enfer ou règne la terreur dans la psyché de madame à chaque seconde...  
 Tout cela n'est pas psychologique, (bandes d'egos de merde), mais **PSYCHO-ACTIF!!**
   
-### BEYSSON ne comprend pas comment une femme comme elle fait avec un type comme lui depuis le début!
+### [BEYSSON à compris](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/La-Macronie#a-travers-les-drogues-de-synth%C3%A8se-lhorreur-se-pr%C3%A9pare) comment une femme comme elle à pu être avec un type comme lui.
 14 mois de collaboration et plusieurs voyage à travers l'Atlantique ni ont rien fait. Pour moi il y a **Arnaque au Vivant**.
