@@ -1,4 +1,9 @@
-
+![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
+```ruby
+Last update:
+19:41
+jeudi 7 septembre 2023 (UTC+2)
+```
 ## L'animal non-humain ne prend pas en compte la conscience de l'autre
 
 **L'animal non-humain est doté d'un bug, il ne mémorise pas son propre comportement vis à vis d'autrui.**
@@ -10,7 +15,7 @@ Se devant de mémoriser ses erreurs et ses fautes, l'animal non-humain ne peut r
 ![affichage](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/772f0870-d507-417b-b36a-5dadde418bf3)  
 Le [**fil rouge** est un fil uni-personnel](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience#par-conscience-fil-rouge). Il représente la barrière de Sang entre la mère et l'enfant. Le système sanguin d'un mamifère lui est unicitaire.    
 
-Ici sur cette affiche, on observe clairement une équipe de jeune actif dans un "escape-game" jetant **(où courant après)** une pelotte de laine rouge pour l'ensemble du collectif essayant de naviguer dans un égout. Le **fil rouge** n'est clairement pas le leur et donc inévitablement celui du **loup** aguicheur. 
+Ici sur cette affiche, on observe clairement une équipe de jeune actif dans un "escape-game" se jetant **(où courant après)** une pelotte de laine rouge pour l'ensemble du collectif _chacun-pour-soi_ essayant de naviguer dans un égout. Le **fil rouge** n'est clairement pas le leur et donc inévitablement celui du **loup** aguicheur. 
    
 Au passage, le graphisme est chouette.
 
