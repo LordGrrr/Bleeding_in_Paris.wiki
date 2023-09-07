@@ -2,7 +2,7 @@ _Page en Construction (PC)_
 # Welcome to the Bleeding_in_Paris wiki!
 ```ruby
 Last update:
-17:33
+17:41
 mardi 7 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -34,7 +34,8 @@ J'appel **Paula Guastella Onzari** à être ma **Directrice de Parti** et/où **
 ### Je rappel que ce wiki est de type OpenSource.  
 ### A ne pas confondre avec OpenBar. 
 
-##
+***
+***
 # Vème République
 ## Faut-il protéger les élus?
 **Non**, c'est aux élus de nous protéger POINT.
