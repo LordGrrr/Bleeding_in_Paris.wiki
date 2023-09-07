@@ -122,6 +122,7 @@ Une sélection dit "Naturelle" ou l'intellect n'est clairement pas mit en avant 
 [![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b4ce6ed9-d5fc-4f35-9828-20c9aefc5304)  
 Extrait:_séquences sur les dieux et les inutiles d'Harari_ (3'17")](https://youtu.be/aMUuz99H-9I?si=ZTKPUncZ-w16Hbc9)
 * Mise en relation de la complexité du monde et des Gilets jaunes !?
+* * About the human world's complexity : [Carl Sagan testifying before Congress in 1985 on climate change](https://youtu.be/Wp-WiNXH6hI?si=Cpl7HBfJnzIERLSr)
 * Mise en avant d' l'intellectualisme flou. C.à.d. sans épistémologie avouée.
 * Les médias, l'information, le langage et "fake news"
 * to do
