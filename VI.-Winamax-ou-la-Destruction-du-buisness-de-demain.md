@@ -3,6 +3,7 @@
 Last update:
 19:41
 jeudi 7 septembre 2023 (UTC+2)
+Heure (Paris)
 ```
 ## L'animal non-humain ne prend pas en compte la conscience de l'autre
 
