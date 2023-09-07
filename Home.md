@@ -1,11 +1,12 @@
-_Page en Construction (PC)_
-# Welcome to the Bleeding_in_Paris wiki!
+![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
 17:41
 mardi 7 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
+# Welcome to the Bleeding_in_Paris wiki!
+
 
 ### Ce wiki est dédié à la fois à Madame Paula Guastella Onzari (expatriée d'Argentine) qu'à une France que je vois disparaitre doucement mais surement en un cauchemar dystopique.
 _**It's gonna be bloody!**_
