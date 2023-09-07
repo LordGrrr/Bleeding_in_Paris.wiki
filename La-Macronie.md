@@ -48,7 +48,8 @@ Le **mdma** augmente la rémanence sensorielle.
 l'**Ecstasy** active le système nerveux secondaire et fait passé le plus médiocre des "petits bites" pour un _Apollon_.  
 Le **GHB** empêche progressivement de mémorisé l'instant présent (amnésie, black-out).
 
-Ainsi, monsieur peut **torturer** le corps de madame qui n'en garde pas de trace consciente et reste sujette **psycho-activement au souvenir de monsieur**.
+Ainsi, monsieur peut **torturer** le corps de madame qui n'en garde pas de trace consciente et reste sujette **psycho-activement au souvenir de monsieur**.  
+**La mémoire de la chaire** est autrement plus solide que celle de Conscience!  
 Le tissu endocrinien féminin étant largement plus dense que celui du masculin, madame devient esclave de son propre corps!  
   
 Attention à la généralisation de ses pratiques connues de certains depuis les années 90.
