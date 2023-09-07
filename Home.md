@@ -7,7 +7,7 @@ mardi 7 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
   
-### Ce wiki est dédié à la fois à Madame Paula Guastella Onzari qu'à un France que je vois disparaitre depuis trop longtemps.
+### Ce wiki est dédié à la fois à Madame Paula Guastella Onzari (expatriée d'Argentine) qu'à un France que je vois disparaitre depuis trop longtemps.
 _**It's gonna be bloody!**_
   
 ## Avant-Propos
