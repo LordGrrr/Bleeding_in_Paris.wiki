@@ -41,7 +41,7 @@ N'ayant aucun pouvoir constitutionnel, La Macronie n'a comme seule fonction de g
 * ... Bref, les eugénistes et leur vision de cervelle fondue.  
 ### La seule contre-mesure pour les forces de l'ordre et les services de l'administration restant:
 * "Une balle dans le pied." (direction l'infirmerie)
-* "La grève du zèle" ([wikipédia](https://fr.wikipedia.org/wiki/Gr%C3%A8ve_du_z%C3%A8le))
+* "La grève du zèle." (Ne pas compenser les **manquements** des dirigeant - [wikipédia](https://fr.wikipedia.org/wiki/Gr%C3%A8ve_du_z%C3%A8le).)
 
 ### A travers les drogues de synthèse, l'horreur se prépare.
 **Attention a la _tombée_ de rideau, Sodome et Gomorrhe dans toute sa splendeur!**  
