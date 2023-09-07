@@ -50,7 +50,8 @@ Le **GHB** empêche progressivement de mémorisé l'instant présent (amnésie, 
 
 Ainsi, monsieur peut **torturer** le corps de madame qui n'en garde pas de trace consciente et reste sujette **psycho-activement au souvenir de monsieur**.
 Le tissu endocrinien féminin étant largement plus dense que celui du masculin, madame devient esclave de son propre corps!  
-Attention à la généralisation de ses pratiques connues depuis les années 90.
+  
+Attention à la généralisation de ses pratiques connues de certains depuis les années 90.
 
 ### Derrière le rideau, la bourgeoisie.fr est tout simplement à vomir.  
 [![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b45626f6-74f0-45ce-8db1-2710031fef75)  
