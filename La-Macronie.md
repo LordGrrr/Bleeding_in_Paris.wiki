@@ -1,5 +1,6 @@
 ## _Contre Mesure_ / SECURITY
-![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/575f7254-c2d7-4540-9e50-1e2a9e7a1982)  
+[![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/575f7254-c2d7-4540-9e50-1e2a9e7a1982)  
+Wikipédia](https://fr.wikipedia.org/wiki/Coluche)  
 ### Un _Technocrate_, c'est quelqu'un qui te demande ce qu'il te manque pour t'expliquer comment t'en passer.
 
 ***
@@ -32,12 +33,15 @@ N'ayant aucun pouvoir constitutionnel, La Macronie n'a comme seule fonction de g
 **Les mœurs de la sphère Politique mélanger à l'ambiance petite ville bourgeoise de Province**  
 ## Doctrine out-dated
 ### Doxas errantes dans les psychés _mâles_ rangées
-* "Qui ne dit rien consent."
+* "Qui ne dit rien consent." (Tais-toi et fait ce qu'on te dit)
 * "Caché moi ce sein que je ne serais voir." (derrière le rideau)
-* "Mettre la poussière sous le tapis."
-* "Politique de la terre-brulée."
+* "Mettre la poussière sous le tapis." (Pas vu pas pris)
+* "Politique de la terre-brulée." (C'est comme ça et pas autrement)
 * "Une _bonne_ guerre, ça relance l'économie." (Pourquoi ? Y aurait-il un problème avec l'économie ?)
-* ... Bref, les eugénistes et leur vision de cervelle fondue.
+* ... Bref, les eugénistes et leur vision de cervelle fondue.  
+### La seule contre-mesure pour les forces de l'ordre et les services de l'administration restant:
+* "Une balle dans le pied." (direction l'infirmerie)
+* "La grève du zèle" ([wikipédia](https://fr.wikipedia.org/wiki/Gr%C3%A8ve_du_z%C3%A8le))
 
 ### A travers les drogues de synthèse, l'horreur se prépare.
 **Attention a la _tombée_ de rideau, Sodome et Gomorrhe dans toute sa splendeur!**  
