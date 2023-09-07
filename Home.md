@@ -20,7 +20,7 @@ Je prône une **destruction** de la France Macronienne et Eugéniste. Avec elle,
 📦 Séparation de l'État **sur** la Justice. (Fuck la fonction _Procureur de la République_, alias la fonction morale du président)  
 📦 Séparation des Familles et des Médias, séparation du Harware et du Software.    
 📦 Décorrélation des Administration Structurelle (Énergie, transport, ...) et Humaine (Citoyens et Résidents).  
-📦 Redonner l'autonomie à l'artisanat et aux petits commerces familiaux (mari et femme) comme par exemple une tva de 5% maximum.  
+📦 Redonner l'autonomie à l'artisanat et aux petits commerces familiaux (mari et femme) comme par exemple une tva de 2,1% maximum.  
 📦 Évolution fiscale en relation avec l'évolution Sociale et donc des mœurs (Couples et Trouples, ...).    
 
 📦 **Upgrade des Cerveaux franco-français sur l'informatique et l'état de l'Art.**  Ne serait-ce que pour éviter ce genre de [chose](https://www.sciencespo.fr/college/fr/formations/bachelor-arts-sciences/ufr-mathematiques-universite-paris)  
