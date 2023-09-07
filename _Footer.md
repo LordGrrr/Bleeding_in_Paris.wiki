@@ -23,4 +23,4 @@ Une aventure familiale vers l'enfer ou règne la terreur dans la psyché de mada
 Tout cela n'est pas psychologique, (bandes d'egos de merde), mais **PSYCHO-ACTIF!!**
   
 ### [BEYSSON à compris](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/La-Macronie#a-travers-les-drogues-de-synth%C3%A8se-lhorreur-se-pr%C3%A9pare) comment une femme comme elle à pu être avec un type comme lui.
-14 mois de collaboration et plusieurs voyage à travers l'Atlantique ni ont rien fait. Pour moi il y a **Arnaque au Vivant**.
+14 mois de collaboration et plusieurs voyage à travers l'Atlantique ni ont rien changer. Ma conviction est qu'il y a **Arnaque au Vivant**.
