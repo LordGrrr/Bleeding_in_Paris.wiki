@@ -2,11 +2,11 @@ _Page en Construction (PC)_
 # Welcome to the Bleeding_in_Paris wiki!
 ```ruby
 Last update:
-17:26
+17:33
 mardi 7 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
-  
+
 ### Ce wiki est dédié à la fois à Madame Paula Guastella Onzari (expatriée d'Argentine) qu'à une France que je vois disparaitre doucement mais surement en un cauchemar dystopique.
 _**It's gonna be bloody!**_
   
@@ -28,6 +28,11 @@ Les choix du passé sont aujourd'hui dans la gestion, leur évolution est de l'o
 📦  _More and more 2 come..._  
   
 _**Laurent BEYSSON**_
+# Beysson s'engage en un COMBAT POLITIQUE
+## Que qui aime ferme sa gueule et fasse pareil  ☄️☄️☄️☄️☄️☄️☄️
+### Je rappel que ce wiki est de type OpenSource.  
+### A ne pas confondre avec OpenBar. 
+
 ##
 # Vème République
 ## Faut-il protéger les élus?
