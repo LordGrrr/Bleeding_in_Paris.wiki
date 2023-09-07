@@ -28,8 +28,9 @@ Les choix du passé sont aujourd'hui dans la gestion, leur évolution est de l'o
 📦  _More and more 2 come..._  
   
 _**Laurent BEYSSON**_
-# Beysson s'engage en un COMBAT POLITIQUE
+# BEYSSON s'engage en un COMBAT POLITIQUE
 ## Que qui aime ferme sa gueule et fasse pareil  ☄️☄️☄️☄️☄️☄️☄️
+J'appel **Paula Guastella Onzari** à être ma **Directrice de Parti** et/où **de Campagne** quand il y en aura une.
 ### Je rappel que ce wiki est de type OpenSource.  
 ### A ne pas confondre avec OpenBar. 
 
