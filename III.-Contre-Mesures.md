@@ -88,3 +88,10 @@ Bonne chance pour certains plus que d'autres.
 * Belliqueux (Qui aime la guerre)
   
 > Fuck boboLand!
+##
+### Prendre le contrôle e la psyché d'un Menteur Psycho-Actif
+La cible doit au minimum être d'une génération en dessous de la sienne (± 10~15 ans).  
+Tricotez avec elle un chouilla le temps de s'emmêler passablement.  
+Quand vous sentez l'emmêlage effectif,  Posez lui une question à laquelle vous n'auriez aucun problème pour y répondre. Exemple: _"Quel âge avez vous?"_  
+Si il refuse de répondre, répondez pour vous même. Exemple pour moi-même et cette année: _"J'ai 51 ans!"_  
+A partir de là, vous menez le débats...
