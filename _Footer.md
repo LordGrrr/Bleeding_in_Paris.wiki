@@ -15,6 +15,7 @@ Link](https://youtu.be/ESy_JHrT-d4?si=joRiIGip59cfOES6)
 Aucune trace...](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/Les-Origines-de-FakeLand%E2%80%90Paris#comprotocolladies)
 
 Renaud le looser ne supportait tout simplement pas la réussite de Paula avec Laurent. Une opération de destruction, orchestré par les Hericord Senior à eu raison de toutes réussite social par le mérite.  
+Au moment de mon agression chimique, Renaud le lâche est passé à l'attaque... euh non, à l'action!  
  
 [Renaud (5cm)](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/Les-Origines-de-FakeLand%E2%80%90Paris#comprotocolladies) à Paula la première fois:  Un 1. Ecstasy (activation du système sensoriel de madame),
 2. Un sniff de speed (amphétamine) plus commande verbale: _"C'est comme sucer son pouce"_.
