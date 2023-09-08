@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-13:43
+13:44
 vendredi 8 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -60,7 +60,7 @@ Set-Director: FB (sous-directeur d'Havas)
 ##
 # Menteur Psycho-actif ≠ Intelligent
 ## Amphétamine
-**Amphétamine** sur des dizaines d'années contenue par [**MDMA**](https://youtu.be/OgkHriI0D6I?si=sKrpugbbfEOo4cIC), pour brûler les champs du cohérent avec soi-même et son enfance, son passé, de son présent.  
+**Amphétamine** à haute dose, contenue par [**MDMA**](https://youtu.be/OgkHriI0D6I?si=sKrpugbbfEOo4cIC), pour brûler les champs du cohérent avec soi-même et son enfance, son passé, de son présent.  
 Anxiolytique à gogo pour mixer le tout, pour faire passer _la pilule_, et surtout pour permettre à l'individu de perdre sa _boussole_ Naturelle.  
   
 Au passage, les anxiolytiques sont une véritable **catastrophe** pour les psychés non-mature (moins de 40~50 ans).   
