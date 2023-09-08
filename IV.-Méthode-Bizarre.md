@@ -69,7 +69,7 @@ Une fois l'Inter psyché-conscience bien _**défoncé**_, [**Volonté**](https:/
 Le reste n'est que Nature Ancestrale...
 
 ## Une conséquence relativement intéressante
-Les **Menteurs Psycho-actif** possèdent un **BUG** en commun, il est de nature temporel et impose un _**post-binding**_ plus où moins intense pour coller à l'**Actuel**. Résultat, ils génèrent des séquences qu'ils ne peuvent mémoriser. Des séquences n'ayant pour but que de séduire leur auditoire.
+Les **Menteurs Psycho-actif** possèdent un **BUG** en commun. Il est de nature temporel et impose un _**post-binding**_ plus où moins intense pour coller à l'**Actuel**. Résultat, ils génèrent des séquences qu'ils ne peuvent mémoriser. Des séquences n'ayant pour but que de séduire leur auditoire.
 
 A vouloir dire ce qu'ils pensent qu'autrui souhaite entendre, ils se fourvoient dans leurs erreurs humaines.  
 **Ce sont les chrono-broken.**
