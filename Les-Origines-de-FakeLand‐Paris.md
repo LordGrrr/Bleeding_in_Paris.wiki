@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-17:43
+17:44
 Vendredi 8 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -23,7 +23,7 @@ Je gage que madame soit sous l'emprise de monsieur...
 _Nota bene: Il manque une **Inter-zone** ici._
  
 ## Une affaire de Famille, Beysson-Bugeon
-Ma source Culturel n'est ni plus ni moins que mon Parrain et Oncle, **monsieur Jean-Claude Bugeon** marié à Collette Beysson, ma tante. Jean-Claude fût Chef de loge de la _Franc-Maçonnerie_ pour la région Touraine.  
+Ma source Culturelle n'est ni plus ni moins que mon Parrain et Oncle, **monsieur Jean-Claude Bugeon** marié à Collette Beysson, ma tante. Jean-Claude fût Chef de loge de la _Franc-Maçonnerie_ pour la région Touraine.  
     
 Décédé pendant la période de [confinement](https://youtu.be/zA2JjodD6IU?si=UGIuRBf3RpZtDPpW) "Covid", personne n'a pu assister à son enterrement célébré à la [Cathédrale de Tour](https://www.google.com/search?q=cath%C3%A9drale+de+tours&tbm=isch) qui était, m'a t'on dit, en travaux ce jour là.  
 Triste cérémonial pour **un Homme qui à tant œuvré pour les autres**.  
