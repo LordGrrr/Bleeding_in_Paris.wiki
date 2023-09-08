@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-14:02
+14:06
 vendredi 8 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -97,3 +97,5 @@ Si il refuse de répondre, répondez pour vous même. Exemple pour moi-même et 
 A partir de là, vous menez le débats...
 
 De la même manière, si la cible utilise un subterfuge de type _prendre des notes pendant l'échange_, lorsque vous lui précisez quelques chose d'inattendu et qu'il ne le note pas, suggérez lui de le faire. Si il s'exécute, il est dans vos tours...
+
+Dans tout les cas, laissez le venir dans l'assurance de sa propre arrogance que son ignorance ne peut mesurer. **Force à l'ainesse!**
