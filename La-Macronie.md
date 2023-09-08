@@ -68,7 +68,7 @@ Ainsi, monsieur peut **torturer** le corps de madame qui n'en garde pas de trace
 **La mémoire de la chaire** est autrement plus solide que celle de [Conscience](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience)!  
 Le tissu endocrinien féminin étant largement plus dense que celui du masculin, madame devient esclave de son propre corps!  
   
-Attention à la généralisation de ses pratiques connues de certains depuis les années 90.
+Attention à la généralisation de ses pratiques connues de certains depuis les années 30.
 
 ### Derrière le rideau, la bourgeoisie.fr est tout simplement à vomir.  
 [![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b45626f6-74f0-45ce-8db1-2710031fef75)  
