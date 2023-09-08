@@ -6,7 +6,7 @@ Allez savoir quel type de barbiturique le Connard-Hericord à mis dans ce cockta
 [![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/635c8b8c-f052-4560-be38-69113df11446)  
 Link](https://youtu.be/ESy_JHrT-d4?si=joRiIGip59cfOES6)   
 
-[**2015** Madame est plombée par mère Nature et par une sous-merde sans cervelle  
+[**2015** Madame est plombée par mère Nature et par une sous-merde sans cervelle, alias Renaud Heircord. 
 ![11054331_10153998868029447_4477050319705046605_o](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/57cb4f3f-f30a-4324-8eb8-eb4f6313b4d0)](https://www.facebook.com/photo/?fbid=10152524715954447&set=pb.530074446.-2207520000)  
 
    
