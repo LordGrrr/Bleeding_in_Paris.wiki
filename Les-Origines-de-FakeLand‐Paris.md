@@ -1,20 +1,71 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-15:35
+17:42
 Vendredi 8 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
-##
-**Ces messieurs de _la Haute_ semblent avoir trouver une faille psycho-sexuelle chez madame.  
-Démontage de la Société en Cours (Work in progress)...**
+## La jeunesse de la Haute Société, alias la [Société Rally](https://fr.wikipedia.org/wiki/Rallye_(soir%C3%A9e))
+Un conditionnement prévu pour ne pas voir Le patrimoine des Familles partir en confetti, les jeunes de la haute société matérialiste étant devenus pour la plupart hors de contrôle (Alias les Quarantenaires. c.f. Drogues de Synthèse ruinant leur apprentissage).  
 
+## Pour les plus _Trash_, alias les Moyens Hauts, une stratégie c'est imposée.
+**Ces messieurs de la _Trash_ semblent avoir trouver une faille psycho-sexuelle chez madame.** 
+### Exemple de Famille Trash: Les Hericord _de la côte d'Azur_.
+[Madame: **Haut Fonctionnaire**](https://pariscotedazur.fr/archives/article/1273).  
+Monsieur: **Médecin Libéral** (Source: Renaud Hericord à Laurent Beysson pendant l'opération [Citröen-Havas à Shangaï en 2012](https://lightlab.fr/citroen-world-ds-2012)).
+
+Je gage que madame soit sous l'emprise de monsieur...  
+
+**Un mélange hautement _consanguin_ pour la Culture Française.** En effet, conceptuellement, la fonction publique s'oppose au libéralisme.  
+  
+[Le fil Blanc](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience#par-conscience-fil-blanc) de l'admiration Française mélanger au fil Noir de l'entreprenariat et donc du privé, ne donne que des [_éminences Grises_](https://www.google.com/search?q=eminence+grise&tbm=isch)  
+  
+_Nota bene: Il manque une **Inter-zone** ici._
+ 
+## Une affaire de Famille, Beysson-Bugeon
+Ma source Culturel n'est ni plus ni moins que mon Parrain et Oncle, **monsieur Jean-Claude Bugeon** marié à Collette Beysson, ma tante. Jean-Claude fût Chef de loge de la _Franc-Maçonnerie_ pour la région Touraine.  
+    
+Décédé pendant la période de [confinement](https://youtu.be/zA2JjodD6IU?si=UGIuRBf3RpZtDPpW) "Covid", personne n'a pu assister à son enterrement célébré à la [Cathédrale de Tour](https://www.google.com/search?q=cath%C3%A9drale+de+tours&tbm=isch) qui était, m'a t'on dit, en travaux ce jour là.  
+Triste cérémonial pour **un Homme qui à tant œuvré pour les autres**.  
+  
+Paix à son âme. **Tonton je t'aime** et au passage, Jean-Toto, son fils cadet, aussi ❤️.  
+
+![il_794xN 3350491124_fj47](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/470afb31-97af-41d4-815f-47324b86fbab)
+![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e7fb8905-de65-4d69-ad8d-3c3cedd1a4f0)
+![il_794xN 3350491124_fj47](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/470afb31-97af-41d4-815f-47324b86fbab)  
+
+Et un  grand merci, pas, à ☠️ Macron ☠️ multiplié-par-minus-One,  pour son horrible gestion durant cette crise mondiale.  
+###
+Rajoutons à cela:
 * La pollution environnementale liée à l'industrie pharmaceutique.
-* Education sous anxiolytique pendant la tendre enfance.
+* Education sous anxiolytique dés la tendre enfance.
 * Usage de drogue de synthèse pendant la puberté.
 * Utilisation d'hormones de croissance par pression social.
-* ...  
+* ... Préserver les apparences coûte que coûte, c.à.d. à n'importe quel prix.  
   
+Nous offre une résultante Actuel d'un **Démontage de la Société en [**en bonne et due forme**](https://fr.wiktionary.org/wiki/en_bonne_et_due_forme) par [la Macronie](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/La-Macronie) (rentrée 2023, Work in progress)...**  
+  
+**Livrés à eux-mêmes, ils font tout simplement n'importe quoi!**
+
+## HavasEvent étant l'élément dominant du privé Actuel.
+### Étant le Contexte de nos jours
+[![Capture-12](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/09138926-64be-4306-a402-15ac19828bbb)  
+**Une nouvelle coprésidence pour Havas Events (Juin
+2019)**](https://havasparis.com/une-nouvelle-copresidence-pour-havas-events/)
+
+**Frederic Bault** où comment enlever quelque chose pour s'y mettre à la place. [Demo](https://youtu.be/Y2knOmDlgII?si=U1c182b8I7IxA4Jz)
+
+Faisant parti des **Chrono-broken**, monsieur Bault à entrepris, consciemment ou non, d'engendrer **la mort de la magie et du happening dans l'Event du tertiaire Parisien** peut de temps après l'an 2000.  
+Perso, je pense qu'il n'a tout simplement rien compris au concept du _quantitative easing_... 
+  
+J'ai personnellement assisté à une petite fête intime de fin d'année ou tout les prestataires ayant bossés pour HavasEvent (à l'époque Euro-RSCG) étaient invités en remercîment de leur [Collaboration](https://www.google.com/search?q=collabo&tbm=isch) durant l'année. Pour ma part, j'avais animé, avec [Maksaens Denis](https://www.maksaens-denis.com/), la soirée Bollywood fêtant l'entrée de HPS au sein d'Euro-RSCG.
+  
+Techniciens et Concepteurs se sont mélangés à coup de **speed** (et non de cocaïne), là où un Techos, comme un Concepteur, peux y perdre son métier d'innovateur-innovant par amphétamine interposée!   
+  
+J'en ai personnellement été écœurer, cela m'amenant vite à déduire que je devais chercher une autre voix professionnel...  
+
+Un problème bien connu à la [_Défense_](https://www.google.com/search?q=la+d%C3%A9fense&tbm=isch) ou les postes de hautes directions s'accompagne de tests de dépistage depuis plusieurs années...
+##
 ![200](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/23a910e1-0ba9-4e42-8451-9bb716f05889)
 
 
