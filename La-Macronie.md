@@ -99,7 +99,7 @@ Afin d'éviter que la mACRONIE ne [noie le poisson](https://www.google.com/searc
 ### [Have a Break! Have a Data-rembering-binding.FR](https://www.google.com/search?q=kit-kat&tbm=isch&source=lnms)
 
 ![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/d33754b8-a8db-4258-9f16-66a641880c9a)  
-### En France on à pas de pétrole mais on n'a plus d'idées n'ont plus.
+### En France on à pas de pétrole mais on n'a plus d'idées non plus.
 _(update 2023)_ 
 
 **Make my day and more to come...**  
