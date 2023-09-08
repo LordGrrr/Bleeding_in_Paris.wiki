@@ -95,7 +95,7 @@ _Où alors être vraiment bien cramé du ciboulot_
   
 Tricotez avec elle un chouilla le temps de s'emmêler passablement.  
   
-Quand vous sentez l'emmêlage effectif,  Posez lui une question à laquelle vous n'auriez aucun problème pour y répondre. Exemple: _"Quel âge avez vous?"_  
+Quand vous sentez l'emmêlage effectif,  posez lui une question à laquelle vous n'auriez aucun problème pour y répondre. Exemple: _"Quel âge avez vous?"_  
 Si il refuse de répondre, répondez pour vous même.  
 * Exemple pour moi-même et cette année (2023 avant le 25 novembre): _"J'ai 51 ans!"_    
   
