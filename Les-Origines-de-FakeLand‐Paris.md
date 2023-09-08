@@ -6,7 +6,7 @@ Vendredi 8 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 ## La jeunesse de la Haute Société, alias la [Société Rally](https://fr.wikipedia.org/wiki/Rallye_(soir%C3%A9e))
-Un conditionnement prévu pour ne pas voir Le patrimoine des Familles partir en confetti, les jeunes de la haute société matérialiste étant devenus pour la plupart hors de contrôle (Alias les Quarantenaires. c.f. Drogues de Synthèse ruinant leur apprentissage).  
+Un conditionnement prévu pour ne pas voir Le patrimoine des Familles partir en confetti. Les jeunes de la haute société matérialiste étant devenus pour la plupart hors de contrôle (Alias les Quarantenaires. c.f. Drogues de Synthèse ruinant leur apprentissage).  
 
 ## Pour les plus _Trash_, alias les Moyens Hauts, une stratégie c'est imposée.
 **Ces messieurs de la _Trash_ semblent avoir trouver une faille psycho-sexuelle chez madame.** 
