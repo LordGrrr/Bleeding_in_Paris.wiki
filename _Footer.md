@@ -14,7 +14,7 @@ Link](https://youtu.be/ESy_JHrT-d4?si=joRiIGip59cfOES6)
 [  ![image](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/4599099a-46c7-4bfd-a3f0-0eab9ad0fe04)  
 Aucune trace...](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/Les-Origines-de-FakeLand%E2%80%90Paris#comprotocolladies)
 
-Renaud le looser ne supportait tout simplement pas la réussite de Paula avec Laurent. Une opération de destruction, orchestré par les Hericord Senior à eu raison de toutes réussite social par le mérite.  
+Renaud le looser ne supportait tout simplement pas la réussite de Paula avec Laurent. Une opération de destruction, orchestré par les Hericord Senior à eu raison de toutes réussite social par le mérite et **la libre entreprise**.  
 Au moment de mon agression chimique, Renaud le lâche est passé à l'attaque... euh non, à l'action!  
  
 [Renaud (5cm)](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/Les-Origines-de-FakeLand%E2%80%90Paris#comprotocolladies) à Paula la première fois:  
