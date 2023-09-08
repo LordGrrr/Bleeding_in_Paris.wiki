@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-14:16
+14:17
 vendredi 8 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -89,8 +89,8 @@ Bonne chance pour certains plus que d'autres.
   
 > Fuck boboLand!
 ##
-### Prendre le contrôle de la psyché d'un Menteur Psycho-Actif
-La cible doit au minimum être d'une génération en dessous de la sienne (± 10~15 ans).  
+## Prendre le contrôle de la psyché d'un Menteur Psycho-Actif
+### La cible doit au minimum être d'une génération en dessous de la sienne (± 10~15 ans).  
   
 Tricotez avec elle un chouilla le temps de s'emmêler passablement.  
   
