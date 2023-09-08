@@ -105,7 +105,8 @@ Carnet de correspondance scolaire:
 ### [Have a Break! Have a Data-remembering-binding.FR](https://www.google.com/search?q=kit-kat&tbm=isch&source=lnms)
 
 ![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/d33754b8-a8db-4258-9f16-66a641880c9a)  
-### En France on à pas de pétrole mais on n'a plus d'idées non plus.
+### En France on à pas de pétrole mais on n'a plus d'idées non plus.  
+Heureusement, Beysson est là et puis c'est tout...  
 _(update 2023)_ 
 
 **Make my day and more to come...**  
