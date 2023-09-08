@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-15:28
+15:35
 Vendredi 8 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -20,6 +20,10 @@ Démontage de la Société en Cours (Work in progress)...**
 
 # Main Judge
 ![agiphy](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/5c6bfa24-0988-4f2e-b1ed-a9ad231b2e8f)
+
+## The Jury
+[![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/ecb25b45-2701-4630-bb06-bc798c0b7ee4)  
+Florence Foresti](https://youtu.be/0YrmOU9Mmh8?si=Jseo4pUOLKccURXR)  
 
 ## And his Executioner 
 [![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e3abbee0-d8a4-4c45-a4a9-9e4b8821bb88)  
