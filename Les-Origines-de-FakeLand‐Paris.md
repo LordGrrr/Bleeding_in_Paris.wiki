@@ -1,3 +1,11 @@
+![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
+```ruby
+Last update:
+15:28
+Vendredi 8 septembre 2023 (UTC+2)
+Heure (Paris)
+```
+##
 **Ces messieurs de _la Haute_ semblent avoir trouver une faille psycho-sexuelle chez madame.  
 Démontage de la Société en Cours (Work in progress)...**
 
@@ -12,6 +20,11 @@ Démontage de la Société en Cours (Work in progress)...**
 
 # Main Judge
 ![agiphy](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/5c6bfa24-0988-4f2e-b1ed-a9ad231b2e8f)
+
+## And his Executor 
+[![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e3abbee0-d8a4-4c45-a4a9-9e4b8821bb88)  
+Official Trailer](https://youtu.be/G-eI5oLlIeY?si=ySBpTL2SqLq93kfy)  
+
 ## Com.Protocol.Ladies
 ![Gril's code](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/d4b1a02b-3f1a-47b6-b1a5-0ff768fef801)
 # Hétéro-agressif
