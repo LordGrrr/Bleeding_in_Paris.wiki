@@ -56,7 +56,8 @@ N'ayant aucun pouvoir constitutionnel, La Macronie n'a comme seule fonction de g
 
 ### A travers les drogues de synthèse, l'horreur se prépare.
 **Attention a la _tombée_ de rideau, Sodome et Gomorrhe dans toute sa splendeur!**  
-![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e4ca76bc-e9d4-4b7e-9de9-4c3ba650d693)
+[![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e4ca76bc-e9d4-4b7e-9de9-4c3ba650d693)  
+Security](https://youtu.be/D5Df191WJ3o?si=8MiLxY4ydfrxdqBh)  
 
 Soumission de madame à travers la [**torture**](https://www.google.com/search?q=trepalium&tbm=isch&chips=q:trepalium,online_chips:tripalium:iyXO9_QVBq0%3D&hl=fr&sa=X&ved=2ahUKEwiSybDnn5eBAxWjnCcCHSUUAr8Q4lYoAHoECAEQNA&biw=1329&bih=953) sous mdma, ecstasy et GHB savamment dosé.  
 Le **mdma** augmente la rémanence sensorielle.  
