@@ -30,3 +30,5 @@ Richard Gotainer vibes](https://youtu.be/zP3c6b-Wzbs?si=c3Eq7PfTxJcXpVFI)
 
 [![il_794xN 3350491124_fj47](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/fedb492e-7474-42d5-a3f0-bb834046973b)  
 Version Original](https://youtu.be/uVZhGg2yjRA?si=VcszD_3z8zM9fgnD)
+
+Question ouverte: Est-ce que tu suces des pingouins ossi?
