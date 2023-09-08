@@ -75,8 +75,9 @@ A vouloir dire ce qu'ils pensent qu'autrui souhaite entendre, ils se fourvoient 
 **Ce sont les chrono-broken.**
   
 ### Laurent Beysson says: _"Where's my money Bleeders!"_  
-  
-Besoin d'un méthode et parce que _**la maison ne reculant devant aucun effort pour satisfaire sa clientèle**_, **BEYSSON** vous l'offre bien généreusement: [Contre-mesure anti-Menteur-Psycho-Actif](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/III.-Contre-Mesures#prendre-le-contr%C3%B4le-de-la-psych%C3%A9-dun-menteur-psycho-actif)  
+> Ah y en a marre des Beysson :D   
+ 
+Besoin d'un méthode et parce que _**la maison ne reculant devant aucun effort pour satisfaire sa clientèle**_, **Beysson** vous l'offre bien généreusement: [Contre-mesure anti-Menteur-Psycho-Actif](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/III.-Contre-Mesures#prendre-le-contr%C3%B4le-de-la-psych%C3%A9-dun-menteur-psycho-actif)  
   
 
 ![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/f19df1c5-f25d-48e9-bf17-8e5f212dbcb4)  
