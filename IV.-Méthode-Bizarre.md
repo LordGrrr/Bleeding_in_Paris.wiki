@@ -1,12 +1,12 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-13:34
+13:37
 vendredi 8 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 ## Physiologie avant Psychologie
-```
+```ruby
                  <Cosmos>
                     │○│
 <<Physiologie> ── <Psyché> ── <Psychologie>>
@@ -72,8 +72,8 @@ A vouloir dire ce qu'ils pensent qu'autrui souhaite entendre, ils se fourvoient 
 **Ce sont les chrono-broken.**
 
 ### Laurent Beysson says: _"Where's my money Bleeders!"_
-![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/f19df1c5-f25d-48e9-bf17-8e5f212dbcb4)
-
+![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/f19df1c5-f25d-48e9-bf17-8e5f212dbcb4)  
+Gardez vos _tunes_ et laissez moi entreprendre comme je l'entends. Je n'ai besoin que de **Ressources Humaines** et personnes ne les choisira pour MoĀ.
 
 ## Mister Henry Rollins
 
