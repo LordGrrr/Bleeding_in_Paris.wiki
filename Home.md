@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-13:28
+15:17
 Vendredi 8 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -203,6 +203,11 @@ Ne serait ce que pour nourrir sa famille.
 ### Pourquoi organiser ce qui fonctionne Naturellement?
 # Sexe
 Le besoin d'étendre la **_Sophistication_** et de diminuer les barbituriques avant effondrement de la Civilisation.
+
+## From 1972, Fritz the Cat
+[![Fritz the Cat - inside](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/564794c1-7916-492a-a3fd-4a589e94f28d)  
+Extrait](https://youtu.be/CDUks0pqMG0?si=eMnlU8hG1gElPAua)  
+
 # Tourisme
 ## Arnaques à Gogos
 ## Environnement _Fake_ dit _"pour la photo"_
