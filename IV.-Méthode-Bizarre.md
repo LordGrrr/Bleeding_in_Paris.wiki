@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-11:12
+13:31
 vendredi 8 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -66,7 +66,9 @@ Anxiolytique à gogo pour mixer le tout, pour faire passer _la pilule_.
 Une fois l'Inter psyché-conscience bien _**défoncé**_, [**Volonté**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#les-programmes-de-la-nature) choisie un peu près ce qu'elle veut!
 
 ## Une conséquence relativement intéressante
-Les **Menteurs Psycho-actif** possèdent un **BUG** en commun, il est de nature temporel et impose un _**post-binding**_ plus où moins intense pour coller à l'**Actuel**. 
+Les **Menteurs Psycho-actif** possèdent un **BUG** en commun, il est de nature temporel et impose un _**post-binding**_ plus où moins intense pour coller à l'**Actuel**. Résultat, génération de séquences qu'ils ne peuvent mémoriser.
+
+**Ce sont les chrono-broken.**
 
 ### Laurent Beysson says: _"Where's my money Bleeders!"_
 ![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/f19df1c5-f25d-48e9-bf17-8e5f212dbcb4)
