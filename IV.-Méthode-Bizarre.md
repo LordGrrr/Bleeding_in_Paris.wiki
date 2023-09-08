@@ -60,7 +60,7 @@ Set-Director: FB (sous-directeur d'Havas)
 ##
 # Menteur Psycho-actif ≠ Intelligent
 ## Amphétamine
-**Amphétamine** sur des dizaines d'années contenue par **MDMA**, pour brûler les champs du cohérent avec soi-même et son enfance, son passé, de son présent.  
+**Amphétamine** sur des dizaines d'années contenue par [**MDMA**](https://youtu.be/OgkHriI0D6I?si=sKrpugbbfEOo4cIC), pour brûler les champs du cohérent avec soi-même et son enfance, son passé, de son présent.  
 Anxiolytique à gogo pour mixer le tout, pour faire passer _la pilule_.  
 
 Une fois l'Inter psyché-conscience bien _**défoncé**_, [**Volonté**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#les-programmes-de-la-nature) choisie un peu près ce qu'elle veut!
