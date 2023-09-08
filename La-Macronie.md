@@ -75,7 +75,9 @@ Rage Against the Machine - Killing In The Name - 1993](https://www.youtube.com/w
 
 ### Dormez braves gens La Macronie mange vos enfants par lot générationnel
 
-[![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/4acc15e5-0cd9-4535-99fe-e0a32c05facd)](https://fr.wikipedia.org/wiki/Hellraiser)
+[![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/4acc15e5-0cd9-4535-99fe-e0a32c05facd)  
+Lien](https://youtu.be/FAxkcPoLYcQ?si=nyB-Vz-CztDUeH_n)  
+
 
 # Data Vrac
 Afin d'éviter que la mACRONIE ne [noie le poisson](https://www.google.com/search?q=noyer+le+poisson&oq=noyer+le+&gs_lcrp=EgZjaHJvbWUqBwgAEAAYgAQyBwgAEAAYgAQyBwgBEAAYgAQyBggCEEUYOTIHCAMQABiABDIHCAQQABiABDIHCAUQABiABDIHCAYQABiABDIHCAcQABiABDIHCAgQLhiABDIHCAkQABiABNIBCDMzOTBqMGo0qAIAsAIA&sourceid=chrome&ie=UTF-8), qqls elts d'Actuel...
