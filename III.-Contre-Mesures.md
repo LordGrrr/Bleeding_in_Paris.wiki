@@ -83,7 +83,8 @@ Bonne chance pour certains plus que d'autres.
 ##
 ### Les 4B-1
 * Bestiale (Propulsé par Nature)
-* **non-Bâtard (Absence de mélange)** & Bâtard (mélange des biais-esthétique.)
+* **non-Bâtard (Absence de mélange)** & **Bâtard (mélange des biais-esthétiques.)**
 * Barbare (Sauvagerie Organisée)
 * Belliqueux (Qui aime la guerre)
-> Fuck bobos Land!
+  
+> Fuck boboLand!
