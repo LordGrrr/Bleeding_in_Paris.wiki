@@ -21,7 +21,7 @@ Démontage de la Société en Cours (Work in progress)...**
 # Main Judge
 ![agiphy](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/5c6bfa24-0988-4f2e-b1ed-a9ad231b2e8f)
 
-## And his Executor 
+## And his Executioner 
 [![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e3abbee0-d8a4-4c45-a4a9-9e4b8821bb88)  
 Official Trailer](https://youtu.be/G-eI5oLlIeY?si=ySBpTL2SqLq93kfy)  
 
