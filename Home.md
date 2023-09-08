@@ -154,7 +154,7 @@ Les masses Inertielles en déplacement dans la Cité se mélange avec Mamie. Les
 Les personnes âgées ont la perception sensorielle du mouvement en fonction de leur capacités à réagir musculairement. Elles sont donc, par Principe, le Référenciel à prendre en compte avant toute projection dans le réel.  
   
 Il est à noté que le comportement dans l'espaces des trajectoires ne pose problème que chez les Garçons et amène les Filles à être moins vigilantes. 
-Dans la Nature, la Femme est le référenciel Sédentaire de l'homme. Dans l'Espace, le déplacement, le référenciel s'inverse.  
+Dans la Nature, la Femme est le référenciel Sédentaire de l'homme. Dans l'Espace, par le déplacement, le référenciel s'inverse.  
   
 Quand pour la première fois en 2016 j'ai voyagé à Miami avec Madame Paula Guastella Onzari, **j'ai vu Une Femme qui était le référenciel en mouvement. J'ai vu la suite de notre évolution sociale [Continantale](https://www.google.com/search?q=petit+d%C3%A9jeuner+continental).**
 ```ruby
