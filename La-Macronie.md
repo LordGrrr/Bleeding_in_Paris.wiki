@@ -90,7 +90,14 @@ Afin d'éviter que la mACRONIE ne [noie le poisson](https://www.google.com/searc
 ###
 **L'accolade du diable**  
 ![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/18044653-1873-4b20-bf85-a1a99b2f40c6)
-###
+##
+## [Réclame](https://youtu.be/1PJix23IeF8?si=duX-4cl7zcGlR0Ri)
+### [Have a Break! Have a Data-rembering-binding.FR](https://www.google.com/search?q=kit-kat&tbm=isch&source=lnms)
+
+![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/d33754b8-a8db-4258-9f16-66a641880c9a)  
+### En France on à pas de pétrole mais on n'a plus d'idées n'ont plus.
+_(update 2023)_ 
+
 **Make my day and more to come...**  
 _**LordGrrr**_ (alias monsieur [Coluche](https://www.artphotolimited.com/themes/cinema/acteur/acteur-francais/coluche/photo/collection-christophel/coluche-a-moto-kawasaki-900-z1))
 
