@@ -63,7 +63,8 @@ Set-Director: FB (sous-directeur d'Havas)
 **Amphétamine** sur des dizaines d'années contenue par [**MDMA**](https://youtu.be/OgkHriI0D6I?si=sKrpugbbfEOo4cIC), pour brûler les champs du cohérent avec soi-même et son enfance, son passé, de son présent.  
 Anxiolytique à gogo pour mixer le tout, pour faire passer _la pilule_.  
 
-Une fois l'Inter psyché-conscience bien _**défoncé**_, [**Volonté**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#les-programmes-de-la-nature) choisie un peu près ce qu'elle veut!
+Une fois l'Inter psyché-conscience bien _**défoncé**_, [**Volonté**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#les-programmes-de-la-nature) choisie un peu près ce qu'elle veut pour elle même!  
+Le reste n'est que Nature Ancestrale...
 
 ## Une conséquence relativement intéressante
 Les **Menteurs Psycho-actif** possèdent un **BUG** en commun, il est de nature temporel et impose un _**post-binding**_ plus où moins intense pour coller à l'**Actuel**. Résultat, ils génèrent des séquences, qu'ils ne peuvent mémoriser, pour séduire leur auditoire.
