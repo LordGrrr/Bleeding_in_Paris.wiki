@@ -61,8 +61,10 @@ Set-Director: FB (sous-directeur d'Havas)
 # Menteur Psycho-actif ≠ Intelligent
 ## Amphétamine
 **Amphétamine** sur des dizaines d'années contenue par [**MDMA**](https://youtu.be/OgkHriI0D6I?si=sKrpugbbfEOo4cIC), pour brûler les champs du cohérent avec soi-même et son enfance, son passé, de son présent.  
-Anxiolytique à gogo pour mixer le tout, pour faire passer _la pilule_.  
-
+Anxiolytique à gogo pour mixer le tout, pour faire passer _la pilule_, et surtout pour permettre à l'individu de perdre sa _boussole_ Naturelle.  
+  
+Au passage, les anxiolytiques sont une véritable **catastrophe** pour les psychés non-mature (moins de 40~50 ans).   
+  
 Une fois l'Inter psyché-conscience bien _**défoncé**_, [**Volonté**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#les-programmes-de-la-nature) choisie un peu près ce qu'elle veut pour elle même!  
 Le reste n'est que Nature Ancestrale...
 
