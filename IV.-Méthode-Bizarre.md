@@ -76,8 +76,11 @@ Les **Menteurs Psycho-actif** possèdent un **BUG** en commun, il est de nature 
 
 [![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b4e75322-79d4-496d-a570-24e8fde8bee0)  
 Youtube](https://youtu.be/GhKMVlHz9FQ?si=g_5yvuffcWVUM5J0)  
-### Liar (1994)
-**Chanson de Rollins Band**  
+### Liar (1994)  
+
+<details>
+
+<summary>Chanson de Rollins Band</summary>
  
 tu penses que tu vas vivre ta vie seul  
 > you think you're gonna to live your life alone
@@ -381,6 +384,8 @@ et je continuerai de mentir
 
 je promets
 > I promise
+
+</details>  
 
 ##
 # Blowfactory Dot Com with LordGrrr the Gamer
