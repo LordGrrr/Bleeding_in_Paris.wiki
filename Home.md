@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-17:41
-jeudi 7 septembre 2023 (UTC+2)
+11:15
+Vendredi 8 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 # Welcome to the Bleeding_in_Paris wiki!
@@ -154,7 +154,7 @@ Les personnes âgées ont la perception sensorielle du mouvement en fonction de 
 Il est à noté que le comportement dans l'espaces des trajectoires ne pose problème que chez les Garçons et amène les Filles à être moins vigilantes. 
 Dans la Nature, la Femme est le référenciel Sédentaire de l'homme. Dans l'Espace, le déplacement, le référenciel s'inverse.  
 Quand pour la première fois en 2016 j'ai voyagé à Miami avec Madame Paula Guastella Onzari, **j'ai vu Une Femme qui était le référenciel en mouvement. J'ai vu la suite de notre évolution sociale [Continantale](https://www.google.com/search?q=petit+d%C3%A9jeuner+continental).**
-```
+```ruby
 Espace Urbain (21)
    ├─ Unité (21)
    │    ├─ Maman et Papa (Responsables) (11)
