@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-14:06
+14:14
 vendredi 8 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -91,10 +91,14 @@ Bonne chance pour certains plus que d'autres.
 ##
 ### Prendre le contrôle de la psyché d'un Menteur Psycho-Actif
 La cible doit au minimum être d'une génération en dessous de la sienne (± 10~15 ans).  
+  
 Tricotez avec elle un chouilla le temps de s'emmêler passablement.  
+  
 Quand vous sentez l'emmêlage effectif,  Posez lui une question à laquelle vous n'auriez aucun problème pour y répondre. Exemple: _"Quel âge avez vous?"_  
-Si il refuse de répondre, répondez pour vous même. Exemple pour moi-même et cette année: _"J'ai 51 ans!"_  
-A partir de là, vous menez le débats...
+Si il refuse de répondre, répondez pour vous même.  
+* Exemple pour moi-même et cette année (2023 avant le 25 novembre): _"J'ai 51 ans!"_    
+  
+A partir de là, si la cible vous suit, vous menez le débats...
 
 De la même manière, si la cible utilise un subterfuge de type _prendre des notes pendant l'échange_, lorsque vous lui précisez quelques chose d'inattendu et qu'il ne le note pas, suggérez lui de le faire. Si il s'exécute, il est dans vos tours...
 
