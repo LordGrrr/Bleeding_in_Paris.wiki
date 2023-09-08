@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-17:53
+17:54
 vendredi 8 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -103,5 +103,5 @@ Afin d'éviter que la mACRONIE ne [noie le poisson](https://www.google.com/searc
 _(update 2023)_ 
 
 **Make my day and more to come...**  
-_**LordGrrr**_ (alias monsieur [Coluche](https://www.artphotolimited.com/themes/cinema/acteur/acteur-francais/coluche/photo/collection-christophel/coluche-a-moto-kawasaki-900-z1))
+_**LordGrrr**_ 
 
