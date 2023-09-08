@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-11:15
+11:22
 Vendredi 8 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -130,9 +130,10 @@ Une sélection dit "Naturelle" ou l'intellect n'est clairement pas mit en avant 
 ☠️ De jeunes _demi-[dieux](https://youtu.be/yLGS4nJy070?si=phwp0surlq6SmE0d)_ asservi aux et par de vieux chnoques cinoques et mystificateurs ☠️  
 [![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b4ce6ed9-d5fc-4f35-9828-20c9aefc5304)  
 Extrait:_séquences sur les dieux et les inutiles d'Harari_ (3'17")](https://youtu.be/aMUuz99H-9I?si=ZTKPUncZ-w16Hbc9)
-* Mise en relation de la complexité du monde et des Gilets jaunes !?
+* Mise en relation de la complexité du monde et des Gilets jaunes !? (Quel est le rapport?)
 * * About the human world's complexity : [Carl Sagan testifying before Congress in 1985 on climate change](https://youtu.be/Wp-WiNXH6hI?si=Cpl7HBfJnzIERLSr)
-* Mise en avant de l'intellectualisme flou. C.à.d. sans épistémologie avouée, autrement appeler Eugénisme.
+* Mise en avant de l'intellectualisme flou. C.à.d. sans épistémologie avouée et/où personnel, autrement appeler Eugénisme. Un agrégat de Tarabistouille plus où moins bien agencées.
+* * A force de dire à l'autre ce que l'on pense qu'il veut entendre, on en fini que par se leurrer soi-même (c.f. [Menteurs Psycho-Actifs](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/IV.-M%C3%A9thode-Bizarre#menteur-psycho-actif--intelligent)) 
 * * [Albert Einstein said "I agree" , Color Video (par deep-learning)](https://youtu.be/eHk_Y8bu13w?si=-iEs6WGvqxbfBxOK)
 * * [Richard Feynman - The World from another point of view](https://youtu.be/GNhlNSLQAFE?si=bUrysD-P6iKoMmq5)
 * * [Humility - Carl Sagan](https://youtu.be/o8GA2w-qrcg?si=0TsgNjvpd-ivKFC3)
