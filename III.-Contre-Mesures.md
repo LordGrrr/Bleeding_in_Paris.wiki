@@ -44,7 +44,7 @@ To do:
 3. **Créer [un escargot](https://fr.wikipedia.org/wiki/Arrondissements_de_Paris) de police municipale ayant comme effectif _**min.75%**_ de LOCAL avec équipe de **jour** et équipe de **nuit**.** Soit 3 équipes!! (Faites un effort.)
 2. Extraire du Terrains des **L**imiers **F**il **B**lanc avec permis de **TUER** les animaux non-humains (licence triple zéro _000_).
 4. Virez IDALGO au plus vite avec un Bazooka. Dans le cul de préférence (cf. [Settings](https://www.google.com/search?q=settings&tbm=isch)).   
-   IDALGO's team alias the women anxiolytic team. Du faite, les femmes non-ménopausées réagisse comme si elles l'étaient. 
+   IDALGO's team alias the women anxiolytic team. Du faite, les femmes non-ménopausées réagisse comme si elles l'étaient par phénomène de _"ruissèlement psychiques inter-générationnel"_. 
 
 ##
 ### Je cherche une cohérence et non une Vérité.
