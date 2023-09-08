@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-14:43
+14:52
 vendredi 8 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -72,7 +72,8 @@ Attention à la généralisation de ses pratiques connues de certains depuis les
 
 ### Derrière le rideau, la bourgeoisie.fr est tout simplement à vomir.  
 [![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b45626f6-74f0-45ce-8db1-2710031fef75)  
-Rage Against the Machine - Killing In The Name - 1993](https://www.youtube.com/watch?v=8de2W3rtZsA&ab_channel=RaymondJE)
+Documentation](https://youtu.be/vlmGknvr_Pg?si=2KQUSeHdZKu1cG6s)  
+[Rage Against the Machine - Killing In The Name - 1993](https://www.youtube.com/watch?v=8de2W3rtZsA&ab_channel=RaymondJE)
 
 ### Dormez braves gens La Macronie mange vos enfants par lot générationnel
 
