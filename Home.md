@@ -1,12 +1,13 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-11:22
+13:28
 Vendredi 8 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 # Welcome to the Bleeding_in_Paris wiki!
 
+Shortcut: [Le Chrono-Bug des Menteurs Psycho-Actifs](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/IV.-M%C3%A9thode-Bizarre#menteur-psycho-actif--intelligent)  
 
 ### Ce wiki est dédié à la fois à Madame Paula Guastella Onzari (expatriée d'Argentine) qu'à une France que je vois disparaitre doucement mais surement en un cauchemar dystopique.
 _**It's gonna be bloody!**_
@@ -132,8 +133,8 @@ Une sélection dit "Naturelle" ou l'intellect n'est clairement pas mit en avant 
 Extrait:_séquences sur les dieux et les inutiles d'Harari_ (3'17")](https://youtu.be/aMUuz99H-9I?si=ZTKPUncZ-w16Hbc9)
 * Mise en relation de la complexité du monde et des Gilets jaunes !? (Quel est le rapport?)
 * * About the human world's complexity : [Carl Sagan testifying before Congress in 1985 on climate change](https://youtu.be/Wp-WiNXH6hI?si=Cpl7HBfJnzIERLSr)
-* Mise en avant de l'intellectualisme flou. C.à.d. sans épistémologie avouée et/où personnel, autrement appeler Eugénisme. Un agrégat de Tarabistouille plus où moins bien agencées.
-* * A force de dire à l'autre ce que l'on pense qu'il veut entendre, on en fini que par se leurrer soi-même (c.f. [Menteurs Psycho-Actifs](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/IV.-M%C3%A9thode-Bizarre#menteur-psycho-actif--intelligent)) 
+* Mise en avant de l'intellectualisme flou. C.à.d. sans épistémologie avouée et/où personnel, autrement appeler Eugénisme exact de chronologie (chrono-bug des [**Menteurs Psycho-Actifs**](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/IV.-M%C3%A9thode-Bizarre#menteur-psycho-actif--intelligent)). Un agrégat de Tarabistouille plus où moins bien agencées pour séduire son auditoire.
+* * A force de dire à l'autre ce que l'on pense qu'il veut entendre, on en fini que par se leurrer soi-même (c.f. [le chrono-bug des **Menteurs Psycho-Actifs**](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/IV.-M%C3%A9thode-Bizarre#menteur-psycho-actif--intelligent)) 
 * * [Albert Einstein said "I agree" , Color Video (par deep-learning)](https://youtu.be/eHk_Y8bu13w?si=-iEs6WGvqxbfBxOK)
 * * [Richard Feynman - The World from another point of view](https://youtu.be/GNhlNSLQAFE?si=bUrysD-P6iKoMmq5)
 * * [Humility - Carl Sagan](https://youtu.be/o8GA2w-qrcg?si=0TsgNjvpd-ivKFC3)
