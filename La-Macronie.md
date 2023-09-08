@@ -40,7 +40,7 @@ N'ayant aucun pouvoir constitutionnel, La Macronie n'a comme seule fonction de g
 # Paris & le _Social Design_
 ### HavasEvent et son sous-directeur [Frédéric Bault](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/VI.-Winamax-ou-la-Destruction-du-buisness-de-demain#la-destruction-organiser-de-la-jeunesse-par-havas-interactive-alias-havas-et-le-social-design)
 [BoboLand](https://github.com/LordGrrr/Bleeding_in_Paris/wiki#boboland-o%C3%B9-le-r%C3%A9f%C3%A9renciel-optique)  
-**Les mœurs de la sphère Politique mélanger à l'ambiance petite ville bourgeoise de Province**  
+**Les mœurs de la sphère Politique mélangées à l'ambiance petite ville bourgeoise de Province**  
 ## Doctrine out-dated
 ### Doxas errantes dans les psychés _mâles_ rangées
 * "Qui ne dit rien consent." (Tais-toi et fait ce qu'on te dit)
