@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-14:11
+14:20
 vendredi 8 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -74,8 +74,9 @@ Les **Menteurs Psycho-actif** possèdent un **BUG** en commun, il est de nature 
 A vouloir dire ce qu'ils pensent qu'autrui souhaite entendre, ils se fourvoient dans leurs erreurs humaines.  
 **Ce sont les chrono-broken.**
   
-### Laurent Beysson says: _"Where's my money Bleeders!"_  
 > Ah y en a marre des Beysson :D   
+### Laurent Beysson says: _"Where's my money Bleeders!"_  
+
  
 Besoin d'un méthode et parce que _**la maison ne reculant devant aucun effort pour satisfaire sa clientèle**_, **Beysson** vous l'offre bien généreusement: [Contre-mesure anti-Menteur-Psycho-Actif](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/III.-Contre-Mesures#prendre-le-contr%C3%B4le-de-la-psych%C3%A9-dun-menteur-psycho-actif)  
   
