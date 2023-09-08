@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-13:44
+13:45
 vendredi 8 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -69,7 +69,7 @@ Une fois l'Inter psyché-conscience bien _**défoncé**_, [**Volonté**](https:/
 Le reste n'est que Nature Ancestrale...
 
 ## Une conséquence relativement intéressante
-Les **Menteurs Psycho-actif** possèdent un **BUG** en commun, il est de nature temporel et impose un _**post-binding**_ plus où moins intense pour coller à l'**Actuel**. Résultat, ils génèrent des séquences, qu'ils ne peuvent mémoriser, pour séduire leur auditoire.
+Les **Menteurs Psycho-actif** possèdent un **BUG** en commun, il est de nature temporel et impose un _**post-binding**_ plus où moins intense pour coller à l'**Actuel**. Résultat, ils génèrent des séquences qu'ils ne peuvent mémoriser. Des séquences n'ayant pour but que de séduire leur auditoire.
 
 A vouloir dire ce qu'ils pensent qu'autrui souhaite entendre, ils se fourvoient dans leurs erreurs humaines.  
 **Ce sont les chrono-broken.**
