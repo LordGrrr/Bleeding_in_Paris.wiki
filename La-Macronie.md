@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-18:08
-vendredi 8 septembre 2023 (UTC+2)
+13:00
+Samedi 9 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 
@@ -19,6 +19,7 @@ Wikipédia](https://fr.wikipedia.org/wiki/Coluche)
 * Le Vivant convertie en objet pour possédant et donc **jetable**.  
 * Un théâtre médiatique à ciel ouvert ou l'illusion est reine.   
 * Une conscience de Nous-tous qui se nourrie de l'émotion des autres sous forme d'Élite Vampirisant les rêves, les envies, les idées, et toute forme de notion humaine qui tiennent à cœur.  (cf. Amphétamine, mdma, et toute sorte de trucs qui défonce la gueule).
+* Un ensemble individuel d'usurpateurs-socio-affectif.
    
 [![info-jdd-pourquoi-emmanuel-macron-a-change-de-slogan-de-campagne-sur-son-affiche-officielle](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/74828ba2-c79a-45e6-9c08-ab6328edd85f)  
 Menteur psycho-actif](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/IV.-M%C3%A9thode-Bizarre#menteur-psycho-actif--intelligent)  
