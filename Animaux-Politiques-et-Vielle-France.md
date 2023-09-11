@@ -70,7 +70,7 @@ Une émotion dans son instant et une nouvelle trajectoire s'offre à la psyché,
 
 Si la cible ne se comporte pas comme votre représentation l'a conscientisé, votre psyché peut aller jusqu'à tordre votre **Conscience** qui ce met alors **en lutte** à travers **Volonté**.   
 
-[_Conscience, Volonté: Escape Game tech workout_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#les-programmes-de-la-nature)
+[_Conscience, Volonté, ...: Escape Game tech workout_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#les-programmes-de-la-nature)
 
 ## Ron Mueck à la fondation Cartier
 [![cartier](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e227b1ee-3b03-462c-8f1b-5db2764aff79)  
