@@ -37,6 +37,7 @@ Jean de la Fontaine](https://fr.wikipedia.org/wiki/Jean_de_La_Fontaine)
 ```ruby
 {1}(instant) {+}(suivi) ~d~:': {1}(autre instant) {=}(résultante) {1}(seule chose)
 ```
+**En écriture et en opposition à algèbre, une ligne de texte se lit en une séquence impliquant une construction causal. C.à.d. étapes par étapes.**
 ## Inter-Zone
 **Celui qui lit ça est un con.**
 > sous-entendu, à commencer par celui qui l'a écrit.
