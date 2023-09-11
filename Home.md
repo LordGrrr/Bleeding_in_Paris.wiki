@@ -13,7 +13,6 @@ Shortcut: [Le Chrono-Bug des Menteurs Psycho-Actifs](https://github.com/LordGrrr
 _**It's gonna be bloody!**_
   
 ## Avant-Propos
-[Jump](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/II.-Avant-Propos-(2023))
 
 Je prône une **destruction** de la France Macronienne et Eugéniste. Avec elle, **le démontage de la Vème république** qui à malheureusement laissée passé la Macronie.  
 **Sauvons ce qu'il reste...**
