@@ -50,15 +50,9 @@ Les **Menteurs Psycho-actif** possèdent un **BUG** en commun. Il est de nature 
 A vouloir dire ce qu'ils pensent qu'autrui souhaite entendre, ils se fourvoient dans leurs erreurs humaines.  
 **Ce sont les chrono-broken.**
   
-> Ah y en a marre des Beysson :D   
-### Laurent Beysson says: _"Where's my money Bleeders!"_  
-
- 
-Besoin d'un méthode et parce que _**la maison ne reculant devant aucun effort pour satisfaire sa clientèle**_, **Beysson** vous l'offre bien généreusement: [Contre-mesure anti-Menteur-Psycho-Actif](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/III.-Contre-Mesures#prendre-le-contr%C3%B4le-de-la-psych%C3%A9-dun-menteur-psycho-actif)  
+![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/f19df1c5-f25d-48e9-bf17-8e5f212dbcb4)    
   
-
-![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/f19df1c5-f25d-48e9-bf17-8e5f212dbcb4)  
-Gardez vos _tunes_ et laissez moi entreprendre comme je l'entends. Je n'ai besoin que de **Ressources Humaines** et personnes ne les choisira pour MoĀ.
+Besoin d'un méthode: [Contre-mesure anti-Menteur-Psycho-Actif](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/III.-Contre-Mesures#prendre-le-contr%C3%B4le-de-la-psych%C3%A9-dun-menteur-psycho-actif)  
 
 ## Mister Henry Rollins
 
@@ -382,7 +376,6 @@ je promets
 ![passeport](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/f666ae32-764a-4c4b-aada-e7ebef182fff)  
 [![14524982_1774419689496792_5118348960332451726_o](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/2f13d196-7d49-41bd-a9e3-c12dba7461a5)  
 2016 lien facebook Blowfactory Studio](https://www.facebook.com/blowfactory.studio/photos/a.1579382832333813/1774419689496792/)  
-@Paula: The dream is not meant to become reel.
 
 # Dream-Machine
 ## Nuit Blanche
