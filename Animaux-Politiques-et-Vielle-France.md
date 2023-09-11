@@ -40,26 +40,29 @@ Sur ce sujet, la Vérité des uns sur la vie des autres ne donne que l'envie de 
 # Superposition psychique
 ## Ces choses
 
-Ces choses tombent dans une zone "neutre". Une sorte de  cuvette magnétique.  
+Ces choses tombent dans **une zone "neutre"**. Une sorte de  cuvette magnétique.  
+  
 Ce que je vous reproche c'est de ne pas faire l'effort  d'aller les chercher.  
 Vous les enrobez autour de "doxas" ou de formules dites "toutes-faites" piochées de-ci de-là dans l'instant des "oui-dire", de votre passé.  
   
-Ces  choses ne sont pas à vous. Ces choses ne vous "appartiennent" pas. Ce sont nos émotions sculptant l'arbre affectif, et donc relationnel, de nos vies.  
+Ces  choses ne sont pas à vous. Ces choses ne vous appartiennent pas. Ce sont nos émotions sculptant l'arbre affectif et donc relationnel, de nos vies.  
   
 Ces choses sont un passage vers l'autre que vous gardez inerte en vous. Que vous mettez en curiosité dans votre théâtre de l'intime.  
   
-Vous recevez des "syncro" de temps à  autre. Quelques gouttes du vivant venant par l'intérieur.  
-Pour un peu que cela vous dises, **votre curiosité se met à émettre de la demande**, afin de stimulé le "lien".  
+Vous recevez **des "syncros"** de temps à  autre. Quelques gouttes du vivant venant par l'intérieur.  
+Pour un peu que cela vous dises, **votre curiosité se met à émettre de la demande**, afin de stimulé **le "lien"**.  
   
-Petit à  petit, vous investissez le "canal" vers l'autre et ainsi prenez petit à petit l'intime de votre "cible" en votre sein.
-Une "inertie" s'installe.  
+Petit à  petit, vous investissez **le "canal"** vers l'autre et ainsi prenez petit à petit l'intime de **votre "cible"** en votre sein.
+**Une "inertie"** s'installe.  
   
 Ces choses ne sont pas vôtre. Leur Nature s'enracine bien plus profondément que votre sensation ne vous le fait re-sentir.  
   
-Votre "cible" Vie la plupart du temps sans connaissance de votre existence et ne vous perçois qu'à travers une gène.  
+**Votre "cible"** Vie la plupart du temps sans connaissance de votre existence et ne vous perçois qu'à travers une gène.  
 Une émotion dans son instant et une nouvelle trajectoire s'offre à la psyché, vous laissant seul avec le théâtre rémanent de votre existence.  
 
-Si la cible ne se comporte pas comme votre représentation l'a conscientisé, votre psyché peut en aller à se tordre jusqu'à "déchirer" Conscience. 
+Si la cible ne se comporte pas comme votre représentation l'a conscientisé, votre psyché peut aller jusqu'à tordre votre **Conscience** qui ce met alors en lutte à travers **Volonté**.   
+
+[_Conscience, Volonté: Escape Game tech workout_](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#les-programmes-de-la-nature)
 
 ## Ron Mueck à la fondation Cartier
 [![cartier](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e227b1ee-3b03-462c-8f1b-5db2764aff79)  
