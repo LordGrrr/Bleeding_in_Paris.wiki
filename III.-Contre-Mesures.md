@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-14:18
-vendredi 8 septembre 2023 (UTC+2)
+11:54
+lundi 11 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 ##
@@ -103,6 +103,6 @@ A partir de là, si la cible vous suit, vous menez le débats...
 
 De la même manière, si la cible utilise un subterfuge de type _prendre des notes pendant l'échange_, lorsque vous lui précisez quelques chose d'inattendu et qu'il ne le note pas, suggérez lui de le faire. Si il s'exécute, il est dans vos tours...
 
-Dans tout les cas, laissez le venir dans l'assurance de sa propre arrogance que son ignorance ne peut mesurer. Maintien du champs, **force à l'ainesse!**[^1]
+Dans tout les cas, laissez le venir dans l'assurance de sa propre arrogance que son ignorance ne peut mesurer. Maintien du champs, **force à l'ainesse!**
 ##
 ![fond-panoramique-minimal-paysage-marin-horizon-ciel-clair-au-dessus-mer_124717-1542](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b6f1d063-aed2-4e2f-8060-130d116e306c) 
