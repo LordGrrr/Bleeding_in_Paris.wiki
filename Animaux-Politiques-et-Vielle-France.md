@@ -38,19 +38,6 @@ Je tiens à rappeler à toutes et à tous, que **Madame Paula _Guastella_ Onzari
 Sur ce sujet, la Vérité des uns sur la vie des autres ne donne que l'envie de **tout détruire**!
 
 
-## Laurent BEYSSON et Madame _Guastella_ ONZARI
-Dans son environnement Franco-français, personne, **absolument personne**, n'osent se présenter face à moi!  
-![LB Photo Permis Conduire](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/3b684752-27f0-4361-b82f-5c2fc0cf4020)
-
-N'est-ce pas monsieur **Renaud Hericord**?  
-N'est-ce pas monsieur **Boris-Alexandre Kolinka**?  
-N'est-ce pas monsieur **Vincent Coutelin**?  
- 
-# Alors, un peu d'Algorithmie
-```ruby
-to do
-```
-
 ## Ron Mueck à la fondation Cartier
 [![cartier](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e227b1ee-3b03-462c-8f1b-5db2764aff79)  
 Expo](https://www.fondationcartier.com/expositions/ron-mueck-2023)
