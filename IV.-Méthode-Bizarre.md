@@ -2,7 +2,7 @@
 ```ruby
 Last update:
 08:06
-dimanche 10 septembre 2023 (UTC+2)
+lundi 11 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 ## Physiologie avant Psychologie
@@ -29,7 +29,8 @@ L'**Interprétation** avec absence de vérification où tout simplement avec imp
 **Le Dégoût** 
 ## Face au Dégoût
 Il nous faudra garder **la Raison**. C.à.d. par **le** cheminement _(masculin)_ et **la** déduction _(féminin)_ .
-##
+## Hiérachie _Pyramidale_ et Hiérachie Horizontal
+![triangle_cercle drawio](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/7e141b10-199c-4f06-b84e-80750d2ffc99)
 ## Topologie Primitive
 
 > **Private Content**
