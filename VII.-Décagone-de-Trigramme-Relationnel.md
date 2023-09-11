@@ -3,7 +3,7 @@ _Laurent BEYSSON (1971)_, :heartbeat::heartbeat:**Virginie BEYSSON (1978)**:hear
 > (100%)
 
 ### 2.Le Triangle Sexo-Sensuel Professionnel 
-_Adèle (nom d'artiste)_, **Laurent** et _:heartbeat:Corinna:heartbeat: (nom de naissance)_
+~~_Adèle (nom d'artiste)_, **Laurent** et _:heartbeat:Corinna:heartbeat: (nom de naissance)_~~
 > (50% + 50%) = 100%
 
 ### 3.Le Triangle 4 a Dream-Team 
