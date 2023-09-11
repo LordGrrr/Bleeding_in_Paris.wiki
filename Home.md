@@ -28,14 +28,6 @@ Les choix du passé sont aujourd'hui dans la gestion, leur évolution est de l'o
 📦 **Upgrade des Cerveaux franco-français sur l'informatique et l'état de l'Art.**  Ne serait-ce que pour éviter ce genre de [chose](https://www.sciencespo.fr/college/fr/formations/bachelor-arts-sciences/ufr-mathematiques-universite-paris)  
 📦  _More and more 2 come..._  
   
-_**Laurent BEYSSON**_
-# BEYSSON s'engage en un COMBAT POLITIQUE
-## Que qui aime ferme sa gueule et fasse pareil  ☄️☄️☄️☄️☄️☄️☄️
-J'appel **Paula Guastella Onzari** à être ma **Directrice de Parti** et/où **de Campagne** quand il y en aura une.
-### Je rappel que ce wiki est de type OpenSource.  
-### A ne pas confondre avec OpenBar. 
-
-***
 ***
 # Vème République
 ## Faut-il protéger les élus?
