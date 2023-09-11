@@ -15,7 +15,7 @@ _Laurent BEYSSON (1971)_, :heartbeat::heartbeat:**Virginie BEYSSON (1978)**:hear
 > (16% + **33%** + 16%) = 65%
 
 ### 5.Le Triangle Court de récré
-~~_Vincent Bolloré_:~~ _(Industriel)_, **Laurent BEYSSON (Au Revenu de Solidarité Active mais pas pour longtemps)** et ~~_Bernard Arnault_~~ _(Chef d'entreprise)_
+~~_Vincent Bolloré_: _(Industriel)_, **Laurent BEYSSON (Au Revenu de Solidarité Active mais pas pour longtemps)** et  _Bernard Arnault_~~ _(Chef d'entreprise)_
 > ((16% + 33%) + **1%** + (16% + 33%)) = 99%
 
 ### 6.Le Triangle maudit de Garçon 
