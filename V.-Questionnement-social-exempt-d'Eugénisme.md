@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-12:33
+12:36
 mardi 12 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -68,7 +68,7 @@ Dire:
 ```ruby
 {1}(instant) {+}(suivi) ~d~:': {1}(autre instant) {=}(résultante) {1}(seule chose)
 ```
-**En écriture et en opposition à algèbre, une ligne de texte se lit en une séquence impliquant une construction causal. C.à.d. étapes par étapes.**
+**En écriture informatique et en opposition aux lignes algèbriques, une ligne de texte se lit en une séquence impliquant une construction causal. C.à.d. étapes par étapes.** 
 ## Inter-Zone
 **Celui qui lit ça est un con.**
 > sous-entendu, à commencer par celui qui l'a écrit.
