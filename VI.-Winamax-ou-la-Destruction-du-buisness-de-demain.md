@@ -55,6 +55,7 @@ Exemple pour Mr Macron Emmanuel:
 
 ## Des mots MAGIQUES au "Foutage de Gueule" littéral
 Il est vrai que le mot **Éthique** est écrit mais est-il vrai que cela soit Éthique?  
+  
 ![winamax ethique](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/818fd9e4-3c84-43f6-b881-c521fb7b7d0b)  
   
 ## Merci Président DuCon
