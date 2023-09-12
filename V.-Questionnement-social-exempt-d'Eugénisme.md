@@ -1,3 +1,11 @@
+![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
+```ruby
+Last update:
+11:56
+mardi 12 septembre 2023 (UTC+2)
+Heure (Paris)
+```
+
 # De l'Interaction Humaine
 ##  De l'Auto‐Réflexivité aux notions Transitives
 ![alfred Korzybski](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/3843eb72-247c-4eea-93f6-b84240c750f0)  
@@ -22,8 +30,8 @@ _« la caractéristique de ce qui est autre, de ce qui est extérieur à un « s
 
 ```ruby
 Altérité +- ou -+ => Tissu relationnel
-   (Variations Topologique: 0° à 1°)
-   (Résolution de la Rémanence: 0.1" à 10.0")
+   (Résolution des Variations Topologique: 0° à 1°)
+   (Résolution de la Rémanence: 0.1" à 60.0")
 
 Vecteurs:
    Altérité ++ => Bienveillance
