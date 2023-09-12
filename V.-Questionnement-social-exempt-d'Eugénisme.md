@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-11:56
+12:33
 mardi 12 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -50,9 +50,17 @@ L'interaction des deux formes d'Altérités plus leur Tissu, donne les possibles
 [![Jean_de_La_Fontaine](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/1bdc70e3-8a16-46b4-8741-c42ad84f404a)  
 Jean de la Fontaine](https://fr.wikipedia.org/wiki/Jean_de_La_Fontaine)  
 
+```ruby
+Lire:
+  -Ecouter, Observer, Sentir, ...
+Dire:
+  -Parler, Observer, Sentir, ...
+Écrire:
+  -Agir, Observer, Sentir, ...
+```
 
 ## L'Auto-Réflexivité
-> Jean de la Fontaine en mode Auteur. 
+> _Jean de la Fontaine_ en mode Auteur. 
 * _"Je pense que je pense."_
 * _"j'imagine que j'imagine."_
 
@@ -66,14 +74,14 @@ Jean de la Fontaine](https://fr.wikipedia.org/wiki/Jean_de_La_Fontaine)
 > sous-entendu, à commencer par celui qui l'a écrit.
 
 ## La notion de Transitif
-> Jean de la Fontaine lu par un... lecteur.  
+> _Jean de la Fontaine_ lu par un... lecteur.  
 
 Sur deux personnages, au moins un est autre que soi.
 
 * **monsieur à madame**: _"Je pense que vous pensez qu'il pense que nous pensons que vous pensez qu'elles pensent."_
 * * **réponse de madame**: _"Je pense que vous êtes chiant monsieur."_
   
-* **_"J'imagine que vous imaginez que je et pas toi."_**
+**_"Le génie d'un Auteur c'est de faire croire au lecteur qu'il est le génie."_**
 
 ## L'articulation verbale, la notion de Transitif et de non-Transitif
 * **A:** _"J'en ai plus que marre de la **`race des Connards`**!"_
