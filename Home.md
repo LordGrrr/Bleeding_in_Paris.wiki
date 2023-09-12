@@ -9,7 +9,6 @@ Heure (Paris)
 
 Shortcut: [Le Chrono-Bug des Menteurs Psycho-Actifs](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/IV.-M%C3%A9thode-Bizarre#menteur-psycho-actif--intelligent)  
 
-### Ce wiki est dédié à la fois à Madame Paula Guastella Onzari (expatriée d'Argentine) qu'à une France que je vois disparaitre doucement mais surement en un cauchemar dystopique.
 _**It's gonna be bloody!**_
   
 ## Avant-Propos
