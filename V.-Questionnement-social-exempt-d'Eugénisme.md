@@ -66,7 +66,7 @@ Dire:
 
 ### Deux étapes qui n'en font qu'une
 ```ruby
-{1}(instant) {+}(suivi) ~d~:': {1}(autre instant) {=}(résultante) {1}(seule chose)
+{1}(instant) {+}(suivi)-(de) {1}(autre instant) {=}(résultante) {1}(seule chose)
 ```
 **En écriture informatique et en opposition aux lignes algèbriques, une ligne de texte se lit en une séquence impliquant une construction causal. C.à.d. étapes par étapes.** 
 ## Inter-Zone
