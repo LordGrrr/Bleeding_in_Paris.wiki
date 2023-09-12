@@ -49,7 +49,7 @@ L'interaction des deux formes d'Altérités plus leur Tissu, donne les possibles
 ## Avant-propos
 [![Jean_de_La_Fontaine](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/1bdc70e3-8a16-46b4-8741-c42ad84f404a)  
 Jean de la Fontaine](https://fr.wikipedia.org/wiki/Jean_de_La_Fontaine)  
-
+##
 ```ruby
 Lire:
   -Ecouter, Observer, Sentir, ...
