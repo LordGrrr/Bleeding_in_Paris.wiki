@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-11:54
-lundi 11 septembre 2023 (UTC+2)
+12:05
+mardi 12 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 ##
@@ -36,15 +36,6 @@ So Call: La paresse Intellectuelle.
 ##
 ### A force de prendre les autres pour des cons, on en oubli que l'on l'est soi-même.
 Ego-narcissisme (cf. Mon Cul)
-##
-### Il faut détruire les moutons galeux et isoler les poules défaillantes.
-To do: 
-  
-1. Laisser BEYSSON Récupérer sa [**Dream-Team**](https://github.com/LordGrrr/Cube-Kicker/wiki/%E2%96%A0-Vrac#3le-triangle-dream-team-4-escape-game-tech-workout).
-3. **Créer [un escargot](https://fr.wikipedia.org/wiki/Arrondissements_de_Paris) de police municipale ayant comme effectif _**min.75%**_ de LOCAL avec équipe de **jour** et équipe de **nuit**.** Soit 3 équipes!! (Faites un effort.)
-2. Extraire du Terrains des **L**imiers **F**il **B**lanc avec permis de **TUER** les animaux non-humains (licence triple zéro _000_).
-4. Virez IDALGO au plus vite avec un Bazooka. Dans le cul de préférence (cf. [Settings](https://www.google.com/search?q=settings&tbm=isch)).   
-   IDALGO's team alias the women anxiolytic team. Du faite, les femmes non-ménopausées réagisse comme si elles l'étaient par phénomène de _"ruissèlement psychiques inter-générationnel"_. 
 
 ##
 ### Je cherche une cohérence et non une Vérité.
