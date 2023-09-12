@@ -45,7 +45,7 @@ Sinon, ca va? Et si oui, ca ne va pas?
 ##
 ### Il n'y a rien à gagner et tout à perdre.
 ##
-### Macron à un problème de physiologie lié au faite de s'être développer trop longtemps dans [son Cul](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/Contre-Mesures#a-force-de-prendre-les-autres-pour-des-cons-on-en-oubli-que-lon-lest-soi-m%C3%AAme).
+### Macron à un problème de physiologie lié au faite de s'être développer trop longtemps dans son Cul.  
 [Pet Scan](https://www.american-hospital.org/examen/petscan).
 ##
 ### Je fais ce que je VEUX à l'intérieur de ce que je PEUX.
