@@ -1,4 +1,5 @@
-#  De l'Auto‐Réflexivité aux notions Transitives
+# De l'Interaction Humaine
+##  De l'Auto‐Réflexivité aux notions Transitives
 ![alfred Korzybski](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/3843eb72-247c-4eea-93f6-b84240c750f0)  
 
 Alfred Korzybski  
@@ -20,8 +21,22 @@ Selon Angelo Turco, mais aussi suivant le dictionnaire de Lévy et Lussault, l'a
 _« la caractéristique de ce qui est autre, de ce qui est extérieur à un « soi » à une réalité de référence : individu, et par extension groupe, société, chose et lieu. (Elle) s'impose à partir de l'expérience (et elle est) la condition de l'autre au regard de soi »._ [link](https://fr.wikipedia.org/wiki/Alt%C3%A9rit%C3%A9)
 
 ```ruby
-Altérité ++ => Bienveillance
-Altérité -- => Délétère 
+Altérité +- ou -+ => Tissu relationnel
+   (Variations Topologique: 0° à 1°)
+   (Résolution de la Rémanence: 0.1" à 10.0")
+
+Vecteurs:
+   Altérité ++ => Bienveillance
+      (Renforce le tissu relationnel)
+   Altérité -- => Délétère 
+      (Met en Résistance le tissu relationnel)
+
+++ <= Polarisation => -- 
+   Altérité ++ ET Altérité -- ET Somme des Altérité
+   (Fonction de Polarisation: 0° à 180°)
+
+  
+L'interaction des deux formes d'Altérités plus leur Tissu, donne les possibles de l'instant.
 ```
 ## Avant-propos
 [![Jean_de_La_Fontaine](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/1bdc70e3-8a16-46b4-8741-c42ad84f404a)  
