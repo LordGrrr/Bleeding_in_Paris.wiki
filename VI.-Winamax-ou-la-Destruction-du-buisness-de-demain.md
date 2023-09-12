@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-19:41
-jeudi 7 septembre 2023 (UTC+2)
+12:00
+mardi 12 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 ## L'animal non-humain ne prend pas en compte la conscience de l'autre
