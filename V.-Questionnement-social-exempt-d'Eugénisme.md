@@ -70,7 +70,7 @@ Dire:
 ```ruby
 {1}(instant) {+}(suivi)-(de) {1}(autre instant) {=}(résultante) {1}(seule chose)
 ```
-**En écriture informatique et en opposition aux lignes algèbriques, une ligne de texte se lit en une séquence impliquant une construction causal. C.à.d. étapes par étapes.** 
+**En écriture informatique et en opposition aux lignes algébriques, une ligne de texte se lit en une séquence impliquant une construction causal. C.à.d. étapes par étapes. Glyphes après glyph, mots après mots.** 
 ## Inter-Zone
 _"**Celui qui lit ça est un con.**"_
 > sous-entendu, à commencer par celui qui l'a écrit.
@@ -78,12 +78,13 @@ _"**Celui qui lit ça est un con.**"_
 ## La notion de Transitif
 > _Jean de la Fontaine_ lu par un... lecteur.  
 
-Sur deux personnages, au moins un est autre que soi.
-
+Sur deux personnages, au moins un est autre que soi.  
+**_"Le génie d'un Auteur c'est de faire croire au lecteur qu'il est le génie."_**  
+##
 * **monsieur à madame**: _"Je pense que vous pensez qu'il pense que nous pensons que vous pensez qu'elles pensent."_
 * * **réponse de madame**: _"Je pense que vous êtes chiant monsieur."_
   
-**_"Le génie d'un Auteur c'est de faire croire au lecteur qu'il est le génie."_**
+
 
 ## L'articulation verbale, la notion de Transitif et de non-Transitif
 * **A:** _"J'en ai plus que marre de la **`race des Connards`**!"_
