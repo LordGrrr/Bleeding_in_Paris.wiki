@@ -76,7 +76,7 @@ Attention à la généralisation de ses pratiques connues de certains depuis les
 Documentation](https://youtu.be/vlmGknvr_Pg?si=2KQUSeHdZKu1cG6s)  
 [Rage Against the Machine - Killing In The Name - 1993](https://www.youtube.com/watch?v=8de2W3rtZsA&ab_channel=RaymondJE)
 
-### Dormez braves gens La Macronie mange vos enfants par lot générationnel
+### Dormez braves gens La Macronie mange vos enfants par lots générationnels
 
 [![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/4acc15e5-0cd9-4535-99fe-e0a32c05facd)  
 Lien](https://youtu.be/m07ISfx_5b0?si=z78BW1wNvaSigto3)  
