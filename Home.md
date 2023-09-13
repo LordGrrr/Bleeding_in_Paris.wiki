@@ -137,8 +137,8 @@ Le Fachisme, le Nazisme où encore le Francisme ne sont que des doctrines du pas
 
 ### École Médecine et Ingénieur
 Une sélection dite de "[Darwin**isme**-naturelle](https://www.google.com/search?q=green+washing)" ou l'intellect n'est clairement pas mit en avant et ou l'environnement financier des parents avantage les moins pertinents. 
-
-## 🦨  Laurent ALEXANDRE 🦨 
+##
+### 🦨  Laurent ALEXANDRE 🦨 
 ### _Ou comment passé de l'auto-réflectif au transitif sans prendre de gants._  
 ☠️ De jeunes _demi-[dieux](https://youtu.be/yLGS4nJy070?si=phwp0surlq6SmE0d)_ asservi aux et par de vieux chnoques cinoques et mystificateurs ☠️  
 [![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b4ce6ed9-d5fc-4f35-9828-20c9aefc5304)  
@@ -151,7 +151,8 @@ Extrait: _Séquences sur les dieux et les inutiles d'Harari_ (3'17")](https://yo
 * * [Richard Feynman - The World from another point of view](https://youtu.be/GNhlNSLQAFE?si=bUrysD-P6iKoMmq5)
 * * [Humility - Carl Sagan](https://youtu.be/o8GA2w-qrcg?si=0TsgNjvpd-ivKFC3)
 * Les médias, l'information, le langage et "fake news"!?
-* * Petit problème lié au langage lui-même ici...
+* * Petit problème lié au langage lui-même ici. L'information semble se cantonner au langage (instincts grégaire exacerber).
+* * * Films, livres, musiques, internet, relations humaines, ...
 * to do
 * to do
 * ..
