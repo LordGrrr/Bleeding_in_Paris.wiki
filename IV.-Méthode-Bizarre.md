@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-22:28
-lundi 11 septembre 2023 (UTC+2)
+23:52
+mercredi 13 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 ## Physiologie avant Psychologie
@@ -41,7 +41,8 @@ Anxiolytique à gogo pour mixer le tout, pour faire passer _la pilule_, et surto
   
 Au passage, les anxiolytiques sont une véritable **catastrophe** pour les psychés non-mature (moins de 40~50 ans).   
   
-Une fois l'Inter psyché-conscience bien _**défoncé**_, [**Volonté**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#les-programmes-de-la-nature) choisie un peu près ce qu'elle veut pour elle même!  
+Une fois l'Inter psyché-conscience bien _**défoncé**_, [**Volonté**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#les-programmes-de-la-nature) choisie un peu près ce qu'elle veut pour elle même! L'Individu peut se mentir, et donc mentir, sans sourcilier.  
+ 
 Le reste n'est que Nature Ancestrale...
 
 ## Une conséquence relativement intéressante
