@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-23:52
+23:59
 mercredi 13 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -45,6 +45,11 @@ Une fois l'Inter psyché-conscience bien _**défoncé**_, [**Volonté**](https:/
 
 > Il est à noté que cela relève d'un comportement de _junky_. Se mentir à soi-même sur ses propres abus est de l'ordre du comportement clinique. 
  
+Bien sûr, si l'individu est placé socialement à un poste hiérarchiquement dominant, ses subalternes auront pour charge de compenser les manquements dans les directives.
+Si il occupe un poste sédentaire, ses automatisme lui permettrons d'assurer un travail régulier voir constant. _Attention aux variations climatiques_.
+
+> Si il est au r.s.a., l'individu ne pourra faire appel à son propre souvenir pour comprendre comment il a fait pour en arriver là...
+
 Le reste n'est que Nature Ancestrale...
 
 ## Une conséquence relativement intéressante
