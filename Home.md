@@ -44,7 +44,7 @@ Alors que les changement sociaux ne peuvent et ne doivent être décidé par que
 Depuis le  4 octobre 1958, **soit 12 ans après la libération de Paris** par la Résistance française et Grâce à la venue des Alliés, le Général De Gaulle et son équipe ont du faire face à une problématique purement Franco-française... [Extrait](https://youtu.be/o6pcBGpag2o)
 
 ## Futur, C.à.d. la Jeunesse au Présent
-### Opportunités, les Drogues de Synthèse
+### Opportunités, les Drogues de Synthèse pour les bobos de BoboLand (vu à la télé).
 _**"L'ecstasy purifie l'âme des Femmes et détruit celle des hommes."**_  
 > Conséquence: Madame vie dans les tours de [salauds](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/%C2%B7La-Macronie).
 ### Chem-sex Hétéro
