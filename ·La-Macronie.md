@@ -94,11 +94,24 @@ Afin d'éviter que la mACRONIE ne [noie le poisson](https://www.google.com/searc
 [Lien https://www.elysee.fr/manu](https://www.elysee.fr/emmanuel-macron/2022/05/13/declaration-du-president-emmanuel-macron-et-du-president-de-la-republique-argentine-alberto-fernandez)
 
 ## La circulaire Blanquer 
-[Figaro 2021 - Face a la confusion des genres](https://www.lefigaro.fr/vox/societe/circulaire-blanquer-l-ecole-face-a-la-confusion-des-genres-20211115)
-###
+[Figaro 2021 - Face a la confusion des genres](https://www.lefigaro.fr/vox/societe/circulaire-blanquer-l-ecole-face-a-la-confusion-des-genres-20211115)  
+  
 **L'accolade du diable**  
 ![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/18044653-1873-4b20-bf85-a1a99b2f40c6)
-##
+
+## la Laïcité court-circuité 
+_"**Laïcité : selon le Conseil d'État, l'abaya ou le qamis serait devenu un vêtement cultuel d’affirmation.**"_
+[JDE (sept 2023)](https://www.journaldeleconomie.fr/Laicite-selon-le-Conseil-d-Etat-l-abaya-ou-le-qamis-serait-devenu-un-vetement-cultuel-d-affirmation_a12748.html)
+
+> Mis côte-à-côte, Le débat sur l'**abaya** et la tolérance **trans-genre** semble quelque peu ambigu.
+
+**Ce genre de question relevant plutôt du département d'ethnologie de la Sorbonne si l'on veut une lecture du réel.**  
+Dans tous les cas, l'Institut d'ethnologie ayant fermé ses portes en 1968 et Monsieur [Maurice Godelier](https://youtu.be/idJjaNpsp5A?si=sIJKvEiKLJcUS57s) ayant mis en avant l'Anthropologie (I hate anthropo) au sein de la cité et une _pseudo-secte_ au sein de la Sorbonne (dans le sens ou je vois mal le fruit de son travail), la situation actuel n'en est pas moins **eugéniste**.
+
+### La Laïcité n'est ni plus ni moins qu'un principe de tolérance Spirituel lié à la Nature hétérogène des ethnies et croyances naturellement présent dans une Capitale.
+
+###
+
 ## [Réclame](https://youtu.be/1PJix23IeF8?si=duX-4cl7zcGlR0Ri)
 ### [Have a Break! Have a Data-remembering-binding.FR](https://www.google.com/search?q=kit-kat&tbm=isch&source=lnms)
 
