@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-00:03
+00:15
 jeudi 14 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -34,6 +34,16 @@ Alors que les changement sociaux ne peuvent et ne doivent être décidé par que
 📦 **Upgrade des Cerveaux franco-français sur l'informatique et l'état de l'Art.**  Ne serait-ce que pour éviter ce genre de [chose](https://www.sciencespo.fr/college/fr/formations/bachelor-arts-sciences/ufr-mathematiques-universite-paris)  
   
 📦  _More and more 2 come..._  
+
+# Retour à l'échelle Humaine
+## _Anarchy is Chaos_
+_De Chaos émerge l'imprédictible._  
+  
+[![anarchy-symbol-punk-s-not-dead-vector](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/5213960f-570f-41bb-8d17-4992fb235c98)](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/IV.-Les-Jeux#probabilit%C3%A9s-et-statistiques)  
+### Pourquoi organiser ce qui fonctionne Naturellement?
+teaser: _Le projet Cube-Kicker for Escape-Game tech-workout propose de mettre en œuvre un système d'autogestion dynamique, donc auto-gérer, traçant l'évolution de chaque situation en fonction de chaque localité ou l'action à lieux._ 
+
+### L'auto-gestion n'empêche pas la _lecture_. La notion de contrôle est ici à proscrire.
   
 ***
 # La Laïcité
@@ -200,16 +210,6 @@ Les "Vieux", dont maintenant je suis (51), perçoivent ce qu'ils connaissent et 
 **Un Homme à le besoin Vital de pouvoir se débrouiller par lui-même.**   
 Ne serait ce que pour nourrir sa famille.  
 > De nos jours, les Femmes aussi!
-
-## Retour à l'échelle Humaine
-## _Anarchy is Chaos_
-_De Chaos émerge l'imprédictible._  
-  
-[![anarchy-symbol-punk-s-not-dead-vector](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/5213960f-570f-41bb-8d17-4992fb235c98)](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/IV.-Les-Jeux#probabilit%C3%A9s-et-statistiques)  
-### Pourquoi organiser ce qui fonctionne Naturellement?
-teaser: _Le projet Cube-Kicker for Escape-Game tech-workout propose de mettre en œuvre un système d'autogestion dynamique, donc auto-gérer, traçant l'évolution de chaque situation en fonction de chaque localité ou l'action à lieux._ 
-
-### L'auto-gestion n'empêche pas la _lecture_. La notion de contrôle est ici à proscrire.
 
 # Sexe
 Le besoin d'étendre la **_Sophistication_** et de diminuer les barbituriques avant effondrement de la Civilisation.
