@@ -13,7 +13,8 @@ Heure (Paris)
 
 
 ![laborit_tableau](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/d1241217-7ee6-4c92-b7ce-cf87eee3404f)  
-Professeur Henri Laborit  
+[Professeur Henri Laborit (wiki)](https://fr.wikipedia.org/wiki/Henri_Laborit)  
+    
 ["_Pour être bien dans sa peau et dans sa tête._"   
 Discussion autour d'un repas avec Henri Laborit](https://youtu.be/TqsmoujwFzI?si=OqYmPb6XE1dQ07vA)
 
