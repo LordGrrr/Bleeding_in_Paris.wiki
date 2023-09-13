@@ -194,7 +194,7 @@ Espace Urbain (21)
 
 ## Culture Urbaine
 ### La _Chaine_ Générationnelle
-Une ascendance **trop _serrée_** d'un groupe multi-générationnel empêche les plus jeunes de s'harmoniser entre eux et à leur présent. Les liens du groupe se fondent avec les liens de l'individu et le Présent efface petit à petit les liens de la Famille, des Origines...
+Une ascendance **trop _serrée_** d'un groupe multi-générationnel empêche les plus jeunes de s'harmoniser entre eux et à leur présent. Les liens du groupe se fondent avec les liens de l'individu et le Présent efface petit à petit les liens naturel transversaux des générations, de la famille, des amis d'enfance...
 
 ## Générations
 ## _Un Tissu générationnel en voie de disparition..._
