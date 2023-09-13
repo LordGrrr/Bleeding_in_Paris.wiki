@@ -151,6 +151,7 @@ Extrait: _Séquences sur les dieux et les inutiles d'Harari_ (3'17")](https://yo
 # Urbanisme
 ## Trajectoires
 ### Chaos
+**Du Chaos émerge l'imprédictible.**
 ![0_vignette](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/a17a022b-7573-4dc3-b7bb-16f62939c543)
   
   
