@@ -81,9 +81,6 @@ Les femmes sont misent en soumission _**physiologique**_ et deviennent incapable
 
 Une fois ménopausée, elle ne font qu'entretenir l'ambiance de l'Actuelle, motivé par la _Gloriolite_ aigu masculine des eugénistes les plus véloces.  
 
-
-
-
 ### Chem-sex Homo et Trans-Genre
 [![260px-Benczur-narcissus](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/c24e2d94-9d74-4f06-947f-4c9c6370aee1)](https://sk.wikipedia.org/wiki/J%C3%BAlius_Benc%C3%BAr)
   
@@ -132,8 +129,8 @@ Mort par prévention administrative avant 18 ans ou les dégâts collatéraux de
   
 Le principe de Domination ramène ici l'Individu à son Corps, à sa Hiérarchie (type pyramidale) et doit s'effacer au **Profit** du _**Tronc-Commun**_ qui lui s'organise à l'Horizontal.
 
-# BoboLand _où le Référenciel Optique_
-## Les planques à Bourgeois
+## BoboLand _où le Référenciel Optique_
+### Les planques à Bourgeois
 
 ### _Science_ Po et l'École Nationale d'Administration
 L'Eugénisme Institutionnalisé.  
@@ -161,8 +158,7 @@ Extrait: _Séquences sur les dieux et les inutiles d'Harari_ (3'17")](https://yo
 * ..
 ### En Un mot comme en Sang, BEYSSON accepte le combat verbale avec cette monsieur Merde ;)
 ##
-# Urbanisme
-## Trajectoires
+## Urbanisme & Trajectoires
 ### Chaos
 **Du Chaos émerge l'imprédictible.**  
 ![0_vignette](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/a17a022b-7573-4dc3-b7bb-16f62939c543)
@@ -197,28 +193,26 @@ Espace Urbain (21)
 
 ```
 
-# Culture
 ## Culture Urbaine
 ### La _Chaine_ Générationnelle
 Une ascendance **trop _serrée_** d'un groupe multi-générationnel empêche les plus jeunes de s'harmoniser entre eux et à leur présent. Les liens du groupe se fondent avec les liens de l'individu et le Présent efface petit à petit les liens de la Famille, des Origines...
 
-# Générations
-## Un Tissu générationnel en voie de disparition...
+## Générations
+## _Un Tissu générationnel en voie de disparition..._
 
-### Le _Tissu_ Générationnel
 L'_Information_ vient de la jeunesse, alors que le _Champs_ vient de l'Ainesse.  
 Les "Vieux", dont maintenant je suis (51), perçoivent ce qu'ils connaissent et offre le champs aux jeunes adultes qui fabriquent le présent. Sans oublier les enfants qui lise le présent tel qu'il est.
 
-# Sexe
+## Sexe
 Le besoin d'étendre la **_Sophistication_** et de diminuer les barbituriques avant effondrement de la Civilisation.
 
-## From 1972, Fritz the Cat
+### From 1972, Fritz the Cat
 [![Fritz the Cat - inside](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/564794c1-7916-492a-a3fd-4a589e94f28d)  
 Extrait](https://youtu.be/CDUks0pqMG0?si=eMnlU8hG1gElPAua)  
 
-# Tourisme
-## Arnaques à Gogos
-## Environnement _Fake_ dit _"pour la photo"_
-## Manque de Sympathie, donc de Savoir-Vivre
+## Tourisme
+### Arnaques à Gogos
+### Environnement _Fake_ dit _"pour la photo"_
+### Manque de Sympathie, donc de Savoir-Vivre
 
 
