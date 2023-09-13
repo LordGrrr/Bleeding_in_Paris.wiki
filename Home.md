@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-00:16
+00:17
 jeudi 14 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -41,7 +41,7 @@ _De Chaos émerge l'imprédictible._
   
 [![anarchy-symbol-punk-s-not-dead-vector](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/5213960f-570f-41bb-8d17-4992fb235c98)](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/IV.-Les-Jeux#probabilit%C3%A9s-et-statistiques)  
 ### Pourquoi organiser ce qui fonctionne Naturellement?
-teaser: _Le projet [Cube-Kicker](https://github.com/LordGrrr/Cube-Kicker/wiki) for [Escape-Game-tech-workout](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki) propose de mettre en œuvre un système d'autogestion dynamique, donc auto-gérer, traçant l'évolution de chaque situation en fonction de chaque localité ou l'action à lieux._ 
+**Teaser:** _Le projet [Cube-Kicker](https://github.com/LordGrrr/Cube-Kicker/wiki) for [Escape-Game-tech-workout](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki) propose de mettre en œuvre un système d'autogestion dynamique, donc auto-gérer, traçant l'évolution de chaque situation en fonction de chaque localité ou l'action à lieux._ 
 
 ### L'auto-gestion n'empêche pas la _lecture_. La notion de contrôle est ici à proscrire.
   
