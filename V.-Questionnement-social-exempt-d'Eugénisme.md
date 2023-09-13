@@ -53,11 +53,11 @@ L'interaction des deux formes d'Altérités plus leur Tissu, donne les possibles
 Jean de la Fontaine](https://fr.wikipedia.org/wiki/Jean_de_La_Fontaine)  
 ##
 ```ruby
-Lire:
+Lire (non-musculaire): 
   -Ecouter, Observer, Sentir, ...
-Dire:
+Dire (muscles de la _colonne d'air):
   -Parler, Observer, Sentir, ...
-Écrire:
+Écrire (tout les muscles):
   -Agir, Observer, Sentir, ...
 ```
 
