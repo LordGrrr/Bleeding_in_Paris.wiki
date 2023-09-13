@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-15:55
+23:41
 mercredi 13 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -36,6 +36,9 @@ Alors que les changement sociaux ne peuvent et ne doivent être décidé par que
 📦  _More and more 2 come..._  
   
 ***
+# La Laïcité
+### La Laïcité repose sur un principe de tolérance Spirituel lié à la nature hétérogène des ethnies et croyances naturellement présente dans une Capitale comme Paris.  
+_Fuck Boboland!_
 # Vème République
 ## Faut-il protéger les élus?
 **Non**, c'est aux élus de nous protéger POINT.
