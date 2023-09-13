@@ -193,8 +193,8 @@ Espace Urbain (21)
 
 ```
 
-## Culture Urbaine
-### La _Chaine_ Générationnelle
+## 🛹 Culture Urbaine
+### ⛓️ La _Chaine_ Générationnelle, _La Boîte_
 Une ascendance **trop _serrée_** d'un groupe multi-générationnel empêche les plus jeunes de s'harmoniser entre eux et à leur présent. Les liens du groupe se fondent avec les liens de l'individu et le Présent efface petit à petit les liens naturel transversaux des générations, de la famille, des amis d'enfance...
 
 ## Générations
@@ -203,7 +203,7 @@ Une ascendance **trop _serrée_** d'un groupe multi-générationnel empêche les
 L'_Information_ vient de la jeunesse, alors que le _Champs_ vient de l'Ainesse.  
 Les "Vieux", dont maintenant je suis (51), perçoivent ce qu'ils connaissent et offre le champs aux jeunes adultes qui fabriquent le présent. Sans oublier les enfants qui lise le présent tel qu'il est.
 
-## Sexe
+## 🌶️ Sexe
 Le besoin d'étendre la **_Sophistication_** et de diminuer les barbituriques avant effondrement de la Civilisation.
 
 ### From 1972, Fritz the Cat
