@@ -151,7 +151,7 @@ Extrait: _Séquences sur les dieux et les inutiles d'Harari_ (3'17")](https://yo
 # Urbanisme
 ## Trajectoires
 ### Chaos
-**Du Chaos émerge l'imprédictible.**
+**Du Chaos émerge l'imprédictible.**  
 ![0_vignette](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/a17a022b-7573-4dc3-b7bb-16f62939c543)
   
   
@@ -203,8 +203,14 @@ Ne serait ce que pour nourrir sa famille.
 
 ## Retour à l'échelle Humaine
 ## _Anarchy is Chaos_
-[![anarchy-symbol-punk-s-not-dead-vector](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/5213960f-570f-41bb-8d17-4992fb235c98)](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/IV.-Les-Jeux#probabilit%C3%A9s-et-statistiques) 
+_De Chaos émerge l'imprédictible._  
+  
+[![anarchy-symbol-punk-s-not-dead-vector](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/5213960f-570f-41bb-8d17-4992fb235c98)](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/IV.-Les-Jeux#probabilit%C3%A9s-et-statistiques)  
 ### Pourquoi organiser ce qui fonctionne Naturellement?
+teaser: _Le projet Cube-Kicker for Escape-Game tech-workout propose de mettre en œuvre un système d'autogestion dynamique, donc auto-gérer, traçant l'évolution de chaque situation en fonction de chaque localité ou l'action à lieux._ 
+
+### L'auto-gestion n'empêche pas la _lecture_. La notion de contrôle est ici à proscrire.
+
 # Sexe
 Le besoin d'étendre la **_Sophistication_** et de diminuer les barbituriques avant effondrement de la Civilisation.
 
