@@ -29,11 +29,9 @@ Décédé pendant la période de [confinement](https://youtu.be/zA2JjodD6IU?si=U
 Triste cérémonial pour **un Homme qui à tant œuvré pour les autres**.  
   
 Paix à son âme. **Tonton je t'aime** et au passage, Jean-Toto, son fils cadet, aussi ❤️.  
-
-![il_794xN 3350491124_fj47](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/470afb31-97af-41d4-815f-47324b86fbab)
-![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e7fb8905-de65-4d69-ad8d-3c3cedd1a4f0)
-![il_794xN 3350491124_fj47](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/470afb31-97af-41d4-815f-47324b86fbab)  
-
+  
+![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e7fb8905-de65-4d69-ad8d-3c3cedd1a4f0)  
+  
 Et un  grand merci, pas, à ☠️ Macron ☠️ multiplié-par-minus-One,  pour son horrible gestion durant cette crise mondiale.  
 ###
 Rajoutons à cela:
