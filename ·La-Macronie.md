@@ -23,7 +23,7 @@ Wikipédia](https://fr.wikipedia.org/wiki/Coluche)
    
 [![info-jdd-pourquoi-emmanuel-macron-a-change-de-slogan-de-campagne-sur-son-affiche-officielle](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/74828ba2-c79a-45e6-9c08-ab6328edd85f)  
 Menteur psycho-actif](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/IV.-M%C3%A9thode-Bizarre#menteur-psycho-actif--intelligent)  
-**Nous Tous** sans les autres, sans les soi-disant inutiles ([c.f. Laurent Alexandre](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/Home/_edit#--laurent-alexandre-)).    
+**Nous Tous** sans les autres, sans les soi-disant inutiles ([c.f. Laurent Alexandre](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/Home/laurent-alexandre-)).    
 
 Macron n'est pas de _Rothschild_ mais du [lycée Charlemagne](https://fr.wikipedia.org/wiki/Lyc%C3%A9e_Charlemagne) où il y fit la rencontre de sa professeur de théâtre, alias Brigitte Trogneux.
 
