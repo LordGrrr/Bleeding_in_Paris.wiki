@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-11:00
+17:36
 mercredi 13 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -92,5 +92,31 @@ Sur deux personnages, au moins un est autre que soi.
 * **B:** _"..."_
 * **A** _"Sinon, vous saurez que la porte de **`l'espèce Humaine`** est grande ouverte."_
 
+## War-head (22)
 
+```ruby
+Set
+├─ Auto-réflectif
+│    ├─ Aimer
+│    │    ├─ Aimer
+│    │    └─ Detruire
+│    └─ Detruire
+│         ├─ Aimer
+│         └─ Detruire
+└─ Transitif
+     ├─ Aimer
+     │    ├─ Aimer
+     │    └─ Detruire
+     └─ Detruire
+          ├─ Aimer
+          └─ Detruire
+
+Auto-réflectif:
+Aimer détruire engendre détruire aimer.
+Détruire aimer et aimer détruire.
+
+Transitif:
+Tu aimes détruire? aimer te détruira.
+tu détruis aimer ? Détruire t'aimera.
+```
 ## 
