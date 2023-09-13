@@ -38,7 +38,8 @@ Alors que les changement sociaux ne peuvent et ne doivent être décidé par que
 ***
 # La Laïcité
 ### La Laïcité repose sur un principe de tolérance Spirituel lié à la nature hétérogène des ethnies et croyances naturellement présente dans une Capitale comme Paris.  
-_Fuck Boboland!_
+_Fuck the t.v., fuck Boboland!_
+
 # Vème République
 ## Faut-il protéger les élus?
 **Non**, c'est aux élus de nous protéger POINT.
