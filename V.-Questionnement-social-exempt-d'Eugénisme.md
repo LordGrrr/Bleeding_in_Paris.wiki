@@ -72,7 +72,7 @@ Dire:
 ```
 **En écriture informatique et en opposition aux lignes algèbriques, une ligne de texte se lit en une séquence impliquant une construction causal. C.à.d. étapes par étapes.** 
 ## Inter-Zone
-**Celui qui lit ça est un con.**
+_"**Celui qui lit ça est un con.**"_
 > sous-entendu, à commencer par celui qui l'a écrit.
 
 ## La notion de Transitif
