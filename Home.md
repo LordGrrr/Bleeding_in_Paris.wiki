@@ -14,7 +14,7 @@ _**It's gonna be bloody!**_
 ## Avant-Propos
 
 Je prône une **destruction** de la France Macronienne et Eugéniste. Avec elle, **le démontage de la Vème république** qui à malheureusement laissée passé la Macronie.  
-**Sauvons ce qu'il reste...**
+**Sauvons ce qu'il reste par _package_ 📦**
 
 📦 **Protection** de l'école élémentaire **contre** l'Administration.  
   
