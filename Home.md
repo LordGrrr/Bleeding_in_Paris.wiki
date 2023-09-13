@@ -36,7 +36,11 @@ Alors que les changement sociaux ne peuvent et ne doivent être décidé par que
 📦  _More and more 2 come..._  
 
 # Retour à l'échelle Humaine
-## _Anarchy is Chaos_
+## Libéralisme et Anarchie
+**Un Homme à le besoin Vital de pouvoir se débrouiller par lui-même.**   
+Ne serait ce que pour nourrir sa famille.  
+> De nos jours, les Femmes aussi!
+### _Anarchy is Chaos_
 _De Chaos émerge l'imprédictible._  
   
 [![anarchy-symbol-punk-s-not-dead-vector](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/5213960f-570f-41bb-8d17-4992fb235c98)](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/IV.-Les-Jeux#probabilit%C3%A9s-et-statistiques)  
@@ -44,20 +48,19 @@ _De Chaos émerge l'imprédictible._
 **Teaser:** _Le projet [Cube-Kicker](https://github.com/LordGrrr/Cube-Kicker/wiki) for [Escape-Game-tech-workout](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki) propose de mettre en œuvre un système d'auto-gestion **dynamique**, traçant l'évolution de chaque situation en fonction de chaque localité ou l'action à lieux._ 
 
 ### L'auto-gestion n'empêche pas la _lecture_. La notion de contrôle est ici à proscrire.
-  
-***
-# La Laïcité
+
+## La Laïcité
 ### La Laïcité repose sur un principe de tolérance Spirituel lié à la nature hétérogène des ethnies et croyances naturellement présente dans une Capitale comme Paris.  
 _Fuck the t.v., fuck Boboland!_
 
-# Vème République
-## Faut-il protéger les élus?
+## Vème République
+### Faut-il protéger les élus?
 **Non**, c'est aux élus de nous protéger POINT.
-## Un système-Central peuplé de [_liberaux_](https://fr.wikipedia.org/wiki/Arts_lib%C3%A9raux)
+## Un système-Central peuplé d'[_ex-liberaux_](https://fr.wikipedia.org/wiki/Arts_lib%C3%A9raux)
 > [Un Système-Central type ex. Union Soviétique](https://fr.wikipedia.org/wiki/Union_des_r%C3%A9publiques_socialistes_sovi%C3%A9tiques).
 Depuis le  4 octobre 1958, **soit 12 ans après la libération de Paris** par la Résistance française et Grâce à la venue des Alliés, le Général De Gaulle et son équipe ont du faire face à une problématique purement Franco-française... [Extrait](https://youtu.be/o6pcBGpag2o)
 
-## Futur, C.à.d. la Jeunesse au Présent
+## Futur, C.à.d. les générations du Présent (15 ~ 55 ans)
 ### Opportunités, les Drogues de Synthèse pour les bobos de BoboLand (vu à la télé).
 _**"L'ecstasy purifie l'âme des Femmes et détruit celle des hommes."**_  
 > Conséquence: Madame vie dans les tours de [salauds](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/%C2%B7La-Macronie).
@@ -205,11 +208,6 @@ Une ascendance **trop _serrée_** d'un groupe multi-générationnel empêche les
 ### Le _Tissu_ Générationnel
 L'_Information_ vient de la jeunesse, alors que le _Champs_ vient de l'Ainesse.  
 Les "Vieux", dont maintenant je suis (51), perçoivent ce qu'ils connaissent et offre le champs aux jeunes adultes qui fabriquent le présent. Sans oublier les enfants qui lise le présent tel qu'il est.
-
-# Libéralisme et Anarchie
-**Un Homme à le besoin Vital de pouvoir se débrouiller par lui-même.**   
-Ne serait ce que pour nourrir sa famille.  
-> De nos jours, les Femmes aussi!
 
 # Sexe
 Le besoin d'étendre la **_Sophistication_** et de diminuer les barbituriques avant effondrement de la Civilisation.
