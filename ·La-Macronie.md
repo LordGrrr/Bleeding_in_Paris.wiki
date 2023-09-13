@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-10:50
+23:38
 mercredi 13 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -108,7 +108,7 @@ _"**Laïcité : selon le Conseil d'État, l'abaya ou le qamis serait devenu un v
 **Ce genre de question relevant plutôt du département d'ethnologie de la Sorbonne si l'on veut une lecture du réel.**  
 Dans tous les cas, l'Institut d'ethnologie ayant fermé ses portes en 1968 et Monsieur [Maurice Godelier](https://youtu.be/idJjaNpsp5A?si=sIJKvEiKLJcUS57s) ayant mis en avant l'Anthropologie (I hate anthropo) au sein de la cité et une _pseudo-secte_ au sein de la Sorbonne (dans le sens ou je vois mal le fruit de son travail), la situation actuel n'en est pas moins **eugéniste**.
 
-### La Laïcité n'est ni plus ni moins qu'un principe de tolérance Spirituel lié à la Nature hétérogène des ethnies et croyances naturellement présent dans une Capitale.
+### La Laïcité n'est ni plus ni moins qu'un principe de tolérance Spirituel lié à la Nature hétérogène des ethnies et croyances naturellement présente dans une Capitale comme Paris.
 
 ###
 
