@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-10:53
+11:00
 mercredi 13 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -55,7 +55,7 @@ Jean de la Fontaine](https://fr.wikipedia.org/wiki/Jean_de_La_Fontaine)
 ```ruby
 Lire (non-musculaire): 
   -Ecouter, Observer, Sentir, ...
-Dire (muscles de la _colonne d'air):
+Dire (muscles de la 'colonne d'air'):
   -Parler, Observer, Sentir, ...
 Écrire (tout les muscles):
   -Agir, Observer, Sentir, ...
