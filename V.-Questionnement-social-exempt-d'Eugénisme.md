@@ -70,7 +70,7 @@ Dire:
 ```ruby
 {1}(instant) {+}(suivi)-(de) {1}(autre instant) {=}(résultante) {1}(seule chose)
 ```
-**En écriture informatique et en opposition aux lignes algébriques, une ligne de texte se lit en une séquence impliquant une construction causal. C.à.d. étapes par étapes. Glyphes après glyph, mots après mots.** 
+**En écriture informatique et en opposition aux lignes algébriques, une ligne de texte se lit en une séquence impliquant une construction causal. C.à.d. étapes par étapes. Glyphes après glyphes, mots après mots.** 
 ## Inter-Zone
 _"**Celui qui lit ça est un con.**"_
 > sous-entendu, à commencer par celui qui l'a écrit.
