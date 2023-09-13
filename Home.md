@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-00:31
+01:03
 jeudi 14 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -115,7 +115,7 @@ Mort par prévention administrative avant 18 ans ou les dégâts collatéraux de
 
 > Frédéric Bault, Co-directeur de HavasEvent, est le _diffuseur_ de cette vision eugéniste , à travers la soumission sexuelle total de la Femme vers l'Homme.
 > 
-> Monsieur Emmanuel Macron et son ami Darmanin en sont les référenciels Culturel du Présent.
+> Monsieur Emmanuel Macron et son ami Darmanin en sont les référenciels Culturel du présent. Là ou je trouve qu'il y en a marre de l'administration en tant que Culture.
 > 
 > Monsieur Maurice Dugomier en est l'architecte par défaut, le _générateur_.
 
