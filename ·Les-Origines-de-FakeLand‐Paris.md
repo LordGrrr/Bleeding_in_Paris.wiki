@@ -89,12 +89,15 @@ Official Trailer](https://youtu.be/G-eI5oLlIeY?si=ySBpTL2SqLq93kfy)
 [![doqzdqzwnload](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/93e5a84a-3806-44c2-be7f-c1d7afef5a49)](https://www.google.com/search?q=Donald+Trump+micro+penis&source=lmns&bih=833&biw=1663&hl=fr&sa=X&ved=2ahUKEwjYiv6Qho-BAxWXpycCHYpDAPsQ0pQJKAB6BAgBEAI)  
  
 
-## Impossible sans drogue de Synthèse
+## 💊 Impossible sans drogue de Synthèse 💊
+### 😞 A force de prendre des drogues de synthèse, les chem-sexeur-hétéro-mâle ne savent plus comme tirer plaisir de leur "bite".
+Allant jusqu'à la détruire et devenant de vrais monstres sociaux en vieillissant.    
+  
 [![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/8aacd54a-31cf-48d1-8c23-e2557f2fcf3c)  
-Attention, âme sensible s'abstenir.](https://www.google.com/search?q=toture+femme++petit+penis&&tbm=isch&ved=2ahUKEwip4eKx-o2BAxWhpicCHW70AHQQ2-cCegQIABAA&oq=toture+femme++petit+penis&gs_lcp=CgNpbWcQA1CzCVjiL2DnMGgAcAB4AIABlQGIAd0FkgEEMTMuMZgBAKABAaoBC2d3cy13aXotaW1nwAEB&sclient=img&ei=zDr0ZKnLNaHNnsEP7uiDoAc&bih=847&biw=1559&hl=fr)  
+Attention, âme sensible s'abstenir.](https://www.google.com/search?q=torture+femme++petit+penis&&tbm=isch&ved=2ahUKEwip4eKx-o2BAxWhpicCHW70AHQQ2-cCegQIABAA&oq=toture+femme++petit+penis&gs_lcp=CgNpbWcQA1CzCVjiL2DnMGgAcAB4AIABlQGIAd0FkgEEMTMuMZgBAKABAaoBC2d3cy13aXotaW1nwAEB&sclient=img&ei=zDr0ZKnLNaHNnsEP7uiDoAc&bih=847&biw=1559&hl=fr)  
 
 ![imazzqges](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/1010d7bc-3465-42d6-9ab3-2c33268a9f16)
-## Police Scientifique vs Médecine 
+## 🔬 Police Scientifique vs Médecine 
 
 ![imadges](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/243070a6-abc7-454d-b6ad-06c1fc6ddb2a)
   
