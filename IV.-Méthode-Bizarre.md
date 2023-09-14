@@ -31,7 +31,7 @@ L'**Interprétation** avec absence de vérification où tout simplement avec imp
 Il nous faudra garder **la Raison**. C.à.d. par **le** cheminement _(masculin)_ et **la** déduction _(féminin)_ .
 ## Hiérachie _Pyramidale_ et Hiérachie Horizontal
 ![triangle_cercle drawio](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/7e141b10-199c-4f06-b84e-80750d2ffc99)  
-### [Nexus x3](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/·SECURITY#nexus-min-3)
+### [Nexus x3](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/II.-G%C3%A9om%C3%A9trie--Nexus-Spirit#nexus-minimal)
 
 ##
 # Menteur Psycho-actif ≠ Intelligent
