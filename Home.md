@@ -117,7 +117,7 @@ Mort par prévention administrative avant 18 ans ou les dégâts collatéraux de
 > 
 > Monsieur Emmanuel Macron et son ami Darmanin en sont les référenciels Culturel du présent. Là ou je trouve qu'il y en a marre de l'administration en tant que Culture.
 > 
-> Monsieur Maurice Dugomier en est l'architecte par défaut, le _générateur_.
+> Monsieur Maurice Godelier est l'architecte [_nécrophilie_](https://www.google.com/search?sca_esv=565257361&sxsrf=AM9HkKn7FO_nb7MH0QX6mgUPkrPNdqY6vg:1694673406231&q=n%C3%A9crophilie&tbm=isch) par défaut, le _générateur_.
 
 ### L'effet [Run-away](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#les-configuration-polaris%C3%A9es)
 ![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/80ee1638-50e4-49c1-8415-8aeea5ded8dc)  
