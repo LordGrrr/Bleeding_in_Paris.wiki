@@ -59,6 +59,7 @@ Zone de Chaos   ⇒    Zone de Régulation (point pivot)     ⇔     Zone de Con
 (imprédictible) ⇒ (échange run-away magnétisme & gravité) ⇔ (temporisation, stratégie) ⇒   (moyen d'action)
   (Hardware)    ⇒            (Middleware)                 ⇔       (Softawre)           ⇒ (Middleware/Hardware) 
 ```
+[The Strips](https://github.com/LordGrrr/Cube-Kicker/wiki/IV.-Core-Engine-Data-Structure#the-strips)  
 ## La Laïcité
 ### La Laïcité repose sur un principe de tolérance Spirituel lié à la nature hétérogène des ethnies et croyances naturellement présente dans une Capitale comme Paris.  
 _Fuck the t.v., fuck Boboland!_
