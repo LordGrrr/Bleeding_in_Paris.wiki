@@ -56,10 +56,10 @@ _Fuck the t.v., fuck Boboland!_
 ### Faut-il protéger les élus?
 **Non**, c'est aux élus de nous protéger POINT.
 ## Un système-Central peuplé d'[_ex-liberaux_](https://fr.wikipedia.org/wiki/Arts_lib%C3%A9raux)
-> [Un Système-Central type ex. Union Soviétique](https://fr.wikipedia.org/wiki/Union_des_r%C3%A9publiques_socialistes_sovi%C3%A9tiques).
+[Un Système-Central type ex. Union Soviétique](https://fr.wikipedia.org/wiki/Union_des_r%C3%A9publiques_socialistes_sovi%C3%A9tiques).
 Depuis le  4 octobre 1958, **soit 12 ans après la libération de Paris** par la Résistance française et Grâce à la venue des Alliés, le Général De Gaulle et son équipe ont du faire face à une problématique purement Franco-française... [Extrait](https://youtu.be/o6pcBGpag2o)
 
-## Futur, C.à.d. les générations du Présent (15 ~ 55 ans)
+## Future, les générations du Présent (15 ~ 55 ans)
 ### Opportunités, les Drogues de Synthèse pour les bobos de BoboLand (vu à la télé).
 _**"L'ecstasy purifie l'âme des Femmes et détruit celle des hommes."**_  
 > Conséquence: Madame vie dans les tours de [salauds](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/%C2%B7La-Macronie).
@@ -105,62 +105,8 @@ La résultante étant des quingénaires au comportement puérile avec la gente f
 _**Les Hommes perdent leur âmes et les Femmes leur dignités.**_
   
 Si la toxicité se transporte à l'échelle de la Culture urbaine, les femelles engendre de plus en plus de femelles (sous-entendu, _on verra plus tard_)
-***
-## Etat tueur _(Time-Stamp: Juillet 2023)_
-Mort par prévention administrative avant 18 ans ou les dégâts collatéraux de l'**Eugénisme**.
-  
-**Eugénisme** qui n'est que de la [Tarabistouille](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#la-qualit%C3%A9-de-linformation) issue de cervelles sous-développé au niveau comportemental.
-  
-**Eugénisme** dont voici le leader: [Maurice Godelier](https://www.google.com/search?q=maurice+godelier). A la Sorbonne, l'[Anthropologie](https://www.google.com/search?q=anthropologie+d%C3%A9finition) aurait du disparaitre au profit de l'[Éthnologie](https://www.google.com/search?q=ethnologie), et ce, dès les années 90.
 
-> Frédéric Bault, Co-directeur de HavasEvent, est le _diffuseur_ de cette vision eugéniste , à travers la soumission sexuelle total de la Femme vers l'Homme.
-> 
-> Monsieur Emmanuel Macron et son ami Darmanin en sont les référenciels Culturel du présent. Là ou je trouve qu'il y en a marre de l'administration en tant que Culture.
-> 
-> Monsieur Maurice Godelier est l'architecte [_nécrophilie_](https://www.google.com/search?sca_esv=565257361&sxsrf=AM9HkKn7FO_nb7MH0QX6mgUPkrPNdqY6vg:1694673406231&q=n%C3%A9crophilie&tbm=isch) par défaut, le _générateur_.
-
-### L'effet [Run-away](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#les-configuration-polaris%C3%A9es)
-![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/80ee1638-50e4-49c1-8415-8aeea5ded8dc)  
-
-[L'affaire Nahel MERZOUK](https://www.google.com/search?sca_esv=562398817&q=nahel&tbm=isch&source=lnms&sa=X&ved=2ahUKEwiepveIy4-BAxVdZaQEHQFSBQYQ0pQJegQICxAB&biw=1663&bih=881&dpr=1#imgrc=qDaqFMne64ohdM) et le complexe de Domination (cf. Gérald Darmanin, Emanuel Macron et le mdma a gogo).
-  
-**Force doit rester à la Loi** en fonction d'un contexte. L'arme ne sert qu'a une réponse **Direct** (cf.[ _Taxi driver_](https://en.wikipedia.org/wiki/Taxi_Driver)).
-  
-Le principe de Domination ramène ici l'Individu à son Corps, à sa Hiérarchie (type pyramidale) et doit s'effacer au **Profit** du _**Tronc-Commun**_ qui lui s'organise à l'Horizontal.
-
-## BoboLand _où le Référenciel Optique_
-### Les planques à Bourgeois
-
-### _Science_ Po et l'École Nationale d'Administration
-L'Eugénisme Institutionnalisé.  
-Le Fachisme, le Nazisme où encore le Francisme ne sont que des doctrines du passé. [Le Macronisme](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/La-Macronie#paris--le-social-design) relève le défit de faire mieux grâce à la façade du: "Le retour des jours heureux".
-
-### École Médecine et Ingénieur
-Une sélection dite de "[Darwin**isme**-naturelle](https://www.google.com/search?q=green+washing)" ou l'intellect n'est clairement pas mit en avant et ou l'environnement financier des parents avantage les moins pertinents. 
 ##
-### 🦨  Laurent ALEXANDRE 🦨 
-_L'homme qui éclipsait BHL!_  
-### _Ou comment passé de l'auto-réflectif au transitif sans prendre de gants._  
-  
-![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b968fcd7-a1ec-433c-a557-474e83912aeb)  
-  
-☠️ De jeunes _demi-[dieux](https://youtu.be/yLGS4nJy070?si=phwp0surlq6SmE0d)_ asservi aux et par de vieux chnoques cinoques et mystificateurs ☠️  
-Extrait: [_Séquences sur les dieux et les inutiles d'Harari_ (3'17")](https://youtu.be/aMUuz99H-9I?si=ZTKPUncZ-w16Hbc9)
-
-* Mise en relation de la complexité du monde et des Gilets jaunes !? (Quel est le rapport?)
-* * About the human world's complexity : [Carl Sagan testifying before Congress in 1985 on climate change](https://youtu.be/Wp-WiNXH6hI?si=Cpl7HBfJnzIERLSr)
-* Mise en avant de l'intellectualisme flou. C.à.d. sans épistémologie avouée et/où personnel, autrement appeler Eugénisme exent de chronologie (chrono-bug des [**Menteurs Psycho-Actifs**](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/IV.-M%C3%A9thode-Bizarre#menteur-psycho-actif--intelligent)). Un agrégat de Tarabistouille plus où moins bien agencées pour séduire son auditoire.
-* * A force de dire à l'autre ce que l'on pense qu'il veut entendre, on en fini que par se leurrer soi-même (c.f. [le chrono-bug des **Menteurs Psycho-Actifs**](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/IV.-M%C3%A9thode-Bizarre#menteur-psycho-actif--intelligent)) 
-* * [Albert Einstein said "I agree" , Color Video (par deep-learning)](https://youtu.be/eHk_Y8bu13w?si=-iEs6WGvqxbfBxOK)
-* * [Richard Feynman - The World from another point of view](https://youtu.be/GNhlNSLQAFE?si=bUrysD-P6iKoMmq5)
-* * [Humility - Carl Sagan](https://youtu.be/o8GA2w-qrcg?si=0TsgNjvpd-ivKFC3)
-* Les médias, l'information, le langage et "fake news"!?
-* * Petit problème lié au langage lui-même ici. L'information semble se cantonner au langage (instincts grégaire exacerber).
-* * * Films, livres, musiques, internet, relations humaines, ...
-* to do
-* to do
-* ..
-### En Un mot comme en Sang, BEYSSON accepte le combat verbale avec cette monsieur Merde ;)
 ##
 ## Urbanisme & Trajectoires
 ### Chaos
@@ -176,6 +122,10 @@ Il est à noté que le comportement dans l'espaces des trajectoires ne pose prob
 Dans la Nature, la Femme est le référenciel Sédentaire de l'homme. Dans l'Espace, par le déplacement, le référenciel s'inverse.  
   
 Quand pour la première fois en 2016 j'ai voyagé à Miami avec Madame Paula Guastella Onzari, **j'ai vu Une Femme qui était le référenciel en mouvement. J'ai vu la suite de notre évolution sociale [Continantale](https://www.google.com/search?q=petit+d%C3%A9jeuner+continental).**
+<details>  
+  
+<summary>Diagramme</summary>  
+  
 ```ruby
 Espace Urbain (21)
    ├─ Unité (21)
@@ -196,7 +146,8 @@ Espace Urbain (21)
                                                      └─ Scooter
 
 ```
-
+</details>  
+  
 ## 🛹 Culture Urbaine
 ### ⛓️ La _Chaine_ Générationnelle, _La Boîte_
 Une ascendance **trop _serrée_** d'un groupe multi-générationnel empêche les plus jeunes de s'harmoniser entre eux et à leur présent. Les liens du groupe se fondent avec les liens de l'individu et le Présent efface petit à petit les liens naturel transversaux des générations, de la famille, des amis d'enfance...
@@ -214,9 +165,87 @@ Le besoin d'étendre la **_Sophistication_** et de diminuer les barbituriques av
 [![Fritz the Cat - inside](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/564794c1-7916-492a-a3fd-4a589e94f28d)  
 Extrait](https://youtu.be/CDUks0pqMG0?si=eMnlU8hG1gElPAua)  
 
+
+
+## Sujets:
+<details>  
+  
+<summary> État tueur </summary>  
+  
+## État tueur _(Time-Stamp: Juillet 2023)_
+Mort par prévention administrative avant 18 ans ou les dégâts collatéraux de l'**Eugénisme**.
+  
+**Eugénisme** qui n'est que de la [Tarabistouille](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#la-qualit%C3%A9-de-linformation) issue de cervelles sous-développé au niveau comportemental.
+  
+**Eugénisme** dont voici le leader: [Maurice Godelier](https://www.google.com/search?q=maurice+godelier). A la Sorbonne, l'[Anthropologie](https://www.google.com/search?q=anthropologie+d%C3%A9finition) aurait du disparaitre au profit de l'[Éthnologie](https://www.google.com/search?q=ethnologie), et ce, dès les années 90.
+
+> Frédéric Bault, Co-directeur de HavasEvent, est le _diffuseur_ de cette vision eugéniste , à travers la soumission sexuelle total de la Femme vers l'Homme.
+> 
+> Monsieur Emmanuel Macron et son ami Darmanin en sont les référenciels Culturel du présent. Là ou je trouve qu'il y en a marre de l'administration en tant que Culture.
+> 
+> Monsieur Maurice Godelier est l'architecte [_nécrophilie_](https://www.google.com/search?sca_esv=565257361&sxsrf=AM9HkKn7FO_nb7MH0QX6mgUPkrPNdqY6vg:1694673406231&q=n%C3%A9crophilie&tbm=isch) par défaut, le _générateur_.
+
+### L'effet [Run-away](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#les-configuration-polaris%C3%A9es)
+![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/80ee1638-50e4-49c1-8415-8aeea5ded8dc)  
+
+[L'affaire Nahel MERZOUK](https://www.google.com/search?sca_esv=562398817&q=nahel&tbm=isch&source=lnms&sa=X&ved=2ahUKEwiepveIy4-BAxVdZaQEHQFSBQYQ0pQJegQICxAB&biw=1663&bih=881&dpr=1#imgrc=qDaqFMne64ohdM) et le complexe de Domination (cf. Gérald Darmanin, Emanuel Macron et le mdma a gogo).
+  
+**Force doit rester à la Loi** en fonction d'un contexte. L'arme ne sert qu'a une réponse **Direct** (cf.[ _Taxi driver_](https://en.wikipedia.org/wiki/Taxi_Driver)).
+  
+Le principe de Domination ramène ici l'Individu à son Corps, à sa Hiérarchie (type pyramidale) et doit s'effacer au **Profit** du _**Tronc-Commun**_ qui lui s'organise à l'Horizontal.
+  
+</details> 
+ 
+##
+
+<details>  
+  
+<summary> BoboLand où le Référenciel Optique.</summary>  
+  
+## BoboLand _où le Référenciel Optique_
+### Les planques à Bourgeois
+
+### _Science_ Po et l'École Nationale d'Administration
+L'Eugénisme Institutionnalisé.  
+Le Fachisme, le Nazisme où encore le Francisme ne sont que des doctrines du passé. [Le Macronisme](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/La-Macronie#paris--le-social-design) relève le défit de faire mieux grâce à la façade du: "Le retour des jours heureux".
+
+### École Médecine et Ingénieur
+Une sélection dite de "[Darwin**isme**-naturelle](https://www.google.com/search?q=green+washing)" ou l'intellect n'est clairement pas mit en avant et ou l'environnement financier des parents avantage les moins pertinents. 
+</details>  
+  
+##
+<details>  
+  
+<summary>Laurent ALEXANDRE</summary>  
+   
+### 🦨 Laurent ALEXANDRE 🦨 
+_L'homme qui éclipsait BHL!_  
+### _Ou comment passé de l'auto-réflectif au transitif sans prendre de gants._  
+  
+![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b968fcd7-a1ec-433c-a557-474e83912aeb)  
+  
+☠️ De jeunes _demi-[dieux](https://youtu.be/yLGS4nJy070?si=phwp0surlq6SmE0d)_ asservi aux et par de vieux chnoques cinoques et mystificateurs ☠️  
+Extrait: [_Séquences sur les dieux et les inutiles d'Harari_ (3'17")](https://youtu.be/aMUuz99H-9I?si=ZTKPUncZ-w16Hbc9)
+[Laurent Alexandre - transhumanisme 14 01 2019](https://youtu.be/rzqw8JaAIYY?si=ltRpySGRJfJQZu9K)  
+* Mise en relation de la complexité du monde et des Gilets jaunes !? (Quel est le rapport?)
+* * About the human world's complexity : [Carl Sagan testifying before Congress in 1985 on climate change](https://youtu.be/Wp-WiNXH6hI?si=Cpl7HBfJnzIERLSr)
+* Mise en avant de l'intellectualisme flou. C.à.d. sans épistémologie avouée et/où personnel, autrement appeler Eugénisme exent de chronologie (chrono-bug des [**Menteurs Psycho-Actifs**](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/IV.-M%C3%A9thode-Bizarre#menteur-psycho-actif--intelligent)). Un agrégat de Tarabistouille plus où moins bien agencées pour séduire son auditoire.
+* * A force de dire à l'autre ce que l'on pense qu'il veut entendre, on en fini que par se leurrer soi-même (c.f. [le chrono-bug des **Menteurs Psycho-Actifs**](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/IV.-M%C3%A9thode-Bizarre#menteur-psycho-actif--intelligent)) 
+* * [Albert Einstein said "I agree" , Color Video (par deep-learning)](https://youtu.be/eHk_Y8bu13w?si=-iEs6WGvqxbfBxOK)
+* * [Richard Feynman - The World from another point of view](https://youtu.be/GNhlNSLQAFE?si=bUrysD-P6iKoMmq5)
+* * [Humility - Carl Sagan](https://youtu.be/o8GA2w-qrcg?si=0TsgNjvpd-ivKFC3)
+* Les médias, l'information, le langage et "fake news"!?
+* * Petit problème lié au langage lui-même ici. L'information semble se cantonner au langage (instincts grégaire exacerber).
+* * * Films, livres, musiques, internet, relations humaines, ...
+* to do
+* to do
+* ..
+### En Un mot comme en Sang, BEYSSON accepte le combat verbale avec cette monsieur Merde ;)
+  
+</details>  
+  
+
 ## Tourisme
 ### Arnaques à Gogos
 ### Environnement _Fake_ dit _"pour la photo"_
 ### Manque de Sympathie, donc de Savoir-Vivre
-
-
