@@ -51,8 +51,12 @@ _De Chaos émerge l'imprédictible._
 ### Pourquoi organiser ce qui fonctionne Naturellement?
 **Teaser:** _Le projet [Cube-Kicker](https://github.com/LordGrrr/Cube-Kicker/wiki) for [Escape-Game-tech-workout](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki) propose de mettre en œuvre un système d'auto-gestion **dynamique**, traçant l'évolution de chaque situation en fonction de chaque localité ou l'action à lieux._ 
 
-### L'auto-gestion n'empêche pas la _lecture_. La notion de contrôle est ici à proscrire.
-
+### L'auto-gestion n'empêche pas la _lecture_.
+La notion de **contrôle** est ici à proscrire, ainsi que la notion de **régulation**.  
+Régulations et contrôle faisant partie du processus d'auto-gestion.
+``` 
+Zone de Chaos ⇒ Zone de Régulation (point pivot) ⇔ Zone de Contrôle ⇒ Feedback
+```
 ## La Laïcité
 ### La Laïcité repose sur un principe de tolérance Spirituel lié à la nature hétérogène des ethnies et croyances naturellement présente dans une Capitale comme Paris.  
 _Fuck the t.v., fuck Boboland!_
