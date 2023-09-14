@@ -59,7 +59,7 @@ _Fuck the t.v., fuck Boboland!_
 [Un Système-Central type ex. Union Soviétique](https://fr.wikipedia.org/wiki/Union_des_r%C3%A9publiques_socialistes_sovi%C3%A9tiques).
 Depuis le  4 octobre 1958, **soit 12 ans après la libération de Paris** par la Résistance française et Grâce à la venue des Alliés, le Général De Gaulle et son équipe ont du faire face à une problématique purement Franco-française... [Extrait](https://youtu.be/o6pcBGpag2o)
 
-## Future, les générations du Présent (15 ~ 55 ans)
+## Futur, les générations du Présent (15 ~ 55 ans)
 ### Opportunités, les Drogues de Synthèse pour les bobos de BoboLand (vu à la télé).
 _**"L'ecstasy purifie l'âme des Femmes et détruit celle des hommes."**_  
 > Conséquence: Madame vie dans les tours de [salauds](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/%C2%B7La-Macronie).
@@ -165,6 +165,10 @@ Le besoin d'étendre la **_Sophistication_** et de diminuer les barbituriques av
 [![Fritz the Cat - inside](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/564794c1-7916-492a-a3fd-4a589e94f28d)  
 Extrait](https://youtu.be/CDUks0pqMG0?si=eMnlU8hG1gElPAua)  
 
+## Tourisme
+### Arnaques à Gogos
+### Environnement _Fake_ dit _"pour la photo"_
+### Manque de Sympathie, donc de Savoir-Vivre
 
 
 ## Sujets:
@@ -235,7 +239,7 @@ Extrait: [_Séquences sur les dieux et les inutiles d'Harari_ (3'17")](https://y
 * * [Richard Feynman - The World from another point of view](https://youtu.be/GNhlNSLQAFE?si=bUrysD-P6iKoMmq5)
 * * [Humility - Carl Sagan](https://youtu.be/o8GA2w-qrcg?si=0TsgNjvpd-ivKFC3)
 * Les médias, l'information, le langage et "fake news"!?
-* * Petit problème lié au langage lui-même ici. L'information semble se cantonner au langage (instincts grégaire exacerber).
+* * Petit problème lié au langage lui-même ici. L'information semble se cantonner au langage (instincts grégaire exacerbés).
 * * * Films, livres, musiques, internet, relations humaines, ...
 * to do
 * to do
@@ -245,7 +249,3 @@ Extrait: [_Séquences sur les dieux et les inutiles d'Harari_ (3'17")](https://y
 </details>  
   
 
-## Tourisme
-### Arnaques à Gogos
-### Environnement _Fake_ dit _"pour la photo"_
-### Manque de Sympathie, donc de Savoir-Vivre
