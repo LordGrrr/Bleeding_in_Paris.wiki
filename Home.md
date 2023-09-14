@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-11:19
+11:27
 jeudi 14 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -55,7 +55,9 @@ _De Chaos émerge l'imprédictible._
 La notion de **contrôle** est ici à proscrire, ainsi que la notion de **régulation**.  
 Régulations et contrôle faisant partie du processus d'auto-gestion.
 ``` 
-Zone de Chaos ⇒ Zone de Régulation (point pivot) ⇔ Zone de Contrôle ⇒ Feedback
+Zone de Chaos   ⇒    Zone de Régulation (point pivot)     ⇔     Zone de Contrôle       ⇒     Feedback
+(imprédictible) ⇒ (échange run-away magnétisme & gravité) ⇔ (temporisation, stratégie) ⇒   (moyen d'action)
+  (Hardware)    ⇒            (Middleware)                 ⇔       (Softawre)           ⇒ (Middleware/Hardware) 
 ```
 ## La Laïcité
 ### La Laïcité repose sur un principe de tolérance Spirituel lié à la nature hétérogène des ethnies et croyances naturellement présente dans une Capitale comme Paris.  
