@@ -15,7 +15,11 @@ _**It's gonna be bloody!**_
 
 Je prône une **destruction** de la France Macronienne et Eugéniste. Avec elle, **le démontage de la Vème république** qui à malheureusement laissée passé la Macronie.  
 **Sauvons ce qu'il reste par _package_ 📦**
-
+  
+<details>  
+  
+<summary>📦📦📦📦</summary>  
+  
 📦 **Protection** de l'école élémentaire **contre** l'Administration.  
   
 📦 **Séparation** de l'État **sur** la Justice. (Fuck la fonction _Procureur de la République_, alias la fonction morale du président)  
@@ -33,6 +37,7 @@ Les choix du passé sont aujourd'hui dans la gestion, leur évolution est de l'o
 📦 **Upgrade des Cerveaux franco-français sur l'informatique et l'état de l'Art.**  Ne serait-ce que pour éviter ce genre de [chose](https://www.sciencespo.fr/college/fr/formations/bachelor-arts-sciences/ufr-mathematiques-universite-paris)  
   
 📦  _More and more 2 come..._  
+</details>  
 
 # Retour à l'échelle Humaine
 ## Libéralisme et Anarchie
@@ -171,10 +176,10 @@ Extrait](https://youtu.be/CDUks0pqMG0?si=eMnlU8hG1gElPAua)
 ### Manque de Sympathie, donc de Savoir-Vivre
 
 
-## Sujets:
+## Sujets d'Actuel:
 <details>  
   
-<summary> État tueur </summary>  
+<summary>État tueur (Juillet 2023)</summary>  
   
 ## État tueur _(Time-Stamp: Juillet 2023)_
 Mort par prévention administrative avant 18 ans ou les dégâts collatéraux de l'**Eugénisme**.
@@ -220,7 +225,7 @@ Une sélection dite de "[Darwin**isme**-naturelle](https://www.google.com/search
 ##
 <details>  
   
-<summary>Laurent ALEXANDRE</summary>  
+<summary>Laurent ALEXANDRE (janvier 2019)</summary>  
    
 ### 🦨 Laurent ALEXANDRE 🦨 
 _L'homme qui éclipsait BHL!_  
