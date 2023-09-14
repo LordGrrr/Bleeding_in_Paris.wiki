@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-09:06
+10:53
 jeudi 14 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -162,6 +162,11 @@ Une ascendance **trop _serrée_** d'un groupe multi-générationnel empêche les
 
 L'_Information_ vient de la jeunesse, alors que le _Champs_ vient de l'Ainesse.  
 Les "Vieux", dont maintenant je suis (51), perçoivent ce qu'ils connaissent et offre le champs aux jeunes adultes qui fabriquent le présent. Sans oublier les enfants qui lise le présent tel qu'il est.
+
+## Le temps générationnel est un temps Linéaire
+
+**Une différence d'âge entre deux personnes sera toujours la même au fil des saisons**. Jusqu'à ce qu'une des deux personne disparaisse.  
+De la même manière, la différence d'une générations à une autre sera **toujours structurellement Linéaire**, chacunes marquant l'empreinte de son époque.
 
 ## 🌶️ Sexe
 Le besoin d'étendre la **_Sophistication_** et de diminuer les barbituriques avant effondrement de la Civilisation.
