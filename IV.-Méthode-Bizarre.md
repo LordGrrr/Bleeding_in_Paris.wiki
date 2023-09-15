@@ -60,7 +60,7 @@ A vouloir dire ce qu'ils pensent qu'autrui souhaite entendre, ils se fourvoient 
   
 ![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/f19df1c5-f25d-48e9-bf17-8e5f212dbcb4)    
   
-Besoin d'un méthode: [Contre-mesure anti-Menteur-Psycho-Actif](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/III.-Contre-Mesures#prendre-le-contr%C3%B4le-de-la-psych%C3%A9-dun-menteur-psycho-actif)  
+Besoin d'un méthode: [Contre-mesure anti-Menteur-Psycho-Actif](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/III.-Contre-Mesures#-prendre-le-contr%C3%B4le-de-la-psych%C3%A9-dun-menteur-psycho-actif-)  
 
 ## Mister Henry Rollins
 
