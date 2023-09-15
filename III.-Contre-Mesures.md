@@ -80,7 +80,7 @@ Bonne chance pour certains plus que d'autres.
   
 > Fuck boboLand!
 ##
-## Prendre le contrôle de la psyché d'un Menteur Psycho-Actif
+## 🤣 Prendre le contrôle de la psyché d'un Menteur Psycho-Actif 🙄 
 ### La cible doit au minimum être d'une génération en dessous de la sienne (± 10~15 ans). 
 _Où alors être vraiment bien cramé du ciboulot_ 
   
