@@ -46,7 +46,7 @@ Une fois l'Inter psyché-conscience bien _**défoncé**_, [**Volonté**](https:/
 > Il est à noté que cela relève d'un comportement de _junky_. Se mentir à soi-même sur ses propres abus est de l'ordre du comportement clinique. 
  
 Bien sûr, si l'individu est placé socialement à un poste hiérarchiquement dominant, ses subalternes auront pour charge de compenser les manquements dans les directives.  
-Par-contre, si il occupe un poste sédentaire, ses automatismes lui permettrons d'assurer un travail régulier voir constant. _Attention aux variations climatiques, la capacité de réaction aux 'unknow_events' étant quasi nulle_.
+Par-contre, si il occupe un poste sédentaire, ses automatismes lui permettrons d'assurer un travail régulier voir constant. Cela s'accompagnant d'un perte de créativité totale. _Attention aux variations climatiques, la capacité de réaction aux 'unknow_events' étant quasi nulle_.
 
 > Si il est au r.s.a., l'individu ne pourra faire appel à son propre souvenir pour comprendre comment il a fait pour en arriver là...
 
