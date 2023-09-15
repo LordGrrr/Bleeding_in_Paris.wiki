@@ -39,7 +39,7 @@ Il nous faudra garder **la Raison**. C.à.d. par **le** cheminement _(masculin)_
 **Amphétamine** à haute dose, contenue par [**MDMA**](https://youtu.be/OgkHriI0D6I?si=sKrpugbbfEOo4cIC), pour brûler les champs du cohérent avec soi-même et son enfance, son passé, de son présent.   
 Anxiolytique à gogo pour mixer le tout, pour faire passer _la pilule_, et surtout pour permettre à l'individu de perdre sa _boussole_ Naturelle, et devenant ainsi plus perméable à l'influence sociale environnante.   
    
-Au passage, les anxiolytiques sont une véritable **catastrophe** pour les psychés non-mature (moins de 40~50 ans).   
+Au passage, les anxiolytiques sont une véritable **catastrophe** pour les psychés non-mature (moins de 35~50 ans) et ne doivent servir que d'appoint.   
   
 Une fois l'Inter psyché-conscience bien _**défoncé**_, [**Volonté**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#les-programmes-de-la-nature) choisie un peu près ce qu'elle veut pour elle même! L'Individu peut alors se mentir, et donc mentir, sans sourcilier.  
 
