@@ -41,7 +41,7 @@ Anxiolytique à gogo pour mixer le tout, pour faire passer _la pilule_, et surto
    
 > Au passage, les anxiolytiques sont une véritable **catastrophe** pour les psychés non-mature (moins de 35~50 ans) et ne doivent servir que d'appoint.   
   
-Une fois l'Inter psyché-conscience bien _**défoncé**_, [**Volonté**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#les-programmes-de-la-nature) choisie un peu près ce qu'elle veut pour elle même! L'Individu peut alors se mentir, et donc mentir, sans sourcilier.  
+Une fois l'Inter psyché-conscience bien _**défoncé**_, [**Volonté**](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki#les-programmes-de-la-nature) choisie un peu près ce qu'elle veut pour elle même! L'Individu peut alors se mentir, et donc mentir à autrui comme à lui-même sans sourcilier.  
 
 > Il est à noté que cela relève d'un comportement de _junky_. Se mentir à soi-même sur ses propres abus est de l'ordre du comportement clinique. 
  
