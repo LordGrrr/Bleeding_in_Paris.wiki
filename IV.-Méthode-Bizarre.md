@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-10:03
-vendredi 15 septembre 2023 (UTC+2)
+06:36
+samedi 16 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 ## Physiologie avant Psychologie
@@ -36,8 +36,8 @@ Il nous faudra garder **la Raison**. C.à.d. par **le** cheminement _(masculin)_
 ##
 # Menteur Psycho-actif ≠ Intelligent
 ## Amphétamine
-**Amphétamine** à haute dose, contenue par [**MDMA**](https://youtu.be/OgkHriI0D6I?si=sKrpugbbfEOo4cIC), pour brûler les champs du cohérent avec soi-même et son enfance, son passé, de son présent.   
-Anxiolytique à gogo pour mixer le tout, pour faire passer _la pilule_, et surtout pour permettre à l'individu de perdre sa _boussole_ Naturelle, et devenant ainsi plus perméable à l'influence sociale environnante.   
+**Amphétamine** à haute dose, contenue par [**MDMA**](https://youtu.be/OgkHriI0D6I?si=sKrpugbbfEOo4cIC), pour brûler les champs du cohérent avec soi-même, avec sa propre **intégrité** personnel. L' Apprentissage autant que l'éducation se fondent dans les _mécanismes_ de psycho-reflexes en relation à autrui. Une corruption de son passé au présent en revisitant l'autre par ses propres projections ego-narcissiques, laissant l'individu _nidifié_ dans ses instincts grégaires les plus enracinés, plutôt que de construire dessus.   
+Anxiolytique à gogo pour occulter le _mal-être_, et surtout pour permettre à l'individu de perdre sa _boussole_ Naturelle, devenant ainsi plus perméable à l'influence sociale environnante.   
    
 > Au passage, les anxiolytiques sont une véritable **catastrophe** pour les psychés non-mature (moins de 35~50 ans) et ne doivent servir que d'appoint.   
   
