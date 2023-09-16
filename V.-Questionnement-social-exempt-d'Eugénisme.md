@@ -28,17 +28,17 @@ Selon Angelo Turco, mais aussi suivant le dictionnaire de Lévy et Lussault, l'a
 _« la caractéristique de ce qui est autre, de ce qui est extérieur à un « soi » à une réalité de référence : individu, et par extension groupe, société, chose et lieu. (Elle) s'impose à partir de l'expérience (et elle est) la condition de l'autre au regard de soi »._ [link](https://fr.wikipedia.org/wiki/Alt%C3%A9rit%C3%A9)
 
 ```ruby
-Altérité +- ou -+ => Tissu relationnel
+Altérité +- ou -+ ⇒ Tissu relationnel
    (Résolution des Variations Topologique: 0° à 1°)
    (Résolution de la Rémanence: 0.1" à 60.0")
 
 Vecteurs:
-   Altérité ++ => Bienveillance
+   Altérité ++ ⇒ Bienveillance
       (Renforce le tissu relationnel)
    Altérité -- => Délétère 
       (Met en Résistance le tissu relationnel)
 
-++ <= Polarisation => -- 
+++ ⇐ Polarisation ⇒ -- 
    Altérité ++ ET Altérité -- ET Somme des Altérité
    (Fonction de Polarisation: 0° à 180°)
 
@@ -55,9 +55,9 @@ Jean de la Fontaine](https://fr.wikipedia.org/wiki/Jean_de_La_Fontaine)
 Lire (non-musculaire): 
   -Ecouter, Observer, Sentir, ...
 Dire (muscles de la 'colonne d'air'):
-  -Parler, Observer, Sentir, ...
+  -Parler, Observer, Ecouter (feedback), ...
 Écrire (tout les muscles):
-  -Agir, Observer, Sentir, ...
+  -Agir, Observer, Transformer, ...
 ```
 
 ## L'Auto-Réflexivité
@@ -68,8 +68,10 @@ Dire (muscles de la 'colonne d'air'):
 ### Deux étapes qui n'en font qu'une
 ```ruby
 {1}(instant) {+}(suivi)-(de) {1}(autre instant) {=}(résultante) {1}(seule chose)
+ A            B               C                  D               E
 ```
 **En écriture informatique et en opposition aux lignes algébriques, une ligne de texte se lit en une séquence impliquant une construction causal. C.à.d. étapes par étapes. Glyphes après glyphes, mots après mots.** 
+
 ## Inter-Zone
 _"**Celui qui lit ça est un con.**"_
 > sous-entendu, à commencer par celui qui l'a écrit.
