@@ -22,8 +22,6 @@ Je prône une **destruction** de la France Macronienne et Eugéniste. Avec elle,
   
 📦 **Protection** de l'école élémentaire **contre** l'Administration.  
   
-📦 **Séparation** de l'État **sur** la Justice. (Fuck la fonction _Procureur de la République_, alias la fonction morale du président)  
-  
 📦 **Séparation** des Familles possédantes et des contenus Médias, séparation du Hardware et du Software.    
   
 📦 **Décorrélation des Administrations** Structurelle (Énergie, transport, ...) et financière (Gestion) d'avec celles Humaine (Citoyens et Résidents).  
