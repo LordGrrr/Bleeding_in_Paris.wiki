@@ -81,8 +81,10 @@ _"**Celui qui lit ça est un con.**"_
 
 Sur deux personnages, au moins un est autre que soi.  
 **_"Le génie d'un Auteur c'est de faire croire au lecteur qu'il est le génie."_**  
+
+L'auto-réflexivité devient transitif quand le sujet passe par autre que lui même dans son interaction. Tant que l'on résonne seul, on est en mode Auto-réflectif mais dès que l'on prend en compte quelqu'un d'autre dans son raisonnement le langage devient alors transitif, à condition qu'il soit _émis_ à voix haute et en acceptant l'interaction avec autrui..
 ##
-* **monsieur à madame**: _"Je pense que vous pensez qu'il pense que nous pensons que vous pensez qu'elles pensent."_
+* **monsieur à madame**: _"Je pense que vous pensez qu'elle pense que nous pensons que vous pensez qu'elles pensent."_
 * * **réponse de madame**: _"Je pense que vous êtes chiant monsieur."_
   
 
