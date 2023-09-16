@@ -382,10 +382,11 @@ je promets
 # Blowfactory Dot Com with LordGrrr the Gamer
   
 ![passeport](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/f666ae32-764a-4c4b-aada-e7ebef182fff)  
-[![14524982_1774419689496792_5118348960332451726_o](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/2f13d196-7d49-41bd-a9e3-c12dba7461a5)  
-2016 lien facebook Blowfactory Studio](https://www.facebook.com/blowfactory.studio/photos/a.1579382832333813/1774419689496792/)  
+
 
 # Dream-Machine
+[![14524982_1774419689496792_5118348960332451726_o](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/2f13d196-7d49-41bd-a9e3-c12dba7461a5)  
+2016 lien facebook Blowfactory Studio](https://www.facebook.com/blowfactory.studio/photos/a.1579382832333813/1774419689496792/)  
 ## Nuit Blanche
 ### Fundation EDF Paris (2016)
 [![Nuit_Blanche_a](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/17b8862b-00f3-46f7-9fc2-b0519635b61d)
