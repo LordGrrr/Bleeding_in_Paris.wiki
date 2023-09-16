@@ -51,7 +51,7 @@ Sur ce sujet, la Vérité des uns sur la vie des autres ne donne que l'envie de 
 Ces choses tombent dans **une zone "neutre"**. Une sorte de  cuvette magnétique.  
   
 Ce que je vous reproche c'est de ne pas faire l'effort  d'aller les chercher.  
-Vous les enrobez autour de "doxas" ou de formules dites "toutes-faites" piochées de-ci de-là dans l'instant des "oui-dire", de votre passé.  
+Vous les enrobez autour de "doxas" ou de formules dites "toutes-faites" piochées de-ci de-là dans l'instant des "oui-dire", de votre passé, du présent.  
   
 Ces  choses ne sont pas à vous. Ces choses ne vous appartiennent pas. Ce sont nos émotions sculptant l'arbre affectif et donc relationnel, de nos vies.  
   
