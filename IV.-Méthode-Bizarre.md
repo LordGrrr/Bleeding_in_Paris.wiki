@@ -53,7 +53,7 @@ Par-contre, si il occupe un poste sédentaire, ses automatismes lui permettrons 
 Le reste n'est que Nature Ancestrale...
 
 ## Une conséquence relativement intéressante
-Les **Menteurs Psycho-actif** possèdent un **BUG** en commun. Il est de nature temporel et impose un _**post-binding**_ plus où moins intense de leur intellect pour coller à l'**Actuel**. Étant en dessous de leur propres fonctions cognitives, leur intellect monopolise la capacité à inféré avec la veille. Leur psyché ne devant plus qu'un générateur de jacasserie verbal sans fin.
+Les **Menteurs Psycho-actif** possèdent un **BUG** en commun. Il est de nature temporel et impose un _**post-binding**_ plus où moins intense de leur intellect pour coller à l'**Actuel**. Étant en dessous de leur propres fonctions cognitives, leur intellect monopolise la capacité à inféré avec la veille, ils perdent leur capacité d'apprendre et ne fonctionne que par inférence mimétique, usant de leur apprentissage pour faire "bonne figure". Leur psyché ne devant plus qu'un générateur de jacasserie verbal sans fin sujette à des psycho-réflex basé sur le regard de l'autre ou la vanité tend à vouloir avoir un pouvoir sur l'autre par le regard.  
 Les fondue de la cervelle ayant augmenté" leur rémanence sensorielle à grand coup de MDMA se retrouve toute les nuits plongés consciemment dans leur vase psychique et se réveil chaque matin comme si il s'agissait du nouveau monde. Ils _fly_ littéralement dans l'intemporel d'une saison à une autre.
  
 **Ce sont les chrono-broken de Boboland.**
