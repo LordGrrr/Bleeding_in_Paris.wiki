@@ -2,7 +2,7 @@
 ```ruby
 Last update:
 11:02
-samedi 16 septembre 2023 (UTC+2)
+dimanche 17 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 # Welcome to the Bleeding_in_Paris wiki!
@@ -76,9 +76,11 @@ _**"L'ecstasy purifie l'âme des Femmes et détruit celle des hommes."**_
 ### Chem-sex Hétéro
 [![260px-Michelangelo_Caravaggio_065](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/69578a4a-f9e1-419f-ae59-23d8900da763)](https://it.wikipedia.org/wiki/Michelangelo_Buonarroti)
  
-Grâce à l'[Ecstasy](https://www.sfmu.org/toxin/DROGUES/MONOGRAP/ECSTASY/ECSTASY0.HTM), les Femmes sont renvoyées à l'état de femelles et deviennent la **⚠️ [serpillère sexuelle](https://fr.pornhub.com/model/ultrasadslut) ⚠️** de ces messieurs, comme par exemple madame **[Paula Guastella](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE))** originaire d'Argentine, avec monsieur **Renaud Hericord**. J ai participé en tant que prestataire et, par la force des choses ethnographe, pendant 14 mois. 
+Grâce à l'[Ecstasy](https://www.sfmu.org/toxin/DROGUES/MONOGRAP/ECSTASY/ECSTASY0.HTM), les Femmes sont renvoyées à l'état de femelles et deviennent la **⚠️ [serpillère sexuelle](https://fr.pornhub.com/model/ultrasadslut) ⚠️** de ces messieurs, comme par exemple madame **[Paula Guastella](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE))** originaire d'Argentine, avec monsieur **Renaud Hericord**. J ai participé en tant que prestataire et, par la force des choses en tant ethnographe, pendant 14 mois à leur vie professionnelle 'factisse', ils prennent tous et ne donne rien. Disent constamment du mal des 7ns et des autres et se comportent en vrai gougat l' un comme l'autre.
 
- Bien que non-francaise, les possessions bourgeoises de la famille Hericord on ébloui cette écervelée. Les amphétamines combines à la médiocre qualité intellectuelle de Renaud dit l'avorton, on fait prendre racine à cette jeune femme, persuader de vire son rêve sous ecstasy. Combien de fois les ai-je vu defoncer de la vieille au travail, se prenant il comme elle pour les leader supérieur de leur petit environnement artisanal pseudo-professionnel. L'un comme l'autre se sont comportés comme des prédateurs psycho-affectifs.
+ Bien que non-francaise, les possessions bourgeoises de la famille Hericord on, s'emblerait-il, ébloui cette écervelée. Les amphétamines combines à la médiocre qualité intellectuelle de Renaud dit l'avorton, on fait prendre racine à cette jeune femme, persuader de vire son rêve sous ecstasy. Combien de fois les ai-je vu defoncé de la vieille au travail ou meme encore "perchès", se prenant il comme elle pour les leader supérieur de leur petit environnement artisanal pseudo-professionnel.
+Aucune suite dans les idées, aucun suivi, aucun debriefing, rien qui ne permette à une equipe, une boite d'evolué.
+L'un comme l'autre se sont comportés comme des prédateurs psycho-affectifs exessivement veléitaire, ne passant jamais à l'action sauf pour detruire.
   
 Du coup, j'affirme, pour l'avoir vécu au bureau de BlowFactoryDotCom pendant 14 mois, que [la famille Hericord à plongé madame Guastella Onzari](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/La-Macronie#a-travers-les-drogues-de-synth%C3%A8se-lhorreur-se-pr%C3%A9pare) dans un _**aquarium à vase psychique**_ afin de l'asservir à leur 4 volontés et empêcher ainsi tout développement de son activité professionnel pour laquelle elle était venu en France.
   
