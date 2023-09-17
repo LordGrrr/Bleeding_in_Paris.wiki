@@ -383,21 +383,3 @@ je promets
   
 ![passeport](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/f666ae32-764a-4c4b-aada-e7ebef182fff)  
 
-
-# Dream-Machine
-[![14524982_1774419689496792_5118348960332451726_o](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/2f13d196-7d49-41bd-a9e3-c12dba7461a5)  
-2016 lien facebook Blowfactory Studio](https://www.facebook.com/blowfactory.studio/photos/a.1579382832333813/1774419689496792/)  
-## Nuit Blanche
-### Fundation EDF Paris (2016)
-[![Nuit_Blanche_a](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/17b8862b-00f3-46f7-9fc2-b0519635b61d)
-![Nuit_Blanche_b](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/1d367d8d-7071-4d15-828a-dab4b8f7ad31)
-![Nuit_Blanche_c](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/51965e25-8040-4cc9-ae3c-faaaffd35495)
-![Nuit_Blanche_4](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/4189ac88-bae8-4f8d-9deb-db48343f02fa)](https://blowfactory.com/project/nuit-blanche/)
-
-## Maison du Japon (2017)
-### Tokyo Hit
-[![digiFB](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/dfef0b08-ba02-4629-a4f6-f7a1a5d18c5a)](https://www.facebook.com/lbeysson)
-
-[![japon](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/79185edd-ecca-4cdf-bd37-428cd0c54a0d)](https://fb.watch/mBuBvCm0EP/)  
-[![17835127_1871170689821691_8046648784684383605_o](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/80ce2815-267e-407c-879d-c0460275f1c6)](https://www.facebook.com/blowfactory.studio/photos/a.1578951272376969/1871170689821691/)
-
