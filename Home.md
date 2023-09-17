@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-16:48
+18:57
 dimanche 17 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -79,10 +79,12 @@ _**"L'ecstasy purifie l'âme des Femmes et détruit celle des hommes."**_
 Grâce à l'[Ecstasy](https://www.sfmu.org/toxin/DROGUES/MONOGRAP/ECSTASY/ECSTASY0.HTM), les Femmes sont renvoyées à l'état de femelles et deviennent la **⚠️ [serpillère sexuelle](https://fr.pornhub.com/model/ultrasadslut) ⚠️** de ces messieurs, comme par exemple madame **[Paula Guastella](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE))** originaire d'Argentine, avec monsieur **Renaud Hericord**. J ai participé en tant que prestataire de service pendant 14 mois à leur vie professionnelle 'pornographique', de façade. J etais inquiet de voir madame Guastella se faire brain-washer au fil des semaines tout en la regardant se comporter parfois de façon indécente et même insultante. Sur tout les projets que nous avons essayé de lancer, aucun n'a supporté la jalousie de monsieur Hericord le junky notoire.
 Aucune suite dans les idées, aucun suivi, aucun debriefing, rien qui ne permette à une equipe, une boite d'evolué. L'un comme l'autre se sont comportés comme des prédateurs psycho-affectifs excessivement velléitaire, ne passant jamais à l'action sauf pour détruire, pour casser les efforts de patience.
 
- Bien que non-francaise, les possessions bourgeoises de la famille Hericord on, semblerait-il, ébloui cette écervelée de madame Guastella. Les amphétamines combinées à la médiocre qualité intellectuelle e5 culturel de Renaud dit l'avorton, on fait prendre racine à cette jeune femme persuader de vire son rêve, constament sous ecstasy.
-Combien de fois les ai-je vu defoncé de la vieille au travail ou meme encore "perchès", se prenant il comme elle pour les leader supérieur de leur petit environnement artisanal pseudo-professionnel. Environnement dans lequel je n 'ai tenu que grâce à mes talent de "baby-sitter".
+ Bien que non-francaise, les possessions bourgeoises de la famille Hericord on, semblerait-il, ébloui cette écervelée de madame Guastella. Les amphétamines combinées à la médiocre qualité intellectuelle et culturel de Renaud dit l'avorton, on fait prendre racine à cette jeune femme persuader de vire son rêve, la plupart du temps "endormie" à coup d'ecstasy.
+Combien de fois les ai-je vu "défoncé" de la vieille au travail ou même encore "perchès", se prenant, il comme elle, pour les leader supérieur de leur petit environnement artisanal pseudo-professionnel bobolandais. Environnement dans lequel je n 'ai tenu que grâce à mes talent de "baby-sitter" et donc de bienveillance. Bienveillance qu'ils reconnaissent eux-mêmes n'être qu'une faiblesse. Je plein leurs enfants...
   
-Du coup, j'affirme, pour l'avoir vécu au bureau de BlowFactoryDotCom pendant 14 mois, que [la famille Hericord à plongé madame Guastella Onzari](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/La-Macronie#a-travers-les-drogues-de-synth%C3%A8se-lhorreur-se-pr%C3%A9pare) dans un _**aquarium à vase psychique**_ afin de l'asservir à leur 4 volontés et empêcher ainsi tout développement de son activité professionnel pour laquelle elle était venu en France. Cette femme m'a littéralement attaquer avec la Culture eugéniste de mom propre pays. Merci famille Hericord.
+Du coup, j'affirme, pour l'avoir vécu dans le bureau de BlowFactory pendant 14 mois, que [la famille Hericord à plongé madame Guastella Onzari](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/La-Macronie#a-travers-les-drogues-de-synth%C3%A8se-lhorreur-se-pr%C3%A9pare) dans un _**aquarium à vase psychique**_ afin de l'asservir à leur 4 volontés et empêcher ainsi tout développement de son activité professionnel pour laquelle elle était venu en France. Cette femme m'a littéralement attaquer avec la Culture eugéniste de mom propre pays. Merci famille Hericord. Il est à parier que jacqueline Hericord, anciennement conseillère régionale côte d'Azur, est propulsée madame Guastella, sa bru, dans le milieu des soirée mondaine de la macronie afin de lui "rabattre son caquet" et de  la faire presser comme un citron par ces être vaniteux autant que sadiques.  
+(p.s.: Ces être hideux on comme effigie une femme en latex et sans tête)  
+![157098599-femme-sans-tête-notion-d-halloween](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/20b5f048-8af4-40cb-b56a-8cec404754c3)
   
 D'un point de vue plus global, les garçons, quand à eux, deviennent leur seul élément référenciel dans leur mode de vie et ne ressentent plus de compassion pour qui ou quoi que ce soit [(cf. **S**alopes **S**adiques Nazis)](https://www.google.com/search?q=ss+nazi&tbm=isch) tellement leur Ego ne se reconnait plus en autrui tel Narcisse ne reconnaissant pas son propre reflet (de l'Optique à l'Ego et vice et versa).
   
