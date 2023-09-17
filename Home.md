@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-18:57
+22:17
 dimanche 17 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -112,15 +112,15 @@ D'un point de vue **Biologique**, les Amphétamines sont une **Pollution Environ
   
 Se détruisant l'intellect, filles et garçons redeviennent un **Instrument de la Nature** qui les plongent inextricablement dans Eros afin de **Transporter le Vivant** au plus **efficient**.
   
-L'effet collatéral est qu'ils _fondent_ littéralement **Pathos** et que **Logos** se fige au plus petit dénominateur commun (à l'inverse du [PGCD](https://www.mathematiquesfaciles.com/pgcd-ppcm-retrouver-les-nombres-de-depart_2_85698.htm)) par phénomène de Bio-mimétisme très présent à l'adolescence et qui du faite perdure dans l'âge adulte. Le jeune singe devient vieux prématurément.
+L'effet collatéral est qu'ils _fondent_ littéralement **Pathos** et que **Logos** se fige au plus petit dénominateur commun (à l'inverse du [PGCD](https://www.mathematiquesfaciles.com/pgcd-ppcm-retrouver-les-nombres-de-depart_2_85698.htm)) par phénomène de Bio-mimétisme très présent à l'adolescence et qui du faite perdure dans l'âge adulte. Ils se reconnaissent par biais-esthétiques interposé à leur consommation de stupéfiant. Leur cervelles fondent littéralement (perte de la masse cérébrale) et le jeune singe devient vieux prématurément sans s'être outillé l'existence. Les fonctions cognitives servent à apprendre et ré-apprendre, sans effort intellectuel, l'esprit n'est plus qu'un organe inférant avec le présent dénué d'esprit critique face au éléments perçus de l'actuel. 
   
-Ils comme Elles, fondent leur capacité à accrocher le réel, à intégrer l'instant.
+**Ils comme Elles, fondent leur capacité à accrocher le réel, à intégrer l'instant dans une continuité.**
   
-La résultante étant des quingénaires au comportement puérile avec la gente féminine et activement agressif avec les autres mâles à la moindre interaction social inattendu (perte du _Savoir Vivre_).
+La résultante étant des quarantenaires au comportement puérile avec la gente féminine et activement agressif avec les autres mâles à la moindre interaction social inattendu (perte du _Savoir Vivre_).
 
 _**Les Hommes perdent leur âmes et les Femmes leur dignités.**_
   
-Si la toxicité se transporte à l'échelle de la Culture urbaine, les femelles engendre de plus en plus de femelles (sous-entendu, _on verra plus tard_)
+Si la toxicité se transporte à l'échelle de la Culture urbaine, les femelles engendre de plus en plus de femelles (sous-entendu d'abord Nature, ensuite Culture).
 
 ##
 ##
