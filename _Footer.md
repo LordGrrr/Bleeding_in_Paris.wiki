@@ -4,5 +4,3 @@ Les **concepts** mettent les **idées** en _action_ et les **opinions** les frei
 
 Les rêves sont porteurs de réel _(persistant)_ sans en être _(versatile)_.  
   
-
-_She comes from the Sun._
