@@ -31,7 +31,7 @@ du même ordre:
 
 
 ### Les petits cerveaux jugent plus qu'ils ne réfléchissent.
-Sous-entendu pas besoin d'aller vérifier ou même encore de demander les yeux dans les yeux.  
+Sous-entendu pas besoin de demander au réel, de faire appel au principe de réalité.  
 So Call: La paresse Intellectuelle.
 ##
 ### A force de prendre les autres pour des cons, on en oubli que l'on l'est soi-même.
