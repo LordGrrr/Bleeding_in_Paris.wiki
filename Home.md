@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-22:17
-dimanche 17 septembre 2023 (UTC+2)
+19:00
+lundi 18 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 # Welcome to the Bleeding_in_Paris wiki!
@@ -192,6 +192,31 @@ Extrait](https://youtu.be/CDUks0pqMG0?si=eMnlU8hG1gElPAua)
 
 
 ## Sujets d'Actuel:
+## État tueur _(Time-Stamp: Juillet 2023)_
+Mort par prévention administrative avant 18 ans ou les dégâts collatéraux de l'**Eugénisme**.
+  
+**Eugénisme** qui n'est que de la [Tarabistouille](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#la-qualit%C3%A9-de-linformation) issue de cervelles sous-développé au niveau comportemental.
+  
+**Eugénisme** dont voici le leader: [Maurice Godelier](https://www.google.com/search?q=maurice+godelier). A la Sorbonne, l'[Anthropologie](https://www.google.com/search?q=anthropologie+d%C3%A9finition) aurait du disparaitre au profit de l'[Éthnologie](https://www.google.com/search?q=ethnologie), et ce, dès les années 90.
+
+> Frédéric Bault, Co-directeur de HavasEvent, est le _diffuseur_ de cette vision eugéniste , à travers la soumission sexuelle total de la Femme vers l'Homme.
+> 
+> Monsieur Emmanuel Macron et son ami Darmanin en sont les référenciels Culturel du présent. Là ou je trouve qu'il y en a marre de l'administration en tant que Culture.
+> 
+> Monsieur Maurice Godelier est l'architecte [_nécrophilie_](https://www.google.com/search?sca_esv=565257361&sxsrf=AM9HkKn7FO_nb7MH0QX6mgUPkrPNdqY6vg:1694673406231&q=n%C3%A9crophilie&tbm=isch) par défaut, le _générateur_.  
+> L'anthropocentrisme (connexe à l'egocentrisme donc l'eugénisme) devient vraiment pénible aux vues des avancées scientifiques.  
+> Like we say in english, It's **out dated!**     
+>![101723319_2804885632955396_4300555014092357632_n](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/05415b07-3895-4c90-a917-ba7794800221)
+
+
+### L'effet [Run-away](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#les-configuration-polaris%C3%A9es)
+![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/80ee1638-50e4-49c1-8415-8aeea5ded8dc)  
+
+[L'affaire Nahel MERZOUK](https://www.google.com/search?sca_esv=562398817&q=nahel&tbm=isch&source=lnms&sa=X&ved=2ahUKEwiepveIy4-BAxVdZaQEHQFSBQYQ0pQJegQICxAB&biw=1663&bih=881&dpr=1#imgrc=qDaqFMne64ohdM) et le complexe de Domination (cf. Gérald Darmanin, Emanuel Macron et le mdma a gogo).
+  
+**Force doit rester à la Loi** en fonction d'un contexte. L'arme ne sert qu'a une réponse **Direct** (cf.[ _Taxi driver_](https://en.wikipedia.org/wiki/Taxi_Driver)).
+  
+Le principe de Domination ramène ici l'Individu à son Corps, à sa Hiérarchie (type pyramidale) et doit s'effacer au **Profit** du _**Tronc-Commun**_ qui lui s'organise à l'Horizontal.
 <details>  
   
 <summary>Laurent ALEXANDRE (janvier 2019)</summary>  
@@ -223,31 +248,7 @@ Extrait: [_Séquences sur les dieux et les inutiles d'Harari_ (3'17")](https://y
 </details>  
   
 ##
-<details>  
-  
-<summary>État tueur (Juillet 2023)</summary>  
-  
-## État tueur _(Time-Stamp: Juillet 2023)_
-Mort par prévention administrative avant 18 ans ou les dégâts collatéraux de l'**Eugénisme**.
-  
-**Eugénisme** qui n'est que de la [Tarabistouille](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/Les-Jeux#la-qualit%C3%A9-de-linformation) issue de cervelles sous-développé au niveau comportemental.
-  
-**Eugénisme** dont voici le leader: [Maurice Godelier](https://www.google.com/search?q=maurice+godelier). A la Sorbonne, l'[Anthropologie](https://www.google.com/search?q=anthropologie+d%C3%A9finition) aurait du disparaitre au profit de l'[Éthnologie](https://www.google.com/search?q=ethnologie), et ce, dès les années 90.
 
-> Frédéric Bault, Co-directeur de HavasEvent, est le _diffuseur_ de cette vision eugéniste , à travers la soumission sexuelle total de la Femme vers l'Homme.
-> 
-> Monsieur Emmanuel Macron et son ami Darmanin en sont les référenciels Culturel du présent. Là ou je trouve qu'il y en a marre de l'administration en tant que Culture.
-> 
-> Monsieur Maurice Godelier est l'architecte [_nécrophilie_](https://www.google.com/search?sca_esv=565257361&sxsrf=AM9HkKn7FO_nb7MH0QX6mgUPkrPNdqY6vg:1694673406231&q=n%C3%A9crophilie&tbm=isch) par défaut, le _générateur_.
-
-### L'effet [Run-away](https://github.com/LordGrrr/Cube-Kicker/wiki/%C2%ABAnnexe%C2%BB#les-configuration-polaris%C3%A9es)
-![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/80ee1638-50e4-49c1-8415-8aeea5ded8dc)  
-
-[L'affaire Nahel MERZOUK](https://www.google.com/search?sca_esv=562398817&q=nahel&tbm=isch&source=lnms&sa=X&ved=2ahUKEwiepveIy4-BAxVdZaQEHQFSBQYQ0pQJegQICxAB&biw=1663&bih=881&dpr=1#imgrc=qDaqFMne64ohdM) et le complexe de Domination (cf. Gérald Darmanin, Emanuel Macron et le mdma a gogo).
-  
-**Force doit rester à la Loi** en fonction d'un contexte. L'arme ne sert qu'a une réponse **Direct** (cf.[ _Taxi driver_](https://en.wikipedia.org/wiki/Taxi_Driver)).
-  
-Le principe de Domination ramène ici l'Individu à son Corps, à sa Hiérarchie (type pyramidale) et doit s'effacer au **Profit** du _**Tronc-Commun**_ qui lui s'organise à l'Horizontal.
   
 </details> 
  
