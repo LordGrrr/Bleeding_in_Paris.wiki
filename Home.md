@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-19:16
+19:26
 lundi 18 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -81,7 +81,7 @@ En un mot comme en cent, Renaud Hericord, et par extension sa famille, sont de v
 Aucune suite dans les idées, aucun suivi, aucun debriefing, rien qui ne permette à une equipe, une boite d'evolué. L'un comme l'autre se sont comportés comme des prédateurs psycho-affectifs excessivement velléitaire, ne passant jamais à l'action sauf pour détruire, pour casser les efforts de patience.
 
  Bien que non-francaise, les possessions bourgeoises de la famille Hericord on, semblerait-il, ébloui cette jeune écervelée de l'époque (2014-2015) madame Guastella. Les amphétamines combinées à la médiocre qualité intellectuelle et culturel de Renaud dit l'avorton, on fait prendre racine à cette jeune femme persuader de vire son rêve, la plupart du temps "endormie" à coup d'ecstasy. Je l'ai connu alors que **son instinct et ses qualités humaines ne faisaient aucun doute.**
-Combien de fois les ai-je vu "défoncé" de la vieille au travail ou même encore "perchès", se prenant, il comme elle, pour les **leaders supérieurs** de leur petit environnement artisanal pseudo-professionnel bobolandais. Environnement dans lequel je n 'ai tenu que grâce à mes talent de "baby-sitter" et donc de bienveillance. Bienveillance qu'ils reconnaissent eux-mêmes, et à l'époque, n'être qu'une faiblesse. Je plein leurs enfants avec une telle mentalité.
+Combien de fois les ai-je vu "défoncé" de la vieille au travail ou même encore "perchés", se prenant, il comme elle, pour les **leaders supérieurs** de leur petit environnement artisanal pseudo-professionnel bobolandais. Environnement dans lequel je n 'ai tenu que grâce à mes talent de "baby-sitter" et donc de bienveillance. Bienveillance qu'ils reconnaissent eux-mêmes, et à l'époque, n'être qu'une faiblesse. Je plein leurs enfants avec une telle mentalité.
 
 Bien évidemment, j'ai tout de suite perçu que madame Paula Guastella n'avait guère loisir d'avoir un autre référenciel culturel que l'environnement direct et donc ultra-toxique, de Renaud Hericord. J'ai pu assisté à une augmentation _crescendo_ "des doses" dans leur mode de vie publique. Madame Paula Guastella n'a eu aucune chance d'y échapper. **Elle s'est littéralement fait _endoctriner_ à la manière d'une secte**. 
   
