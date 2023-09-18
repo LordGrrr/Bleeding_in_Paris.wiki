@@ -250,13 +250,7 @@ Extrait: [_Séquences sur les dieux et les inutiles d'Harari_ (3'17")](https://y
   
 </details>  
   
-##
 
-  
-</details> 
- 
-
-##
 
 <details>  
   
