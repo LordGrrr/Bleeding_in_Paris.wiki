@@ -26,7 +26,7 @@ Wikipédia](https://fr.wikipedia.org/wiki/Coluche)
 * Méprisant car vide dedans.
 * **Raciste et antisémite car sous-développés des interactions humaines depuis plusieurs générations**.
 * ... bref, que de la merde que je n'aurai de cesse de défoncer jusqu'à ma mort ;)  
-**_Un peu comme madame **Paula Guastella-Hericord (sale pute suceuse de bite)** qui a si bien épousé la Culture Franco-Hericordienne, donc macronienne._**  
+
   
 ![LB Photo Permis Conduire_small](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e5817370-43a9-443d-9384-b65a7168399b)
 
