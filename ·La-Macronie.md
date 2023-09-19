@@ -23,7 +23,7 @@ Les Bobos sont les enfants des Bourgeois. Ils comme elles sont:
 * Prétentieux par principe
 * Méprisant car vide dedans
 * Raciste car sous-développés des interactions humaine
-* ... bref, que de la merde ;)
+* ... bref, que de la merde ;)  
 _Un peu comme madame Paula Guastella-Hericord qui à si bien épousée la Culture Franco-Hericordienne, donc macronienne_
 ##
 * 22% du XXIème de cramé. (1/09/2023)  
