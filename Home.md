@@ -224,7 +224,7 @@ Mort par prévention administrative avant 18 ans ou les dégâts collatéraux de
   
 Le principe de Domination ramène ici l'Individu à son Corps, à sa Hiérarchie (type pyramidale) et doit s'effacer au **Profit** du _**Tronc-Commun**_ qui lui s'organise à l'Horizontal.
 
-###🦨   
+### 🦨   
 ###  Laurent ALEXANDRE
 ### 🦨 
 _L'homme qui éclipsait BHL!_  
