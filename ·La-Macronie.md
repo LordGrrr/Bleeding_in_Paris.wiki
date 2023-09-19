@@ -17,14 +17,14 @@ Wikipédia](https://fr.wikipedia.org/wiki/Coluche)
 **Les Bobos sont les enfants des Bourgeois (35~55 ans). Ils comme elles sont:**
 * Bohème / Sédentaire (antinomie)
 * Fonctionnaires / Libéraux (antinomie)
-* Mélangent leurs biais-esthétique de façon inesthétique à grand coup de barbituriques
+* Mélangent leurs biais-esthétiques de façon inesthétique à grand coup de barbituriques
 * Scolaire autant que grégaire (fonction grégaire lier à l'apprentissage au bas-âge)
 * Vaniteux avec très peu
 * Prétentieux par principe
 * Méprisant car vide dedans
-* Raciste car sous-développés des interactions humaine
+* Raciste car sous-développés des interactions humaines
 * ... bref, que de la merde ;)  
-_Un peu comme madame Paula Guastella-Hericord qui à si bien épousée la Culture Franco-Hericordienne, donc macronienne_
+_Un peu comme madame Paula Guastella-Hericord (sale pute) qui à si bien épousée la Culture Franco-Hericordienne, donc macronienne _
 ##
 * 22% du XXIème de cramé. (1/09/2023)  
 * Un véritable désert de **Larme**.  
