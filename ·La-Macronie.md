@@ -15,15 +15,16 @@ Wikipédia](https://fr.wikipedia.org/wiki/Coluche)
 # Macron ou le 1er Président des Bourgeois 
 ### Bourgeois: Idiot qui confond possession (matériel & immatériel) et intelligence.
 Les Bobos sont les enfants des Bourgeois. Ils comme elles sont:
-* Bohème / Sédentaire
-* Fonctionnaire / Libéraux
-* Mélangent leurs biais-esthétique de façon inesthétique
-* Scolaire autant que grégaire
+* Bohème / Sédentaire (antinomie)
+* Fonctionnaires / Libéraux (antinomie)
+* Mélangent leurs biais-esthétique de façon inesthétique à grand coup de barbituriques
+* Scolaire autant que grégaire (fonction grégaire lier à l'apprentissage au bas-âge)
 * Vaniteux avec très peu
 * Prétentieux par principe
 * Méprisant car vide dedans
 * Raciste car sous-développés des interactions humaine
 * ... bref, que de la merde ;)
+_Un peu comme madame Paula Guastella-Hericord qui à si bien épousée la Culture Franco-Hericordienne, donc macronienne_
 ##
 * 22% du XXIème de cramé. (1/09/2023)  
 * Un véritable désert de **Larme**.  
