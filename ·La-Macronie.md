@@ -23,7 +23,7 @@ Wikipédia](https://fr.wikipedia.org/wiki/Coluche)
 * Prétentieux par principe
 * Méprisant car vide dedans
 * Raciste car sous-développés des interactions humaines
-* ... bref, que de la merde ;)  
+* ... bref, que de la merde que je n'aurai de cess de défoncer jusqu'à ma mort;) (Laurent Beysson)  
 **_Un peu comme madame Paula Guastella-Hericord (sale pute) qui à si bien épousée la Culture Franco-Hericordienne, donc macronienne._**
 ##
 * 22% du XXIème de cramé. (1/09/2023)  
