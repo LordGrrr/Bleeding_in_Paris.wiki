@@ -23,7 +23,7 @@ Wikipédia](https://fr.wikipedia.org/wiki/Coluche)
 * Prétentieux par principe
 * Méprisant car vide dedans
 * Raciste car sous-développés des interactions humaines
-* ... bref, que de la merde que je n'aurai de cesse de défoncer jusqu'à ma mort;) 
+* ... bref, que de la merde que je n'aurai de cesse de défoncer jusqu'à ma mort;)  
 **_Un peu comme madame Paula Guastella-Hericord (sale pute) qui à si bien épousée la Culture Franco-Hericordienne, donc macronienne._**  
   
 ![LB Photo Permis Conduire_small](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/94aa12c6-f87a-4e04-8349-ff04116351dd)
