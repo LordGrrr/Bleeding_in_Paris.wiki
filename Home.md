@@ -223,9 +223,7 @@ Mort par prévention administrative avant 18 ans ou les dégâts collatéraux de
 **Force doit rester à la Loi** en fonction d'un contexte. L'arme ne sert qu'a une réponse **Direct** (cf.[ _Taxi driver_](https://en.wikipedia.org/wiki/Taxi_Driver)).
   
 Le principe de Domination ramène ici l'Individu à son Corps, à sa Hiérarchie (type pyramidale) et doit s'effacer au **Profit** du _**Tronc-Commun**_ qui lui s'organise à l'Horizontal.
-<details>  
-  
-<summary>Laurent ALEXANDRE (janvier 2019)</summary>  
+
    
 ### 🦨 Laurent ALEXANDRE 🦨 
 _L'homme qui éclipsait BHL!_  
@@ -251,14 +249,8 @@ Extrait: [_Séquences sur les dieux et les inutiles d'Harari_ (3'17")](https://y
 * ..
 ### En Un mot comme en Sang, BEYSSON accepte le combat verbale avec cette monsieur Merde ;)
   
-</details>  
-  
 
 
-<details>  
-  
-<summary> BoboLand où le Référenciel Optique.</summary>  
-  
 ## BoboLand _où le Référenciel Optique_
 ### Les planques à Bourgeois
 
@@ -268,6 +260,6 @@ Le Fachisme, le Nazisme où encore le Francisme ne sont que des doctrines du pas
 
 ### École Médecine et Ingénieur
 Une sélection dite de "[Darwin**isme**-naturelle](https://www.google.com/search?q=green+washing)" ou l'intellect n'est clairement pas mit en avant et ou l'environnement financier des parents avantage les moins pertinents. 
-</details>  
+
   
 
