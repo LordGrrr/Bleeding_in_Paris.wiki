@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-06:34
+06:36
 mardi 19 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -17,10 +17,12 @@ Wikipédia](https://fr.wikipedia.org/wiki/Coluche)
 Les Bobos sont les enfants des Bourgeois. Ils comme elles sont:
 * Bohème / Sédentaire
 * Fonctionnaire / Libéraux
+* mélangent leurs biais-esthétique de façon inesthétique
 * Scolaire autant que grégaire
 * Vaniteux avec très peu
 * Prétentieux par principe
 * Méprisant car vide dedans
+* Raciste car sous-développés des interactions humaine
 * ... bref, que de la merde ;)
 ##
 * 22% du XXIème de cramé. (1/09/2023)  
