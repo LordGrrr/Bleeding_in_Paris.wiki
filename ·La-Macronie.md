@@ -24,7 +24,7 @@ Wikipédia](https://fr.wikipedia.org/wiki/Coluche)
 * Méprisant car vide dedans
 * Raciste car sous-développés des interactions humaines
 * ... bref, que de la merde ;)  
-_Un peu comme madame Paula Guastella-Hericord (sale pute) qui à si bien épousée la Culture Franco-Hericordienne, donc macronienne _
+**_Un peu comme madame Paula Guastella-Hericord (sale pute) qui à si bien épousée la Culture Franco-Hericordienne, donc macronienne._**
 ##
 * 22% du XXIème de cramé. (1/09/2023)  
 * Un véritable désert de **Larme**.  
