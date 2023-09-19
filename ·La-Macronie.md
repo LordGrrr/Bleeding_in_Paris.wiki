@@ -12,7 +12,8 @@ Wikipédia](https://fr.wikipedia.org/wiki/Coluche)
 ### Un _Technocrate_, c'est quelqu'un qui te demande ce qu'il te manque pour t'expliquer comment t'en passer.
 
 ***
-
+# Macron ou le 1er Président des Bourgeois 
+Bourgeois: Idiot qui confond possession (matériel & immatériel) et intelligence.
 ##
 * 22% du XXIème de cramé. (1/09/2023)  
 * Un véritable désert de **Larme**.  
