@@ -14,17 +14,18 @@ Wikipédia](https://fr.wikipedia.org/wiki/Coluche)
 ***
 # Macron ou le 1er Président des Bourgeois 
 ### Bourgeois: Idiot qui confond possession (matériel et immatériel) avec intelligence.
+**Le 'bourgeois'** n'est ni plus ni moins qu'**une mentalité**. Il est le terreaux des différences optico-ésthétisues humaines, **la source de l'Eugénisme.**   
 **Les Bobos sont les enfants des Bourgeois (35~55 ans). Ils comme elles sont:**
 * Bohème / Sédentaire (antinomie)
 * Fonctionnaires / Libéraux (antinomie)
-* Mélangent leurs biais-esthétiques de façon inesthétique à grand coup de barbituriques
-* Scolaire autant que grégaire (fonction grégaire lier à l'apprentissage au bas-âge)
-* Vaniteux avec très peu
-* Prétentieux par principe
-* Méprisant car vide dedans
-* Raciste car sous-développés des interactions humaines
+* Mélangent leurs biais-esthétiques de façon inesthétique à grand coup de barbituriques.
+* Scolaire autant que grégaire (fonction grégaire lier à l'apprentissage au bas-âge réduis par les drogues de synthèse).
+* Vaniteux avec très peu.
+* Prétentieux par principe.
+* Méprisant car vide dedans.
+* **Raciste et antisémite car sous-développés des interactions humaines depuis plusieurs générations**.
 * ... bref, que de la merde que je n'aurai de cesse de défoncer jusqu'à ma mort ;)  
-**_Un peu comme madame Paula Guastella-Hericord (sale pute) qui a si bien épousé la Culture Franco-Hericordienne, donc macronienne._**  
+**_Un peu comme madame **Paula Guastella-Hericord (sale pute suceuse de bite)** qui a si bien épousé la Culture Franco-Hericordienne, donc macronienne._**  
   
 ![LB Photo Permis Conduire_small](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e5817370-43a9-443d-9384-b65a7168399b)
 
