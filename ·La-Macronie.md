@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-07:02
+07:14
 mardi 19 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -28,7 +28,8 @@ Wikipédia](https://fr.wikipedia.org/wiki/Coluche)
   
 ![LB Photo Permis Conduire_small](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e5817370-43a9-443d-9384-b65a7168399b)
 
-##
+## Macron n'est pas un leader politique
+### Il a toutes les caractéristiques d'un chef de Secte...  
 * 22% du XXIème de cramé. (1/09/2023)  
 * Un véritable désert de **Larme**.  
 * Le Vivant convertie en objet pour possédant et donc **jetable**.  
