@@ -14,7 +14,7 @@ Wikipédia](https://fr.wikipedia.org/wiki/Coluche)
 ***
 # Macron ou le 1er Président des Bourgeois 
 ### Bourgeois: Idiot qui confond possession (matériel et immatériel) avec intelligence.
-**Le 'bourgeois'** n'est ni plus ni moins qu'**une mentalité**. Il est le terreaux des différences optico-ésthétisues humaines, **la source de l'Eugénisme.**   
+**Le 'bourgeois'** n'est ni plus ni moins qu'**une mentalité**. Il est le terreaux des différences optico-esthétiques humaines, **la source de l'Eugénisme.**   
 **Les Bobos sont les enfants des Bourgeois (35~55 ans). Ils comme elles sont:**
 * Bohème / Sédentaire (antinomie)
 * Fonctionnaires / Libéraux (antinomie)
