@@ -13,7 +13,7 @@ Wikipédia](https://fr.wikipedia.org/wiki/Coluche)
 
 ***
 # Macron ou le 1er Président des Bourgeois 
-### Bourgeois: Idiot qui confond possession (matériel & immatériel) et intelligence.
+### Bourgeois: Idiot qui confond possession (matériel et immatériel) avec intelligence.
 **Les Bobos sont les enfants des Bourgeois (35~55 ans). Ils comme elles sont:**
 * Bohème / Sédentaire (antinomie)
 * Fonctionnaires / Libéraux (antinomie)
