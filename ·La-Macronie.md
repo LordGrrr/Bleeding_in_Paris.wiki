@@ -25,7 +25,8 @@ Wikipédia](https://fr.wikipedia.org/wiki/Coluche)
 * Raciste car sous-développés des interactions humaines
 * ... bref, que de la merde que je n'aurai de cesse de défoncer jusqu'à ma mort;) 
 **_Un peu comme madame Paula Guastella-Hericord (sale pute) qui à si bien épousée la Culture Franco-Hericordienne, donc macronienne._**  
-
+  
+![LB Photo Permis Conduire_small](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/94aa12c6-f87a-4e04-8349-ff04116351dd)
 ##
 * 22% du XXIème de cramé. (1/09/2023)  
 * Un véritable désert de **Larme**.  
@@ -34,7 +35,7 @@ Wikipédia](https://fr.wikipedia.org/wiki/Coluche)
 * Une conscience de Nous-tous qui se nourrie de l'émotion des autres sous forme d'Élite Vampirisant les rêves, les envies, les idées, et toute forme de notion humaine qui tiennent à cœur.  (cf. Amphétamine, mdma, et toute sorte de trucs qui défonce la gueule).
 * **Un ensemble individuel d'usurpateurs-socio-affectif, alias BOBOLAND.**  
  
-![LB Photo Permis Conduire_small](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/94aa12c6-f87a-4e04-8349-ff04116351dd)
+
   
 [![info-jdd-pourquoi-emmanuel-macron-a-change-de-slogan-de-campagne-sur-son-affiche-officielle](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/74828ba2-c79a-45e6-9c08-ab6328edd85f)  
 Menteur psycho-actif](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/IV.-M%C3%A9thode-Bizarre#menteur-psycho-actif--intelligent)  
