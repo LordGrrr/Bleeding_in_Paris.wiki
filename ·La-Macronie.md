@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-06:53
+07:02
 mardi 19 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -63,7 +63,7 @@ N'ayant aucun pouvoir constitutionnel, La Macronie n'a comme seule fonction de g
 ### Doxas errantes dans les psychés _mâles_ rangées
 * "Qui ne dit rien consent." (Tais-toi et fait ce qu'on te dit)
 * * A ne pas confondre  avec un "accord tacite " (sous-entendu, pour l'instant,  JE n'es (Jeunet) rien à dire...,etc.)[je n'A.I.] PUNTO FINAL.
-* "Caché moi ce sein que je ne serais voir." (derrière le rideau)
+* "Caché moi ce sein que je ne serais voir." (dégueulasserie derrière le rideau)
 * "Mettre la poussière sous le tapis." (Pas vu pas pris)
 * "Politique de la terre-brulée." (C'est comme ça et pas autrement)
 * "Une _bonne_ guerre, ça relance l'économie." (Pourquoi ? Y aurait-il un problème avec l'économie ?)
