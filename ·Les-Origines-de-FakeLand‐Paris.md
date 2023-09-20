@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-15:36
-mercredi 13 septembre 2023 (UTC+2)
+10:13
+mercredi 17 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 ## La jeunesse de la Haute Société, alias la [Société Rally](https://fr.wikipedia.org/wiki/Rallye_(soir%C3%A9e))
@@ -89,7 +89,7 @@ Official Trailer](https://youtu.be/G-eI5oLlIeY?si=ySBpTL2SqLq93kfy)
 
 ## 💊 Impossible sans drogue de Synthèse 💊
 ### 😞 A force de prendre des drogues de synthèse, les chem-sexeur-hétéro-mâle ne savent plus comme tirer plaisir de leur "bite".
-Allant jusqu'à la détruire et devenant de vrais monstres sociaux en vieillissant, ces messieurs en viennent à torturer la chaire de l'autre, de madame. Le GHB faisant black-out du souvenir et l'ecstasy offrant à madame une jouissance artificiel, un plaisir coupable.  
+Allant jusqu'à la détruire et devenant de vrais monstres sociaux en vieillissant, ces messieurs en viennent à torturer la chaire de l'autre, de madame. Le GHB faisant black-out du souvenir et l'ecstasy offrant à madame une jouissance artificiellement déclenchée, un plaisir coupable.  
 Mr Connard: "Avoue que tu aimes avoir mal! Hein qu'elles aiment ça?" 💀  
   
 [![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/8aacd54a-31cf-48d1-8c23-e2557f2fcf3c)  
