@@ -1,14 +1,14 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-10:13
+10:17
 mercredi 17 septembre 2023 (UTC+2)
 Heure (Paris)
 ```
 ## La jeunesse de la Haute Société, alias la [Société Rally](https://fr.wikipedia.org/wiki/Rallye_(soir%C3%A9e))
 Un conditionnement prévu pour ne pas voir Le patrimoine des Familles partir en confetti. Les jeunes de la haute société matérialiste étant devenus pour la plupart hors de contrôle (Alias les Quarantenaires. c.f. Drogues de Synthèse ruinant leur apprentissage).  
 
-## Pour les plus _Trash_, alias les Moyens Hauts, une stratégie c'est imposée.
+## Pour les plus _Trash_, une stratégie c'est imposée.
 **Ces messieurs de la _Trash_ semblent avoir trouver une faille psycho-sexuelle chez madame.** 
 ### Exemple de Famille Trash: Les Hericord _de la côte d'Azur_.
 [Madame: **Haut Fonctionnaire**](https://pariscotedazur.fr/archives/article/1273).  
