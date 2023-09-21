@@ -2,7 +2,7 @@
 ```ruby
 Last update:
 07:16
-mardi 19 septembre 2023 (UTC+2)
+mardi 19 septembre 2023 (UTC+2) 
 Heure (Paris)
 ```
 # Welcome to the Bleeding_in_Paris wiki!
