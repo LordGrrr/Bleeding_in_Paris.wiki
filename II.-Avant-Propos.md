@@ -15,3 +15,4 @@ Le domaine de la chair ne connait pas le mensonge...
 ## Énergie Nucléaire
 
 Question: Est-il pertinent de mettre du **plutonium** dans une central nucléaire?
+(c.f. le MOAX et [Fukushima](https://www.google.com/search?q=fukushima))
