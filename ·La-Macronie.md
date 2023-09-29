@@ -140,6 +140,6 @@ Dans tous les cas, l'Institut d'ethnologie ayant fermé ses portes en 1968 et Mo
 Heureusement, Beysson est là et puis c'est tout...  
 _(update 2023)_ 
 
-**Make my day and more to come...**  
+**Make my day and more to come...**  (traduction: Plus tu m'emmerdes, plus je te chie dessus, sous-entendu, avec mon cul.)
 _**LordGrrr**_ 
 
