@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-12:16
-dimanche 17 septembre 2023 (UTC+2)
+01:36
+mardi 3 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
 ## Physiologie avant Psychologie
@@ -48,7 +48,8 @@ Une fois l'Inter psyché-conscience bien _**défoncé**_, [**Volonté**](https:/
 Bien sûr, si l'individu est placé socialement à un poste hiérarchiquement dominant, ses subalternes auront pour charge de compenser les manquements dans les directives.  
 Par-contre, si il occupe un poste sédentaire, ses automatismes lui permettrons d'assurer un travail régulier voir constant, au détriment d'une perte de créativité totale.
 
-> Si il est s.d.f., l'individu ne pourra faire appel à son propre souvenir pour comprendre comment il a fait pour en arriver là...
+Dans tout les cas, le menteur psycho-actif est un prédateur social dénuer de compassion et sans la moindre empathie, simulant les émotions humaines en réponse à ses interactions sociales.  
+**_Il sait parfaitement s'identifier à l'objet du désir de l'autre_ [(Roland Gori)](https://youtu.be/2FEtiA18lZU?si=3HF7wfukdNLvAYm4).**
 
 Le reste n'est que Nature Ancestrale...
 
