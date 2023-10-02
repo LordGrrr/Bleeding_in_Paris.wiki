@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-22:19
-dimanche 17 septembre 2023 (UTC+2)
+01:47
+mardi 3 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
 ##
@@ -84,7 +84,7 @@ Bonne chance pour certains plus que d'autres.
 ### La cible doit au minimum être d'une génération en dessous de la sienne (± 10~15 ans). 
 _Où alors être vraiment bien cramé du ciboulot_ 
   
-Tricotez avec elle un chouilla le temps de s'emmêler passablement.  
+Tricotez avec lui un chouilla le temps de s'emmêler passablement.  
   
 Quand vous sentez l'emmêlage psychique effectif,  posez lui une question à laquelle vous n'auriez aucun problème pour y répondre. Exemple: _"Quel âge avez vous?"_  
 Si il refuse de répondre, répondez pour vous même.  
