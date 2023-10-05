@@ -14,7 +14,7 @@ Heure (Paris)
 ### Dans l'ensemble:
 **Il n'y a pas de gentil n'y de méchant. Il n'y a que des mauvais comportements.**  
 > ⚠️ Attention toutefois aux **imposteurs**, alias aux parasites sociaux. C.à.d. aux arnaqueurs psycho-sociaux.  
-> cf.: [(Roland Gori - La fabrique des imposteurs.)](https://youtu.be/2FEtiA18lZU?si=UgXJMPysV894FZhi)
+> cf. [Roland Gori - La fabrique des imposteurs.](https://youtu.be/2FEtiA18lZU?si=UgXJMPysV894FZhi)
 
 
 ## Annonce du [ le Livre de Les Nuls](https://www.amazon.fr/Nuls-livre/dp/2226048847):  
