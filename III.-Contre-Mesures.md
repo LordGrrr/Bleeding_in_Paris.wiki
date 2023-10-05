@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-01:47
-mardi 3 octobre 2023 (UTC+2)
+06:14
+jeudi 5 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
 ##
@@ -72,9 +72,9 @@ Coucou Bleeders. La psychologie N'est PAS le sujet.
 ### Ne pas dire à l'autre ce qu'il doit faire ou même encore ce qu'il doit ÊTRE.
 Bonne chance pour certains plus que d'autres.
 ##
-### Les 4B-1
+### Les 4B de Boboland
 * Bestiale (Propulsé par Nature)
-* **non-Bâtard (Absence de mélange)** & **Bâtard (mélange des biais-esthétiques.)**
+* Bâtard (mauvais mélange des biais-esthétiques)
 * Barbare (Sauvagerie Organisée)
 * Belliqueux (Qui aime la guerre)
   
