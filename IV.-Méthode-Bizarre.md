@@ -1,10 +1,15 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-02:30
+02:37
 jeudi 5 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
+
+## Cheminer par Conscience _(Consciensiser)_
+_Consciensiser_ permet à **soi-même** de stabiliser plein de combinaisons inhérentes à **sa propre** Psyché.
+
+##
 ![paula-fede et la France drawio](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/2ae74ba7-8cf2-4bcc-840f-39c9048b1295)
 
 ## Physiologie avant Psychologie
