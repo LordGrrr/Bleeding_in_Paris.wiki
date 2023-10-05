@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-06:20
+06:43
 jeudi 5 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -28,7 +28,8 @@ Heure (Paris)
 du même ordre:
 * **Le Conseil n'est pas Payeur.**
 * **Les Promesses n'Engagent que ceux qui y Croient.**  
-> **Du coup, un tiens vaut mieux que deux tu l'auras...**  
+> **Du coup, un tiens vaut mieux que deux tu l'auras car pierre qui roule n'amasse pas mousse tend et si bien que tant va la cruche qu' à la fin elle se casse...**  
+> p.s.: Il ne faut pas vendre la peau de l'ours car il en a besoin pour Vivre!  
 ##
 
 
