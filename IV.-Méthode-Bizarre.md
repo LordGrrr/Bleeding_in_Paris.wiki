@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-05:48
+05:51
 jeudi 5 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -16,8 +16,8 @@ Above you can see Paula and Federica.
 ## Cheminer par Conscience _(Consciensiser)_
 _Consciensiser_ permet à **soi-même** de stabiliser plein de combinaisons inhérentes à **sa propre** Psyché.
 
-##
-![paula-fede et la France drawio](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/5c6c3c69-5e19-487a-affa-2f6b27f55b9a)
+## Paula, Federica et la France
+![paula-fede et la France drawio](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/8cbb9857-4912-4640-8c71-0c3e320442dd)
 
 
 ## Physiologie avant Psychologie
