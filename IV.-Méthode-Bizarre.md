@@ -1,10 +1,12 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-01:36
-mardi 3 octobre 2023 (UTC+2)
+02:30
+jeudi 5 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
+![paula-fede et la France drawio](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/2ae74ba7-8cf2-4bcc-840f-39c9048b1295)
+
 ## Physiologie avant Psychologie
 ```ruby
                  <Cosmos>
