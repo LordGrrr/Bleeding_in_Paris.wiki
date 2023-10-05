@@ -44,7 +44,7 @@ L'**Interprétation** avec absence de vérification où tout simplement avec imp
 **Le Dégoût** 
 ### Face au Dégoût
 Il nous faudra garder **la Raison**. C.à.d. par **le** cheminement _(masculin)_ et **la** déduction _(féminin)_ .
-> Déduction en opposition à l'induction. _Qui induit le cheminement à autrui_.
+> Déduction en opposition à Induction. _Qui induit le cheminement à autrui_.
 ## Hiérachie _Pyramidale_ et Hiérachie Horizontal
 ![triangle_cercle drawio](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/7e141b10-199c-4f06-b84e-80750d2ffc99)  
 ### [Nexus x3](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/II.-G%C3%A9om%C3%A9trie--Nexus-Spirit#nexus-minimal)
