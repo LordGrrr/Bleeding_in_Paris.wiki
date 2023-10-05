@@ -6,7 +6,7 @@ jeudi 5 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
 ## La Méthode Bizarre
-Un ensemble de cuisine et de jardinage...  
+Un ensemble de **cuisine** et de **jardinage**...  
 ##
 [street map view](https://maps.app.goo.gl/xEJqJTTiZY3WcvMn6)  
 ![20231002_152406](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/97247dd7-9c2d-4845-b724-c9ba2fecd062)  
