@@ -17,7 +17,7 @@ Above you can see Paula and Federica.
 _Consciensiser_ permet à **soi-même** de stabiliser plein de combinaisons inhérentes à **sa propre** Psyché.
 
 ##
-![paula-fede et la France drawio](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/6806445c-45b8-49e2-94c1-f71cbd5f115f)
+![paula-fede et la France drawio](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/5c6c3c69-5e19-487a-affa-2f6b27f55b9a)
 
 
 ## Physiologie avant Psychologie
