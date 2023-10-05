@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-05:37
+05:39
 jeudi 5 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -25,8 +25,6 @@ _Consciensiser_ permet à **soi-même** de stabiliser plein de combinaisons inh�
                  <Cosmos>
                     │○│
 <<Physiologie> ── <Psyché> ── <Psychologie>>
-                    │○│
-                <L'Humain>
                     │○│
                 <Le Vivant>
                     │○│
