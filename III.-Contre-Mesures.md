@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-06:18
+06:20
 jeudi 5 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
@@ -13,7 +13,8 @@ Heure (Paris)
 ##
 ### Dans l'ensemble:
 **Il n'y a pas de gentil n'y de méchant. Il n'y a que des mauvais comportements.**  
-> ⚠️ Attention toutefois aux **imposteurs**, alias aux parasites sociaux. C.à.d. aux arnaqueurs psycho-sociaux. [(Roland Gori - La fabrique des imposteurs.)](https://youtu.be/2FEtiA18lZU?si=UgXJMPysV894FZhi)
+> ⚠️ Attention toutefois aux **imposteurs**, alias aux parasites sociaux. C.à.d. aux arnaqueurs psycho-sociaux.  
+> cf.: [(Roland Gori - La fabrique des imposteurs.)](https://youtu.be/2FEtiA18lZU?si=UgXJMPysV894FZhi)
 
 
 ## Annonce du [ le Livre de Les Nuls](https://www.amazon.fr/Nuls-livre/dp/2226048847):  
