@@ -396,8 +396,4 @@ je promets
 
 </details>  
 
-##
-# LordGrrr the Gamer
-  
-![passeport](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/f666ae32-764a-4c4b-aada-e7ebef182fff)  
 
