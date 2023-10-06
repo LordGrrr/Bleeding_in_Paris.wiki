@@ -11,7 +11,6 @@ Un ensemble de **cuisine** et de **jardinage**...
 [Street map view](https://maps.app.goo.gl/xEJqJTTiZY3WcvMn6)  
 ![20231002_152406](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/97247dd7-9c2d-4845-b724-c9ba2fecd062)  
 **Kwonledge + Action = Power**  
-Above you can see Paula and Federica.  
 
 ## Cheminer par Conscience _(Consciensiser)_
 _Consciensiser_ permet à **soi-même** de stabiliser plein de combinaisons inhérentes à **sa propre** Psyché.
