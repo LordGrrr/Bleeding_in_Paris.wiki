@@ -18,7 +18,7 @@ _Consciensiser_ permet à **soi-même** de stabiliser plein de combinaisons inh�
 > 📝 En opposition à **Conscientiser** (verbe transitif): _Faire prendre conscience à (qqn)._  
 > ⚠️ Attention au **Prosélytisme** (nom masculin): _Zèle déployé pour faire des prosélytes, recruter des adeptes._  
 
-## Paula, Federica et la France
+## ❤️ Paula, Federica et la France
 ![paula-fede et la France drawio](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/bfdef593-c5ad-4534-b782-add21f4403c2)
 
 ## Physiologie avant Psychologie
