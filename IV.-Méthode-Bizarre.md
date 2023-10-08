@@ -10,14 +10,14 @@ Un ensemble de **cuisine** et de **jardinage**...
 [Street map view](https://maps.app.goo.gl/xEJqJTTiZY3WcvMn6)  
 ![20231002_152406](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/97247dd7-9c2d-4845-b724-c9ba2fecd062)  
 **Kwonledge + Action = Power**  
-Above Paula (if she wasn't dead brain) and **Federica**
+Above Paula and **Federica**
 ## Cheminer par Conscience _(Consciensiser)_
 _Consciensiser_ permet à **soi-même** de stabiliser plein de combinaisons inhérentes à **sa propre** Psyché.
 
 > 📝 En opposition à **Conscientiser** (verbe transitif): _Faire prendre conscience à (qqn)._  
 > ⚠️ Attention au **Prosélytisme** (nom masculin): _Zèle déployé pour faire des prosélytes, recruter des adeptes._  
 
-## Paula, Federica ❤️ et la France
+## Paula, Federica et la France
 ![paula-fede et la France drawio](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/bfdef593-c5ad-4534-b782-add21f4403c2)
 
 ## Physiologie avant Psychologie
