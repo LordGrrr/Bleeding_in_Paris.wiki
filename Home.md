@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-16:03
+16:04
 lundi 30 octobre 2023 (UTC+2) 
 Heure (Paris)
 ```
@@ -21,7 +21,7 @@ Je prône une **destruction** de la France Macronienne xénophobe et Eugéniste.
 <summary>📦📦📦📦</summary>  
   
 📦 **Protection** de l'école élémentaire **contre** l'Administration.  
-* 📦 Préserver le développement des enfants en protégeant les mamans des pollutions environnementales et des sex-chemers.
+* 📦 Préserver le développement des enfants en protégeant les mamans des pollutions environnementale, des sex-chemers, ...
 * 📦 Privilégier les interactions filles-garçons avant la puberté.
 * 📦 Éduquer la jeunesse sur les erreurs du passé:
 * * Collaboration pendant l'occupation Nazi (Vichy).
