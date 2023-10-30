@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-01:00
-mardi 3 octobre2023 (UTC+2) 
+16:03
+lundi 30 octobre 2023 (UTC+2) 
 Heure (Paris)
 ```
 # Welcome to the Bleeding_in_Paris wiki!
@@ -13,7 +13,7 @@ _**It's gonna be bloody!**_
   
 ## Avant-Propos
 
-Je prône une **destruction** de la France Macronienne et Eugéniste. Avec elle, **le démontage de la Vème république** qui à malheureusement laissée passé la Macronie.  
+Je prône une **destruction** de la France Macronienne xénophobe et Eugéniste. Avec elle, **le démontage de la Vème république** qui à malheureusement laissée passé la Macronie.  
 **Sauvons ce qu'il reste par _package_ 📦**
   
 <details>  
@@ -21,6 +21,12 @@ Je prône une **destruction** de la France Macronienne et Eugéniste. Avec elle,
 <summary>📦📦📦📦</summary>  
   
 📦 **Protection** de l'école élémentaire **contre** l'Administration.  
+* 📦 Préserver le développement des enfants en protégeant les mamans des pollutions environnementales.
+* 📦 Privilégier les interactions filles-garçons avant la puberté.
+* 📦 Éduquer la jeunesse sur les erreurs du passé:
+* * Collaboration pendant l'occupation Nazi (Vichy).
+* * Les méfaits du colonialisme (ex: guerre d'Algérie et les anciens collabos).
+* * ...  
   
 📦 **Séparation** des Familles possédantes et des contenus Médias, séparation du Hardware et du Software.    
   
