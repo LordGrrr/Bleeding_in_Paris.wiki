@@ -6,7 +6,7 @@ jeudi 5 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
 ##
-### A force de dire à l'autre ce que l'on pense qu'il veut entendre, on en fini que par se leurrer soi-même (c.f. [Menteurs Psycho-Actifs](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/IV.-M%C3%A9thode-Bizarre#menteur-psycho-actif--intelligent)).
+### A force de dire à l'autre ce que l'on pense qu'il veut entendre, on en fini par ne leurrer que soi-même (c.f. [Menteurs Psycho-Actifs](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/IV.-M%C3%A9thode-Bizarre#menteur-psycho-actif--intelligent)).
 ##
 ### Le regard de l'autre n'_EXISTE_ pas. C'est une Construction.
 ### Le Regard de l'autre est une Sensation. Ça, ça _EXISTE_.
