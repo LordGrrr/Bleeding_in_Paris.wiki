@@ -21,7 +21,7 @@ Je prône une **destruction** de la France Macronienne xénophobe et Eugéniste.
 <summary>📦📦📦📦</summary>  
   
 📦 **Protection** de l'école élémentaire **contre** l'Administration.  
-* 📦 Préserver le développement des enfants en protégeant les mamans des pollutions environnementales.
+* 📦 Préserver le développement des enfants en protégeant les mamans des pollutions environnementales et des sex-chemers.
 * 📦 Privilégier les interactions filles-garçons avant la puberté.
 * 📦 Éduquer la jeunesse sur les erreurs du passé:
 * * Collaboration pendant l'occupation Nazi (Vichy).
