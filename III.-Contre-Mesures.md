@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-06:43
-jeudi 5 octobre 2023 (UTC+2)
+16:18
+lundi 10 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
 ##
@@ -53,6 +53,8 @@ Sinon, ca va? Et si oui, ca ne va pas?
 ##
 ### Je fais ce que je VEUX à l'intérieur de ce que je PEUX.
 Faut-il le préciser?
+
+> La liberté des uns s'arrête là ou commence celle des autres.
 ##
 ### Réfléchir ce que tu ne connais pas et mettre à jour le reste.
 _"J'ai gagné au LoTo."_
