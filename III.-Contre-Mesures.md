@@ -32,8 +32,8 @@ du même ordre:
 > p.s.: Il ne faut pas vendre la peau de l'ours car il en a besoin pour Vivre!  
 ##
 
-### Salope Sadique
-Qui prend plaisir à retirer sa dignité à autrui
+### Salope Sadique (SS)
+Qui prend plaisir à retirer sa dignité à autrui.
 ##
 ### Les petits cerveaux jugent plus qu'ils ne réfléchissent.
 Sous-entendu pas besoin de demander au réel, de faire appel au principe de réalité.  
