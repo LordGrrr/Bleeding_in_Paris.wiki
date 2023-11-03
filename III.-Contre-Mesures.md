@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-16:18
-lundi 10 octobre 2023 (UTC+2)
+10:14
+vendredi 3 novembre 2023 (UTC+2)
 Heure (Paris)
 ```
 ##
@@ -32,7 +32,8 @@ du même ordre:
 > p.s.: Il ne faut pas vendre la peau de l'ours car il en a besoin pour Vivre!  
 ##
 
-
+### Salope Sadique
+Qui prend plaisir à retirer sa dignité à autrui
 ### Les petits cerveaux jugent plus qu'ils ne réfléchissent.
 Sous-entendu pas besoin de demander au réel, de faire appel au principe de réalité.  
 So Call: La paresse Intellectuelle.
