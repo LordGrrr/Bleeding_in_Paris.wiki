@@ -4,6 +4,9 @@ Last update:
 15:13 lundi 16 octobre 2023 (UTC+2)
 Heure (Paris)
 ```
+
+Macron, tu pues du cul.
+
 ## La Méthode Bizarre
 Un ensemble de **cuisine** et de **jardinage**...  
 ##
