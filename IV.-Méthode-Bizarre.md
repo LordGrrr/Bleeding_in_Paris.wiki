@@ -1,11 +1,12 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-15:13 lundi 16 octobre 2023 (UTC+2)
+09:32
+samedi 11 novembre 2023 (UTC+1)
 Heure (Paris)
 ```
 
-Macron, tu pues du cul.
+Macron, tu pues du cul parce que tu n'est qu'une petite merde de trou du cul.
 
 ## La Méthode Bizarre
 Un ensemble de **cuisine** et de **jardinage**...  
