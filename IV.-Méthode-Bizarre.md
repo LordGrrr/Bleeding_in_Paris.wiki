@@ -6,7 +6,7 @@ samedi 11 novembre 2023 (UTC+1)
 Heure (Paris)
 ```
 
-_"Macron, tu pues du cul parce que tu n'est qu'une petite merde de trou du cul."_
+_"Macron, tu pues du cul parce que tu n'est qu'une petite merde de trou du cul."_  
 Redonne moi ma bien-aimée, s'il te plait connard.  
 L.B.
 
