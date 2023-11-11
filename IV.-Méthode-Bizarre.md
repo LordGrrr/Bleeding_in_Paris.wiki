@@ -7,6 +7,8 @@ Heure (Paris)
 ```
 
 _"Macron, tu pues du cul parce que tu n'est qu'une petite merde de trou du cul."_
+Redonne moi ma bien-aimée, s'il te plait connard.
+L.B.
 
 ## La Méthode Bizarre
 Un ensemble de **cuisine** et de **jardinage**...  
