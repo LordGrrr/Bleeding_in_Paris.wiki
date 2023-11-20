@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-17:24
-mardi 19 septembre 2023 (UTC+2)
+16:02
+lundi 20 novembre 2023 (UTC+1)
 Heure (Paris)
 ```
 
@@ -13,6 +13,7 @@ Wikipédia](https://fr.wikipedia.org/wiki/Coluche)
 
 ***
 # Macron ou le 1er Président des Bourgeois 
+## _Un collectif de parasites psycho-sociaux_
 ### Bourgeois: Idiot qui confond possession (matériel et immatériel) avec intelligence.
 
 **Le 'bourgeois'** n'est ni plus ni moins qu'**une mentalité**. Il est le terreaux des différences optico-esthétiques humaines, **la source de l'Eugénisme.**   
