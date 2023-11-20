@@ -5,6 +5,9 @@ Last update:
 vendredi 3 novembre 2023 (UTC+2)
 Heure (Paris)
 ```
+
+![Goldorak_stategie drawio](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/88eb684f-1056-4508-8e8a-123d788dfbee)
+
 ##
 ### A force de dire à l'autre ce que l'on pense qu'il veut entendre, on en fini par ne leurrer que soi-même (c.f. [Menteurs Psycho-Actifs](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/IV.-M%C3%A9thode-Bizarre#menteur-psycho-actif--intelligent)).
 ##
