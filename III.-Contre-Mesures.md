@@ -5,6 +5,33 @@ Last update:
 lundi 20 novembre 2023 (UTC+2)
 Heure (Paris)
 ```
+<details>
+
+<summary>Les ennemies (Personne qui est hostile et cherche à nuire (à qqn))</summary>
+
+![gg54](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/220aea33-da81-4aab-bfe7-a02a8db32954)
+![gg55](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/60f1d2a1-3af5-4a90-9a83-23ac2799e16c)
+![gg56-1](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/3ab699e5-0f2f-45be-af00-16b166bf265c)
+![gg56-2](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/7d9b3414-b299-4331-acca-7779b0d979d4)
+![gg57](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/df800380-c175-46f6-92f0-fe24b2d14682)
+![gg58](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/da860341-f1df-4a05-aef4-9ae2d5fbaa2b)
+![gg59](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/d8f1a547-28a2-48f9-a179-f2d070095a2c)
+![gg61](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/06559ecf-99a1-401b-b772-8204c4266eb4)
+![gg62](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/f7574d00-fb5f-483d-a8b0-0b603bac7915)
+![gg63](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/60b61789-9f66-41ec-8a63-f2ac4786850a)
+![gg64](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/6dfac1b4-701a-40d2-ae82-7cb8830ebeb5)
+![gg65](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/c320415f-61c2-4da9-bf95-41e81147f51a)
+![gg66](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/853bc329-614e-4cd7-baa6-837a5566c78a)
+![gg67-1](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/71a6d3d1-4d1b-4800-b5b7-a004ddf51fa3)
+![gg67-2](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/efff6ac4-5e82-413a-9458-8a708bc75232)
+![gg68](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/62a9503f-bf99-4d51-b042-0f90d412e190)
+![gg69](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/f14745dd-c40f-4889-a568-650eab645b5b)
+![gg70](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/ecdd5de4-10e5-4bea-93ca-107bd8ec0952)
+![gg71](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/c1560bfe-97d1-4cfc-aeba-88917b5e7308)
+![gg73](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/310f8680-f0a3-47bd-a3f6-bf672aa2ee2e)
+
+</details>
+
 
 ![Goldorak_stategie drawio](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/88eb684f-1056-4508-8e8a-123d788dfbee)
 
