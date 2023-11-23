@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-15:24
-dimanche 12 novembre 2023 (UTC+2) 
+03:13
+jeudi 23 novembre 2023 (UTC+1) 
 Heure (Paris)
 ```
 # Welcome to the Bleeding_in_Paris wiki!
@@ -231,12 +231,27 @@ Mort par prévention administrative avant 18 ans ou les dégâts collatéraux de
   
 Le principe de Domination ramène ici l'Individu à son Corps, à sa Hiérarchie (type pyramidale) et doit s'effacer au **Profit** du _**Tronc-Commun**_ qui lui s'organise à l'Horizontal.
 
-### 🦨   
-###  Laurent ALEXANDRE
-### 🦨 
-_L'homme qui éclipsait BHL!_  
-### _Ou comment passé de l'auto-réflectif au transitif sans prendre de gants._  
+## État tueur _(Time-Stamp: Octobre 2023)_ Couverture médiatique
+![encore une connerie](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/a76c5e43-0168-41bd-baf4-24084b2a1f4c)
+
+### Analyse:  
+* **"Intégralement voilée":** En gros dans le titre bien gras.
+* **"affirmant que « tout allait péter »:"** en tout petit bien discret. Aucune menace de le faire soi-même. Juste une femme très inquiète plongée dans une angoisse de son époque. 
+
+### Conclusion:  
+Les Eugénistes xénophobes et anthropocentristes ne sont que des sac de merde rempli de merde.
+
+Au passage, pendant le 2ème confinement géré catastrophiquement par la Macronie: ["Cheval mutilé"](https://larevuedesmedias.ina.fr/chevaux-mutiles-enquete-mensonge-psychose)  
   
+***Bref, la revanche des avortons commence à faire beaucoup trop de dégâts dans notre Culture moribondes.***
+##
+##  🦨 Laurent ALEXANDRE 🦨
+### _L'eugénisme_ caché derrière le _transhumanisme_
+Transhumanisme, cf. Steve Austin ![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/eda1802c-a91a-401e-8929-60b8b05e7b08)  
+### Alias _L'homme qui éclipsait BHL!_  
+**_Ou comment passé de l'auto-réflectif au transitif sans prendre de gants._** 
+
+
 ![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b968fcd7-a1ec-433c-a557-474e83912aeb)  
   
 ☠️ De jeunes _demi-[dieux](https://youtu.be/yLGS4nJy070?si=phwp0surlq6SmE0d)_ asservi aux et par de vieux chnoques cinoques et mystificateurs ☠️  
