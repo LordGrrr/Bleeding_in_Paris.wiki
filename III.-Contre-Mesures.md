@@ -1,10 +1,27 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-01:49
-lundi 21 novembre 2023 (UTC+2)
+05:30
+lundi 26 novembre 2023 (UTC+1)
 Heure (Paris)
 ```
+
+## Zgoui-Zgoui de destruction de Paula pour faire chier Laurent
+Tool set:
+```
+Unités Carbonés:
+ Max Coisne => Commande de disruption (x2)
+     a. "c'est ca!"
+     b. "Propre!"
+ Alexandra l'ex logeuse de Federica => Commande de foutre le 'why' (x2)
+     a. "Ca c'est ce que tu crois!"
+     b. "J'aimerai bien voir ça!"
+ Renault Hericord => commande d'action sur Paula (x1).
+     a. "Il en a plus rien à foutre" (sous-entendu BEYSSON Laurent)
+ Greg le poto de Renaud => Commande de patienter pour action sur Paula (x1).
+     b. "Ca marche!"
+```
+
 <details>
 
 <summary>Les ennemies (Personne qui est hostile et cherche à nuire (à qqn))</summary>
