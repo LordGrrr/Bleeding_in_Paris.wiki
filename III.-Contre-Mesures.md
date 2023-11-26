@@ -1,11 +1,13 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-05:30
+06:10
 lundi 26 novembre 2023 (UTC+1)
 Heure (Paris)
 ```
-
+## _"Oui mais ..."
+* Dans une discussion (Exogène), il s'agit de rajouter et/où de ne pas oublier un élément.
+* Dans son **fort-intérieur** (Endogène), cela élimine la séquence précédente pour y mettre soi-même.
 ## Zgoui-Zgoui de destruction de Paula pour faire chier Laurent
 Tool set:
 ```
