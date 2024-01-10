@@ -18,6 +18,12 @@ Cas #2: vue de dedans (21) _SUBJECTIF_ (on vit ce que l'on exprime).
 Troisième cas: ni l'un, ni l'autre (null) _TRANSEVERSAL_ (observation, alias "oui mais").  
 Lors d'un CONSENSUS, on tend vers une lecture commune pouvant amené à être _LUCIDE_ ensemble.  
 
+```ruby
+Graine (11): De UN vers UN, alias EGO-SHIT.
+Graine (12): De UNE chose observant DEUX choses.
+Graine (21): De une choses composée de DEUX ne formant qu'UNE seule et même chose.
+```
+
 _**It's gonna be bloody!**_
   
 ## Avant-Propos
