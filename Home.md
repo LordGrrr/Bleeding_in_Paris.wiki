@@ -10,6 +10,10 @@ Heure (Paris)
   
 <summary>Tête de Livre</summary>  
 
+## Partie RÉALISTE
+L'inertie est une accumulation de mouvement (c.f. Spinner). De là, nous pouvons anticiper une trajectoire à travers des "vecteurs directionnels (origine, direction et intensité)".  
+Le Futur est du même ordre depuis l'aire industrielle...  
+
 ![post](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/4cb1dafa-7a64-406c-bdc7-f52242087172)
 
 </details>
