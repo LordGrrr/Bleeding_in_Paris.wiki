@@ -7,14 +7,14 @@ Heure (Paris)
 ```
 # Welcome to the Bleeding_in_Paris wiki!
 
-Le partie RÉALISTE est un partie VIRTUEL. C.à.d. un espace de réflexion/conception.
-Il se doit de rester à "échelle Humaine" et implique toujours celui qui s'exprime.
-Tool Set:
-Sur un sujet observé, 2 cas de figures + un troisième:
-Cas #1: vue de dehors (12) _OBJECTIF_ (ce que l'on regarde est posé en objet).
-Cas #2: vue de dedans (21) _SUBJECTIF_ (on vit ce que l'on exprime).
-Troisième cas: ni l'un, ni l'autre (null) _TRANSEVERSAL_ (observation, alias "oui mais").
-Lors d'un CONSENSUS, on tend vers une lecture commune pouvant amené à être _LUCIDE_.
+Le partie RÉALISTE est un partie VIRTUEL. C.à.d. un espace de réflexion/conception.  
+Il se doit de rester à "échelle Humaine" et implique toujours celui qui s'exprime.  
+Tool Set:  
+Sur un sujet observé, 2 cas de figures + un troisième:  
+Cas #1: vue de dehors (12) _OBJECTIF_ (ce que l'on regarde est posé en objet).  
+Cas #2: vue de dedans (21) _SUBJECTIF_ (on vit ce que l'on exprime).  
+Troisième cas: ni l'un, ni l'autre (null) _TRANSEVERSAL_ (observation, alias "oui mais").  
+Lors d'un CONSENSUS, on tend vers une lecture commune pouvant amené à être _LUCIDE_.  
 
 _**It's gonna be bloody!**_
   
