@@ -1,11 +1,18 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-02:08
+02:14
 mardi 10 janvier 202**4** (UTC+1) 
 Heure (Paris)
 ```
 ![435788473524529762_nghgh](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b98e7c35-1f78-4e4a-a19f-f3a26e106907)
+<details>  
+  
+<summary>Tête de Livre</summary>  
+
+![post](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/4cb1dafa-7a64-406c-bdc7-f52242087172)
+
+</details>
 
 # Welcome to the Bleeding_in_Paris wiki!
 
