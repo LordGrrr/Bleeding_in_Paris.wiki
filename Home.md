@@ -1,13 +1,20 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-03:13
-jeudi 23 novembre 2023 (UTC+1) 
+02:05
+mardi 10 janvier 202**4** (UTC+1) 
 Heure (Paris)
 ```
 # Welcome to the Bleeding_in_Paris wiki!
 
-Shortcut: [Le Chrono-Bug des Menteurs Psycho-Actifs](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/IV.-M%C3%A9thode-Bizarre#menteur-psycho-actif--intelligent)  
+Le partie RÉALISTE est un partie VIRTUEL. C.à.d. un espace de réflexion/conception.
+Il se doit de rester à "échelle Humaine" et implique toujours celui qui s'exprime.
+Tool Set:
+Sur un sujet observé, 2 cas de figures + un troisième:
+Cas #1: vue de dehors (12) _OBJECTIF_ (ce que l'on regarde est posé en objet).
+Cas #2: vue de dedans (21) _SUBJECTIF_ (on vit ce que l'on exprime).
+Troisième cas: ni l'un, ni l'autre (null) _TRANSEVERSAL_ (observation, alias "oui mais").
+Lors d'un CONSENSUS, on tend vers une lecture commune pouvant amené à être _LUCIDE_.
 
 _**It's gonna be bloody!**_
   
