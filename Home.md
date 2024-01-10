@@ -1,7 +1,7 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-02:14
+02:16
 mardi 10 janvier 202**4** (UTC+1) 
 Heure (Paris)
 ```
@@ -12,7 +12,7 @@ Heure (Paris)
 
 ## Partie RÉALISTE
 L'inertie est une accumulation de mouvement (c.f. Spinner). De là, nous pouvons anticiper une trajectoire à travers des "vecteurs directionnels (origine, direction et intensité)".  
-Le Futur est du même ordre depuis l'aire industrielle...  
+Le Futur est du même ordre depuis l'aire industrielle, porté par l'intemporel de l'éternel... 
 
 ![post](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/4cb1dafa-7a64-406c-bdc7-f52242087172)
 
