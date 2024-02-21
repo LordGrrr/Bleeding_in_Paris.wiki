@@ -48,13 +48,14 @@ Nous offre une résultante Actuel d'un **Démontage de la Société en [**en bon
 
 ## HavasEvent étant l'élément dominant du privé Actuel.
 ### Étant le Contexte de nos jours
+
 [![Capture-12](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/09138926-64be-4306-a402-15ac19828bbb)  
 **Une nouvelle coprésidence pour Havas Events (Juin
 2019)**](https://havasparis.com/une-nouvelle-copresidence-pour-havas-events/)
 
 **Frederic Bault** où comment enlever quelque chose pour s'y mettre à la place. [Demo](https://youtu.be/Y2knOmDlgII?si=U1c182b8I7IxA4Jz)
 
-Faisant parti des **Chrono-broken**, monsieur Bault à entrepris, consciemment ou non, d'engendrer **la mort de la magie et du happening dans l'Event du tertiaire Parisien** peut de temps après l'an 2000.  
+Faisant parti des **Chrono-broken**, monsieur Bault à entrepris, consciemment ou non, d'engendrer **la mort de la magie et du happening dans l'Event du tertiaire Parisien** peut de temps après l'an 2000. Frédéric Bault, comme tant d'autres, est un junky notoire depuis plusieurs décennies ayant axé l'ensemble de son savoir faire sur le discours (non le dialogue) à travers la séduction/manipulation ('peuvent rien faire d'autre avec leur cervelle défaite).  
 Perso, je pense qu'il n'a tout simplement rien compris au concept du _quantitative easing_... 
   
 J'ai personnellement assisté à une petite fête intime de fin d'année ou tout les prestataires ayant bossés pour HavasEvent (à l'époque Euro-RSCG) étaient invités en remercîment de leur [Collaboration](https://www.google.com/search?q=collabo&tbm=isch) durant l'année. Pour ma part, j'avais animé, avec [Maksaens Denis](https://www.maksaens-denis.com/), la soirée Bollywood fêtant l'entrée de HPS au sein d'Euro-RSCG.
