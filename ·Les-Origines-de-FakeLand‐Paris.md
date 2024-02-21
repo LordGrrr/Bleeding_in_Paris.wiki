@@ -39,6 +39,7 @@ Rajoutons à cela:
 * Education sous anxiolytique dés la tendre enfance.
 * Usage de drogue de synthèse pendant la puberté.
 * Utilisation d'hormones de croissance par pression social.
+* L'agro-alimentaire. Dernière industrie nationale hautement critiquable à travers son eco-system qui passe par la grande-distribution et la communication (cf. [99f](https://www.google.com/search?q=99f&si=AKbGX_rx0kjCnU6rUbvmlCcr37ERS09EVfW1Keax80VZ7s8i8NpxcmYjyAuLp8z0fRw5iwAGMVpnkpSbXkoGWoRS298BXzQVZJN4cqQyun1zKkR059TV8Co%3D)), ou la chimie de synthèse y a pris des proportions **aberrantes**..
 * ... Préserver les apparences coûte que coûte, c.à.d. à n'importe quel prix.  
   
 Nous offre une résultante Actuel d'un **Démontage de la Société en [**en bonne et due forme**](https://fr.wiktionary.org/wiki/en_bonne_et_due_forme) par [la Macronie](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/La-Macronie) (rentrée 2023, Work in progress)...**  
