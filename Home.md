@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-02:18
-mardi 10 janvier 202**4** (UTC+1) 
+05:03
+mardi 5 mars 20214 (UTC+1) 
 Heure (Paris)
 ```
 ![435788473524529762_nghgh](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b98e7c35-1f78-4e4a-a19f-f3a26e106907)
@@ -113,7 +113,7 @@ _**"L'ecstasy purifie l'âme des Femmes et détruit celle des hommes."**_
 ### Chem-sex Hétéro
 [![260px-Michelangelo_Caravaggio_065](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/69578a4a-f9e1-419f-ae59-23d8900da763)](https://it.wikipedia.org/wiki/Michelangelo_Buonarroti)
  
-Grâce à l'[Ecstasy](https://www.sfmu.org/toxin/DROGUES/MONOGRAP/ECSTASY/ECSTASY0.HTM), les Femmes sont renvoyées à l'état de femelles et deviennent la **⚠️ [serpillère sexuelle](https://fr.pornhub.com/model/ultrasadslut) ⚠️** de ces messieurs, comme par exemple madame **[Paula Guastella](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE))** originaire d'Argentine, avec monsieur **Renaud Hericord**. J ai participé en tant que prestataire de service pendant 14 mois à leur vie professionnelle 'pornographique', de façade. J'étais inquiet de voir madame Guastella se faire brain-washer au fil des semaines tout en la regardant se comporter parfois de façon indécente et même insultante. Sur tout les projets que nous avons essayé de lancer, aucun n'a supporté la jalousie de monsieur Hericord le junky notoire, un chrono-broken de premier plan, "l'idiot du village". Madame Paula Guastella, et sous l'influence Hericord, n'a eu de cesse que de saborder sa propre entité profesionnel Blowfactory. 
+Grâce à l'[Ecstasy](https://www.sfmu.org/toxin/DROGUES/MONOGRAP/ECSTASY/ECSTASY0.HTM), les Femmes sont renvoyées à l'état de femelles et deviennent la **⚠️ [serpillère sexuelle](https://fr.pornhub.com/model/ultrasadslut) ⚠️** de ces messieurs, comme par exemple madame **[Paula Guastella](https://github.com/LordGrrr/Cube-Kicker/wiki/III.-A.P.A.-Virtual-Canvas-(CORE))** originaire d'Argentine, avec monsieur **Renaud Hericord**. J ai participé en tant que prestataire de service pendant 14 mois à leur vie professionnelle 'pornographique', de façade. J'étais inquiet de voir madame Guastella se faire brain-washer au fil des semaines tout en la regardant se comporter parfois de façon indécente et même insultante. Sur tout les projets que nous avons essayé de lancer, aucun n'a supporté la jalousie de monsieur Hericord le junky notoire, un chrono-broken de premier plan, "l'idiot du village". [Madame Paula Guastella](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience#quest-ce-que-nest-pas-conscience), et sous l'influence Hericord, n'a eu de cesse que de saborder sa propre entité profesionnel Blowfactory. 
 En un mot comme en cent, Renaud Hericord, et par extension sa famille, sont de véritable **anti-professionnel**, de véritable **anti-libéraux**.
 Aucune suite dans les idées, aucun suivi, aucun debriefing, rien qui ne permette à une equipe, une boite d'evoluée. L'un comme l'autre se sont comportés comme des prédateurs psycho-affectifs excessivement velléitaire, ne passant jamais à l'action sauf pour détruire, pour casser les efforts de patience.
 
@@ -122,7 +122,7 @@ Combien de fois les ai-je vu dans des états seconds au travail ou même encore 
   
 Renaud Hericord lui à simplement vendu une culture qui n'est que la sienne. Ceux qui le connaisse peuvent témoigner de sa médiocrité.
 
-Bien évidemment, j'ai tout de suite perçu que madame Paula Guastella n'avait guère loisir d'avoir un autre référenciel culturel que l'environnement direct et donc ultra-toxique, de Renaud Hericord. J'ai pu assisté à une augmentation _crescendo_ "des doses" dans leur mode de vie. Madame Paula Guastella n'a eu aucune chance d'y échapper.
+Bien évidemment, j'ai tout de suite perçu que madame Paula Guastella n'avait guère loisir d'avoir un autre révérenciel culturel que l'environnement direct et donc ultratoxique, de Renaud Hericord. J'ai pu assisté à une augmentation _crescendo_ "des doses" dans leur mode de vie. Madame Paula Guastella n'a eu aucune chance d'y échapper.
   
 Du coup, j'affirme, pour l'avoir vécu dans le bureau de BlowFactory pendant 14 mois, que [la famille Hericord à plongé madame Guastella Onzari](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/%C2%B7La-Macronie#a-travers-les-drogues-de-synth%C3%A8se-lhorreur-se-pr%C3%A9pare) dans un _**aquarium à vase psychique**_ afin de l'asservir à leur 4 volontés et empêcher ainsi tout développement de son activité professionnel pour laquelle elle était venu en France. Cette femme m'a littéralement attaquer avec la Culture eugéniste de mom propre pays. Merci famille Hericord. Il est à parier que jacqueline Hericord, anciennement conseillère régionale côte d'Azur, est propulsée madame Guastella, sa bru, dans le milieu des soirée mondaine de la macronie afin de lui "rabattre son caquet" et de  la faire presser comme un citron par ces être vaniteux autant que sadiques.  
 (p.s.: Ces être hideux on comme effigie une femme en latex et sans tête)  
