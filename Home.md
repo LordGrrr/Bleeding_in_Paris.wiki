@@ -5,7 +5,7 @@ Last update:
 mardi 5 mars 20214 (UTC+1) 
 Heure (Paris)
 ```
-![435788473524529762_nghgh](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b98e7c35-1f78-4e4a-a19f-f3a26e106907)
+
 <details>  
   
 <summary>Tête de Livre</summary>  
