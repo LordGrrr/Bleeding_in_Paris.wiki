@@ -34,7 +34,7 @@ Lors d'un **CONSENSUS**, on tend vers une lecture commune pouvant amené à êtr
 ```ruby
 Graine (11): De UN vers UN, alias EGO-SHIT.
 Graine (12): De UNE chose observant DEUX choses.
-Graine (21): De une choses composée de DEUX ne formant qu'UNE seule et même chose.
+Graine (21): De une choses composée de DEUX s'exprimant en une chose.
 ```
 
 _**It's gonna be bloody!**_
