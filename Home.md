@@ -35,7 +35,7 @@ Lors d'un **CONSENSUS**, on tend vers une lecture commune pouvant amené à êtr
 Graine (10): de UN vers soit, alias EGO-SHIT
 Graine (11): De UN vers UN et vice-versa, cheminement conscient.
 Graine (12): De UNE chose observant DEUX choses.
-Graine (21): De une chose composée de DEUX s'exprimant en une chose.
+Graine (21): De UNE chose composée de DEUX s'exprimant en UNE chose.
 ```
 
 _**It's gonna be bloody!**_
