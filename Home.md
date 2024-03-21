@@ -25,8 +25,8 @@ Il se doit de rester à "échelle Humaine" et implique toujours celui qui s'expr
   
 ## Tool Set
 ### Sur un sujet observé, 2 cas de figures + un troisième
-**Cas #1**: vue de dedans vers dedans (10) _EGO_. 
-**Cas #2**: vue de dedans vers dedans (11) _COGITIUM_. 
+**Cas #1**: vue de dedans vers dedans (10) _EGO_.  
+**Cas #2**: vue de dedans vers dedans (11) _COGITIUM_.  
 **Cas #3**: vue de dedans vers dehors (12) _OBJECTIF_.  
 **Cas #4**: vue de dedans vers dehors (21) _SUBJECTIF_.  
 
