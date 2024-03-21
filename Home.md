@@ -103,9 +103,29 @@ _Fuck the t.v., fuck Boboland!_
 [Un Système-Central type ex. Union Soviétique](https://fr.wikipedia.org/wiki/Union_des_r%C3%A9publiques_socialistes_sovi%C3%A9tiques).
 Depuis le  4 octobre 1958, **soit 12 ans après la libération de Paris** par la Résistance française et Grâce à la venue des Alliés, le Général De Gaulle et son équipe ont du faire face à une problématique purement Franco-française... [Extrait](https://youtu.be/o6pcBGpag2o)
 
-## Barbituriques + Société = Partouze psychique INDÉLÉBILE (Qui ne peut s'effacer) qui rend débile
+## Barbituriques + Société = Partouze psychique qui rend débile
 **Alias nidifier dans ses instincts **grégaire** plutôt que de construire dessus.**
 > c.f. La caverne de Platon bandes de Cons...
+
+## L'ecstasy 
+
+Sous l'influence de l'ecstasy et par pression psychique à travers une logorrhée incessante (toujours entrain de parler sans laisser d'espace de réflexion), monsieur annihile la chambre de résonnance de madame, lui empêchant d'avoir un "espace" libre de réflexion dans l'échange avec son agresseur. Par la suite, elle ne peut plus se défaire de son bourreau. Le bourreau n'a qu'à penser à l'instant de l'agression et madame subit des impulsions de rémanence du même moment. Cela, même à distance!
+Si l'on rajoute à cela le viol sexuelle, madame doit subir la proprioception masculine de son agresseur. Ici, la différence d'âge fait toute la différence. Plus l'agresseur est plus âgé, plus la victime subira les humeurs de monsieur. Cela, même à distance!
+
+L'ecstasy "excite" le système nerveux sensorielle et rend madame plus perméable à l'influence de monsieur. D'où la capacité des plus médiocre et ignorant, à faire prisonnière des femmes de belles sophistications.
+
+## Le GHB
+
+Le GHB, quant à lui, empêche madame d'imprimer sur sa rémanence consciente. Conscience fonction normalement dans son interaction avec l'extérieur, mais au moindre doute, un trouble s'installe, ne pouvant accéder à sa mémoire de l'instant.
+Exemple de conversation possible avec un individu sous GHB ou ayant subit un "lavage de cerveau au GHB":
+Agresseur: "Tu choisies A où tu choisies A?" (le faite de pas inverser sujet et verbe augmente l'impact dans la réception.
+Victime: "Et bien A."
+Agresseur: "Comme tu voudras, faisons B."
+
+Si l'environnement de la victime est composé de personne infèrent constamment, l'intellect est vain face au propos langagier.
+
+Une personne infèrent (questionnant) constamment, argumentant qu'elle a besoin de comprendre pour ce faire, n'est vraiment pas du point de vue de la victime mais seulement du sien. Altérité négative garantie (ambiance délétère) là ou la victime nécessite un environnement à altérité plus que positive.
+Plaindre une victime étant de l'ordre de la goujaterie autant que de la mesquinerie. De la même manière, si la goujate mesquine argumente que son intention est bonne, son action n'est clairement pas dans l'intérêt de la victime.
 ## Futur, les générations du Présent (15 ~ 55 ans)
 ### Opportunités, les Drogues de Synthèse pour les bobos de BoboLand (vu à la télé).
 _**"L'ecstasy purifie l'âme des Femmes et détruit celle des hommes."**_  
