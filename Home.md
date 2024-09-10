@@ -152,10 +152,10 @@ Les femmes sont misent en soumission _**physiologique**_ et deviennent incapable
 ### LES FEMMES EN SONT LES VICTIMES DANS LEUR ENSEMBLE.
 Torturée sous ecstasy, les femmes deviennent esclave de leur bourreau. La cruauté de ses barbares ne serait produire un société seine.
 
-### Chem-sex Homo et Trans-Genre
+### Chem-sex Homo et Inter-Genre
 [![260px-Benczur-narcissus](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/c24e2d94-9d74-4f06-947f-4c9c6370aee1)](https://sk.wikipedia.org/wiki/J%C3%BAlius_Benc%C3%BAr)
   
-Même si les chem-sexeurs Homos ont développé leur pratique en Arts, le phénomène de vieillissement ne les épargnent pas, avec un facteur aggravant au niveau du **système endocrinien** pour les trans-genres.
+Même si les chem-sexeurs Homos ont développé leur pratique en Arts, le phénomène de vieillissement ne les épargnent pas, avec un facteur aggravant au niveau du **système endocrinien** pour les inter-genres.
 
 **L'homo-sexualité Homme n'est pas la même que l'homo-sexualité féminine**. Chez les primates, l'homo-séxualité mâle à une fonction social. Un Homo-sexuel Homme le sait dès le début de la puberté alors que les Femmes sont attirées dés le début par le sensuel inter genre, le sensuel Humain.
   
