@@ -150,7 +150,7 @@ D'un point de vue plus global, les garçons, quand à eux, deviennent leur seul 
   
 Les femmes sont misent en soumission _**physiologique**_ et deviennent incapable de sélectionner leur partenaire relationnel que cela soit sexuel où simplement social. **Le problème des Chem-sexeurs Hétéros ne sont ni plus ni moins que les Hommes eux-mêmes!**  
 ### LES FEMMES EN SONT LES VICTIMES DANS LEUR ENSEMBLE.
-Torturée sous ecstasy, les femmes deviennent esclave de leur bourreau. La cruauté de ses barbares ne serait produire un société seine.
+Torturée sous ecstasy, les femmes deviennent esclave de leur bourreau. La cruauté de ses barbares ne serait produire une société seine.
 
 ### Chem-sex Homo et Inter-Genre
 [![260px-Benczur-narcissus](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/c24e2d94-9d74-4f06-947f-4c9c6370aee1)](https://sk.wikipedia.org/wiki/J%C3%BAlius_Benc%C3%BAr)
