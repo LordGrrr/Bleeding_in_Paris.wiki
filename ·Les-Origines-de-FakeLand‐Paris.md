@@ -18,7 +18,7 @@ Je gage que madame soit sous l'emprise de monsieur...
 
 **Un mélange hautement _consanguin_ pour la Culture Française.** En effet, conceptuellement, la fonction publique s'oppose au libéralisme.  
   
-[Le fil Blanc](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience#par-conscience-fil-blanc) de l'admiration Française mélanger au fil Noir de l'entreprenariat et donc du privé, ne donne que des [_éminences Grises_](https://www.google.com/search?q=eminence+grise&tbm=isch)  
+[Le fil Blanc](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/I.-The-Threads-of-Conscience#par-conscience-fil-blanc) de l'administration Française mélanger au fil Noir de l'entreprenariat et donc du privé, ne donne que des [_éminences Grises_](https://www.google.com/search?q=eminence+grise&tbm=isch)  
   
 _Nota bene: Il manque une **Inter-zone** ici._
  
