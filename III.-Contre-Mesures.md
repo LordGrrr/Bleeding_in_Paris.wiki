@@ -1,4 +1,9 @@
 ### Notre système limbique connecte nos psychés. PAS NOS CONSCIENCES!
+
+## Inné & Acquis
+**Inné**: On apprend par le mouvement.  
+**Acquis**: Un mouvement cela s'apprend.
+
 ## ¿Qué es el karma?  
 La suma de sus elecciones.  
 (multiplicado por otros.)  
@@ -11,9 +16,47 @@ La somme de ses choix.
 To not dissociate what is oneself or what is the other.  
 _Tout part de soi mais tout ne reviens pas à soi._
 
+## Occident
+L'occidentalisation du début du XXIème siècle peut-être défini avec un seul objet technologique:  
+**Le téléphone portable.**
+
+## L'humour est la forme la plus saine de la lucidité.
+## Réfléchir
+2 temps & 3 mouvements.  
+  
+```
+↠ #1 ↬ #2 ↦
+```
+Contourner ses goût et ensuite les raccorder.
+
 ## Concepteur & Utilisateurs
 Le monde technologique peux se diviser en deux catégories; Les Concepteurs et les Utilisateurs.  
 Tout Concepteur à commencé par être utilisateur. **Elle est là la subtilité.** 
+
+## Égoïsme 
+_"La plupart des gens, quoi qu’ils puissent penser et dire de leur « égoïsme », ne font rien, leur vie durant, pour leur ego, mais seulement pour le fantôme d’ego qui s’est formé d’eux dans l’esprit de leur entourage avant de se communiquer à eux ; -par conséquent, ils vivent tous dans une nuée d’opinions à demi personnelles ou impersonnelles, d’appréciations arbitraires et pour ainsi dire fictives, l’un à l’égard de l’autre, et ainsi de suite toujours l’un dans l’esprit de l’autre. Étrange monde de fantasmes qui sait se donner une apparence si raisonnable !"_  
+**Nietzsche ; Aurore, 1881 ;**
+
+## Télé-spaghetti
+A tout ceux qui se prennent pour des Télépathes:
+Vous avez une illusion d'intellect ayant pour conséquence une régression cognitive, suivie de troubles comportementaux offrant une perte, voir une absence, de subtilité dans vos échanges humains.
+Cessez immédiatement les barbituriques en tout genre car vous subissez un trouble affectif!  
+En un mot comme en 100, vous devenez hyper-con!
+
+**L'amour partage l'évidence sous toutes ses formes.**
+
+## Reminder
+Random Generator with Deep-Learning.  
+True or False based on I like or I don't like.
+
+## ⚠️ Big WARNING ⚠️ 
+![458503809_7914361822007726_3953117709836119987_n](https://github.com/user-attachments/assets/0a0ac76d-8ff5-4ff8-898b-8a2896869e66)
+  
+Avec la chimie de synthèse, on mélange réel/virtuel et il faut toute une vie avec les autres pour revenir à un équilibre.  
+![458614548_7914167365360505_5623775928551401606_n](https://github.com/user-attachments/assets/02c865ce-f436-4273-b2e7-0225e8397152)
+  
+Avec le VR, on ment au cervo et Conscience trouve cela rigolo.
+![459067020_7914164675360774_4639894779892462569_n](https://github.com/user-attachments/assets/6212ba63-9a1a-4d76-a774-96567535ce2e)
 
 ## Les égos BB
 _Les égos BB vont vers les racines alors que bébé va vers maman._ 
@@ -43,11 +86,15 @@ Ils sont pénibles comme pas deux en terme de psychisme.
   
 Très vite, l'humain s'efface de lui-même...  
 
+## Cervo in derche
+![458921738_7911850672258841_2770418832078500686_n](https://github.com/user-attachments/assets/1e7a2822-b350-4a06-933b-40a83984feba)
+
 ## Avis aux consommateurs de MDMA:
 Votre proprioception mémorise votre action musculaire (macro) sans les répétitions (apprentissage) de Conscience (micro) à échelle physiologique (nano).  
 ⚠️ Votre comportement peut donc se "robotiser" malgré vous dans vos interactions sociales. ⚠️
 
-## _"Oui mais ..."
+
+## _"Oui mais ..."_
 * Dans une discussion (Exogène), il s'agit de rajouter et/où de ne pas oublier un élément.
 * Dans son **fort-intérieur** (Endogène), cela élimine la séquence précédente pour y mettre soi-même.
 ## Zgoui-Zgoui de destruction de Paula pour faire chier Laurent
