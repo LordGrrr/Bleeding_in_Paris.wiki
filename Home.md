@@ -16,6 +16,8 @@ Le Futur est du même ordre depuis l'aire industrielle, porté par l'intemporel 
 Le partie **RÉALISTE** est un partie **VIRTUEL**. C.à.d. un espace de réflexion/conception.  
 Il se doit de rester à "échelle Humaine" et implique toujours celui qui s'exprime.  
   
+### La première sécurité c'est SOI-MÊME. Ensuite c'est l'autre.
+
 ## Tool Set
 ### Sur un sujet observé, 2 cas de figures + un troisième
 **Cas #1**: vue de dedans vers dedans (10) _EGO_.  
