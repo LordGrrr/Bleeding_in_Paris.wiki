@@ -1,10 +1,24 @@
-![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
-```ruby
-Last update:
-06:10
-lundi 26 novembre 2023 (UTC+1)
-Heure (Paris)
+## Les égos BB
+_Les égos BB vont vers les racines alors que bébé va vers maman._ 
+ 
+**Génèse des BB mâle:**  
+BB: Beau Bébé ❤️ (Comme partout).  
+BB: Bourgeois Bohème (qui se cherche lui-même).  
+BB: Bourgeois Bâtard (qui s'impose sans considération pour autrui).  
+SS: Salope Sadique ☠️ (No Comment).  
+  
+Sachant que dans la Culture, monsieur emmène madame!  
+
 ```
+Un BB gagne son "bifteck" en protégeant sa position.  
+Il n'a pas à aller le chercher. Du fait, si il est dans une position dominante, il impacte tout un ensemble, y compris ceux qui doivent aller chercher le leur.
+Il est inadmissible qu'ils définissent pour autrui!
+```
+## _Faux Intellos_
+Les "langagiers" et les "langagières" "amphétamines" utilisent des "formules-linéaires" dans un contexte superposé.
+Ils sont pénibles comme pas deux en terme de psychisme.
+
+##
 ## _"Oui mais ..."
 * Dans une discussion (Exogène), il s'agit de rajouter et/où de ne pas oublier un élément.
 * Dans son **fort-intérieur** (Endogène), cela élimine la séquence précédente pour y mettre soi-même.
