@@ -1,3 +1,6 @@
+
+![dfdsfsdfs](https://github.com/user-attachments/assets/0590bc14-12b2-4687-9a39-d9dc2baaf29d)
+
 ### Notre système limbique connecte nos psychés. PAS NOS CONSCIENCES!
 
 ## Inné & Acquis
