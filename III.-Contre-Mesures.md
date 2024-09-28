@@ -1,3 +1,20 @@
+### Notre système limbique connecte nos psychés. PAS NOS CONSCIENCES!
+## ¿Qué es el karma?  
+La suma de sus elecciones.  
+(multiplicado por otros.)  
+
+🇫🇷 Qu'est ce que le Karma?  
+La somme de ses choix.  
+(Multiplié par les autres.)  
+
+## Narcissism
+To not dissociate what is oneself or what is the other.  
+_Tout part de soi mais tout ne reviens pas à soi._
+
+## Concepteur & Utilisateurs
+Le monde technologique peux se diviser en deux catégories; Les Concepteurs et les Utilisateurs.  
+Tout Concepteur à commencé par être utilisateur. **Elle est là la subtilité.** 
+
 ## Les égos BB
 _Les égos BB vont vers les racines alors que bébé va vers maman._ 
  
@@ -18,7 +35,18 @@ Il est inadmissible qu'ils définissent pour autrui!
 Les "langagiers" et les "langagières" "amphétamines" utilisent des "formules-linéaires" dans un contexte superposé.
 Ils sont pénibles comme pas deux en terme de psychisme.
 
-##
+## Programmation de l'humain par chimie de synthèse sur lui-même:
+**MDAM**, pour écrire en une fois son propre langage par proprioception (action musculaire).  
+**Ecstasy**, pour effacer tout et n'importe quoi (Hyper stimulation du cortex).  
+**Amphétamine**, pour vider le réservoir et la dentelle d'accroche avec (uniformisation des champs supra-conducteur. Équivalent à mettre de la javel dans un jardin).  
+**Kétamine **pour ne plus sentir son erreur (insensibilité cutanée).  
+  
+Très vite, l'humain s'efface de lui-même...  
+
+## Avis aux consommateurs de MDMA:
+Votre proprioception mémorise votre action musculaire (macro) sans les répétitions (apprentissage) de Conscience (micro) à échelle physiologique (nano).  
+⚠️ Votre comportement peut donc se "robotiser" malgré vous dans vos interactions sociales. ⚠️
+
 ## _"Oui mais ..."
 * Dans une discussion (Exogène), il s'agit de rajouter et/où de ne pas oublier un élément.
 * Dans son **fort-intérieur** (Endogène), cela élimine la séquence précédente pour y mettre soi-même.
