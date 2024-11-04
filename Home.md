@@ -23,19 +23,9 @@ Il se doit de rester à "échelle Humaine" et implique toujours celui qui s'expr
 
 ## Tool Set
 ### Sur un sujet observé, 2 cas de figures + un troisième
-**Cas #1**: vue de dedans vers dedans (09) _EGO_.  
-**Cas #2**: vue de dedans vers dedans (11) _COGITIUM_.  
-**Cas #3**: vue de dehors vers dedans (12) _OBJECTIVER_.  
-**Cas #4**: vue de dedans vers dehors (21) _SUBJECTIF_.  
+
 
 Lors d'un **CONSENSUS**, on tend vers une lecture commune pouvant amené à être _LUCIDE_ ensemble.  
-
-```ruby
-#1: Graine (10): de UN vers soit, alias EGO-SHIT, générateur de vanité.
-#2: Graine (11): De UN vers UN et vice-versa, cheminement conscient.
-#3: Graine (12): De UNE chose observant DEUX choses.
-#4: Graine (21): De UNE chose composée de DEUX s'exprimant en UNE chose.
-```
 
 _**It's gonna be bloody!**_
   
