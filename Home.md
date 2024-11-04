@@ -2,6 +2,8 @@
 
 # Coming Next (4/11/2024)
 **Les criminels à l'ecstasy et l'hologramme Hericord**
+
+**⚠️ Urgent: Réunir Paula Guastella-Onzari, Fédérica Marroni et moi même (Laurent Beysson).**
 <details>  
   
 <summary>Tête de Livre</summary>  
