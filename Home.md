@@ -112,7 +112,7 @@ Depuis le  4 octobre 1958, **soit 12 ans après la libération de Paris** par la
 Sous l'influence de l'ecstasy et par pression psychique à travers une logorrhée incessante (toujours entrain de parler sans laisser d'espace de réflexion), monsieur annihile la chambre de résonnance de madame, lui empêchant d'avoir un "espace" libre de réflexion dans l'échange avec son agresseur. Par la suite, elle ne peut plus se défaire de son bourreau. Le bourreau n'a qu'à penser à l'instant de l'agression et madame subit des impulsions de rémanence du même moment. Cela, même à distance!  
 Si l'on rajoute à cela le viol sexuelle, madame doit subir la proprioception masculine de son agresseur. Ici, la différence d'âge fait toute la différence. Plus l'agresseur est plus âgé, plus la victime subira les humeurs de monsieur. Cela, même à distance!  
   
-L'ecstasy "excite" le système nerveux sensorielle et rend madame plus perméable à l'influence de monsieur. D'où la capacité des plus médiocre et ignorant, à faire prisonnière des femmes de belles sophistications, tel Renaud Hericord sur Paula Guastella-Onzari.  
+L'ecstasy "excite" le système nerveux sensorielle et rend madame plus perméable à l'influence de monsieur. D'où la capacité des plus médiocres et ignorants, à faire prisonnière des femmes de belles sophistications, tel Renaud Hericord sur Paula Guastella-Onzari.  
 
 ## Le GHB
 
