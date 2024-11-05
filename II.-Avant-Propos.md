@@ -1,11 +1,7 @@
-![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
-```ruby
-Last update:
-11:15
-vendredi 22 septembre 2023 (UTC+2)
-Heure (Paris)
-```
 
+## Psyché et relation sexuelle
+
+![262028578-347fe277-3948-4d3b-8397-41cd9ff88765](https://github.com/user-attachments/assets/21951e1a-5862-4c45-904a-f3dd22ade7db)
 ## Viol Psychique passant par la chaire
 **Le viol ou l'opposé du [Tantrisme](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/%C2%B7SECURITY#tantrisme)**  
 Le domaine de la chair ne connait pas le mensonge...  
