@@ -31,7 +31,7 @@ _Federica (IT)_, **Laurent (FR)** et _Paula (AR)_
 
 ### 9. Le Triangle maudit du passé toujours présent alias _le Bouchon_ (08/2023)
 ~~_Emmanuel Macron_, **[Frédéric Bault](https://fr.linkedin.com/in/fr%C3%A9d%C3%A9ric-bault-332bbb11)** et _Maurice Godelier_~~
-> (33.33333...% + **33.33333...%** + 33.33333...%) = 100%
+> (33.33333...% + **33.33333...%** + 33.33333...%) = 99.99999...%
 
 ### 10. Always Free 
 > ((3% * 3%) + 1%) = 10%
