@@ -1,8 +1,8 @@
 ![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
 ```ruby
 Last update:
-09:32
-samedi 11 novembre 2023 (UTC+1)
+21:37
+vendredi 6 décembre 2024 (UTC+1)
 Heure (Paris)
 ```
 
@@ -39,7 +39,7 @@ _Consciensiser_ permet à **soi-même** de stabiliser plein de combinaisons inh�
 ## Psychologie Sauvage où le début de la Sauvagerie Organisé
 La psychologie est un **inter** pour thérapeute. Elle est là pour aider ceux qui veulent aider avec les sens en présence.  
   
-L'**Interprétation** avec absence de vérification où tout simplement avec impossibilité de vérifier, n'engendre qu'un climat délétère et emmène l'altérité dans le négatif.
+L'**Interprétation** avec absence de vérification où tout simplement avec impossibilité de vérifier, n'engendre qu'un climat délétère et emmène l'altérité dans le négatif. Cela ne sert qu'à créer un "écran de fumée" à sa propre ignorance.
 
 **La vérité des uns sur la Vie des autres devenant un véritable problème social, la Méthode Bizarre ce veut non-psychologique.**
 
