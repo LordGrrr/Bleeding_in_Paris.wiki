@@ -64,7 +64,7 @@ Avec le VR, on ment au cervo et Conscience trouve cela rigolo.
 ## Les égos BB
 _Les égos BB vont vers les racines alors que bébé va vers maman._ 
  
-**Génèse des BB mâle:**  
+**Génèse des BB mâle:**  (Développement de l'individu)
 BB: Beau Bébé ❤️ (Comme partout).  
 BB: Bourgeois Bohème (qui se cherche lui-même).  
 BB: Bourgeois Bâtard (qui s'impose sans considération pour autrui).  
