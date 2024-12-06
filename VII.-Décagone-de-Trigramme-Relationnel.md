@@ -6,8 +6,8 @@ _Laurent BEYSSON (1971)_, 💓 **Virginie BEYSSON (1978)** 💓 et 💓 _Thiphan
 ~~_Adèle (nom d'artiste)_, **Laurent** et _:heartbeat:Corinna:heartbeat: (nom de naissance)_~~
 > (50% + 50%) = 100%
 
-### 3.Le Triangle ex-Dream-Team never real
-~~_Federica (IT)_, **Laurent (FR)** et _Paula (AR)_~~
+### 3.Le Triangle Dream-Team
+_Federica (IT)_, **Laurent (FR)** et _Paula (AR)_
 > (33% + (**33.33333...%** + 33%)) = 99.33333...%
 
 ### 4.Le triangle Administratif
