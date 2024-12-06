@@ -85,7 +85,7 @@ Ils sont pénibles comme pas deux en terme de psychisme.
 **MDAM**, pour écrire en une fois son propre langage par proprioception (action musculaire).  
 **Ecstasy**, pour effacer tout et n'importe quoi (Hyper stimulation du cortex).  
 **Amphétamine**, pour vider le réservoir et la dentelle d'accroche avec (uniformisation des champs supra-conducteur. Équivalent à mettre de la javel dans un jardin).  
-**Kétamine **pour ne plus sentir son erreur (insensibilité cutanée).  
+**Kétamine** pour ne plus sentir son erreur (insensibilité cutanée).  
   
 Très vite, l'humain s'efface de lui-même...  
 
