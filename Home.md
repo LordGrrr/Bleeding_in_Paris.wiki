@@ -3,7 +3,7 @@
 # Coming Next (17/12/2024)
 **⚠️ Urgent: Réunir Paula ~~Guastella~~-Onzari, Fédérica Marroni et moi même (Laurent Beysson).**
 
-**Les criminels à l'ecstasy et l'hologramme Hericord**, le moteur de l'extrême-droite alias les eugénistes.
+**Les criminels à l'ecstasy et l'hologramme Hericord**, le moteur de l'extrême-droite alias les eugénistes, doivent être éradiqués.
 
 # Fatal Tools 4 Mother Fuckers
 _"Le conseil n'est pas payeur."_  
