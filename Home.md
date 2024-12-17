@@ -1,9 +1,10 @@
 ## Work in progress
 
-# Coming Next (17/12/2024)
-**⚠️ Urgent: Réunir Paula ~~Guastella~~-Onzari, Fédérica Marroni et moi même (Laurent Beysson).**
-
-**Les criminels à l'ecstasy et l'hologramme Hericord**, le moteur de l'extrême-droite alias les eugénistes, doivent être éradiqués.  
+# Coming Next (17/12/2024) 
+**⚠️ Urgent: Réunir Paula ~~Guastella~~-Onzari, Fédérica Marroni et moi même (Laurent Beysson).**  
+_Je n'accepterai comme ascendance que la_ 💟Maman💟 _de_ ❤️_Paula Onzari_❤️.   
+  
+### **Les criminels à l'ecstasy et l'hologramme Hericord**, le moteur de l'extrême-droite alias les eugénistes, doivent être éradiqués.  
   
 **Les idéalistes-dystopique ont fait leur temps!**
 
