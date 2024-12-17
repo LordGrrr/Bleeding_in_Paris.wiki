@@ -26,7 +26,7 @@ _Tout part de soi mais tout ne reviens pas à soi._
 
 ## Chimie & Comportment
 🇫🇷 **Chimie:**  
-Catalyse et Inhibition  
+Inhibition et Catalyse (ne change pas le resultat d'une réaction chimique).  
 🇺🇸 **Behavior**   
 Inhibit & Exhibit  
  
