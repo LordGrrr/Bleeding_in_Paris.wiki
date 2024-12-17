@@ -5,7 +5,7 @@
 
 **Les criminels à l'ecstasy et l'hologramme Hericord**, le moteur de l'extrême-droite alias les eugénistes.
 
-# Fatal Tools 4 Mother fuckers
+# Fatal Tools 4 Mother Fuckers
 _"Le conseil n'est pas payeur."_  
 **ET**  
 _"Les promesses n'engagent que ceux qui y croit."_  
