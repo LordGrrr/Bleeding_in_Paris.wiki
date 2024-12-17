@@ -3,6 +3,17 @@
 
 ### Notre système limbique connecte nos psychés. PAS NOS CONSCIENCES!
 
+## Pronoms & Ordination. ⚠️URGENT! Perte de "Savoir-Vivre"
+**--Endogène--**  
+**#0:** Je  
+**--Inter-zone--**  
+**#1:** Il, Elle  
+**--Exogène--**  
+**#2:** Nous   
+**#3:** Vous  
+**#4:** Ils, Elles  
+
+
 ## Inné & Acquis
 **Inné**: On apprend par le mouvement.  
 **Acquis**: Un mouvement cela s'apprend.
