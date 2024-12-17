@@ -1,6 +1,6 @@
 ## Work in progress
 
-# Coming Next (4/11/2024)
+# Coming Next (17/12/2024)
 **⚠️ Urgent: Réunir Paula Guastella-Onzari, Fédérica Marroni et moi même (Laurent Beysson).**
 
 **Les criminels à l'ecstasy et l'hologramme Hericord**, le moteur de l'extrême-droite alias les eugénistes.
