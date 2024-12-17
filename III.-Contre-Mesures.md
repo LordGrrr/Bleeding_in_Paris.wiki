@@ -30,6 +30,12 @@ La somme de ses choix.
 To not dissociate what is oneself or what is the other.  
 _Tout part de soi mais tout ne reviens pas à soi._
 
+## Chimie & Comportment
+🇫🇷 **Chimie:**  
+Catalyse et Inhibition  
+🇺🇸 **Comportement**  
+Inhibit & Exhibit  
+ 
 ## Occident
 L'occidentalisation du début du XXIème siècle peut-être défini avec un seul objet technologique:  
 **Le téléphone portable.**
