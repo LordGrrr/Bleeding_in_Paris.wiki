@@ -1,18 +1,11 @@
 
+temp: offre & demabde / envie & besoin  
 ![dfdsfsdfs](https://github.com/user-attachments/assets/0590bc14-12b2-4687-9a39-d9dc2baaf29d)
 
 ### Notre système limbique connecte nos psychés. PAS NOS CONSCIENCES!
 
 ## Pronoms & Ordination. ⚠️URGENT! Perte de "Savoir-Vivre"
-**--Endogène--**  
-**#0:** Je  
-**--Inter-zone--**  
-**#1:** Il, Elle  
-**--Exogène--**  
-**#2:** Nous   
-**#3:** Vous  
-**#4:** Ils, Elles  
-
+Je tue il où elle
 
 ## Inné & Acquis
 **Inné**: On apprend par le mouvement.  
