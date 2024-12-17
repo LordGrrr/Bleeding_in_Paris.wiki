@@ -18,7 +18,7 @@
 **Inné**: On apprend par le mouvement.  
 **Acquis**: Un mouvement cela s'apprend.
 
-## ¿Qué es el karma?  
+## ¿Qué es el karma? (101)
 La suma de sus elecciones.  
 (multiplicado por otros.)  
 
