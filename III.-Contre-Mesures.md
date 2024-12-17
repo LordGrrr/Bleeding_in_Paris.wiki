@@ -27,7 +27,7 @@ _Tout part de soi mais tout ne reviens pas à soi._
 ## Chimie & Comportment
 🇫🇷 **Chimie:**  
 Catalyse et Inhibition  
-🇺🇸 **Comportement**  
+🇺🇸 **Behavior**   
 Inhibit & Exhibit  
  
 ## Occident
