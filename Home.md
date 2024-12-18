@@ -2,7 +2,7 @@
 
 # Coming Next (18/12/2024) 
 **⚠️ Urgent: Réunir Paula ~~Guastella~~-Onzari, Fédérica Marroni et moi même (Laurent Beysson).**  
-_Je n'accepterai comme ascendance que la 💟Maman💟 _de_ ❤️Paula Onzari❤️.   
+_Je n'accepterai comme ascendance que la 💟Maman💟 _de_ ❤️Paula Onzari❤️._   
   
 ### **Les criminels à l'ecstasy et l'hologramme Hericord**, le moteur de l'extrême-droite alias les eugénistes, doivent être éradiqués.  
   
