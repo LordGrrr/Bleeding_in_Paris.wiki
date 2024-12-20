@@ -12,6 +12,8 @@ _"Le conseil n'est pas payeur."_
 **ET**  
 _"Les promesses n'engagent que ceux qui y croit."_  
 
+# En tout états de causes
+**500 000€** pour bibi (moi-même alias Laurent Beysson) et je m'engage à ne pas donner suite pour toutes les saloperies que vous avez orchestrées contre ma personne.
 ***
 
 
