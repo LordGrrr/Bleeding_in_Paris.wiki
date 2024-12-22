@@ -58,7 +58,7 @@ Je prône une **destruction** de la France Macronienne xénophobe et Eugéniste.
 * * Les méfaits du colonialisme (ex: guerre d'Algérie et les anciens collabos).
 * * ...  
   
-📦 **Séparation** des Familles possédantes et des contenus Médias, séparation du Hardware et du Software.    
+📦 **Séparation** des Familles possédantes et des contenus Médias, séparation du Hardware et du Software. Insertion du Middleware alias l'Interzone.    
   
 📦 **Décorrélation des Administrations** Structurelle (Énergie, transport, ...) et financière (Gestion) d'avec celles Humaine (Citoyens et Résidents).  
 Les choix du passé sont aujourd'hui dans la gestion, leur évolution est de l'ordre de l'équilibre inertiel, alors que les changement sociaux ne peuvent et ne doivent être décidé par quelques uns sans le regard ni l'avis de tout les autres **(barrière anti-eugénique)**...  
