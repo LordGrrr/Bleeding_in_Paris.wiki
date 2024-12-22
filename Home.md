@@ -16,7 +16,7 @@ _"Les promesses n'engagent que ceux qui y croit."_
 ***
 
 # Appel à la Haine:
-Restez calme!
+<sub><sup>Restez calme!</sup></sub>
 
 ## Partie RÉALISTE
 L'inertie est une accumulation de mouvement (c.f. Spinner). De là, nous pouvons anticiper une trajectoire à travers des "vecteurs directionnels (origine, direction et intensité)".  
