@@ -1,3 +1,7 @@
 # 22/12/2024
 To do:  
-![CODIR Fev2023](https://github.com/user-attachments/assets/205898e1-b342-4845-97dd-2022428a1713)
+![CODIR Fev2023](https://github.com/user-attachments/assets/205898e1-b342-4845-97dd-2022428a1713)  
+
+# RIP 7 janvier 2015
+![1200x680_000_par659102](https://github.com/user-attachments/assets/55d613ec-990e-4a18-8e3e-c4eeb42039b8)  
+![860_000_par2004011468968](https://github.com/user-attachments/assets/363e8637-6b21-4224-9244-3b07d9dc10d9)
