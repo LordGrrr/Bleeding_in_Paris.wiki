@@ -2,7 +2,7 @@
 
 # It's 2 Late
   
-### **Les criminels à l'ecstasy et l'hologramme Hericord**, le moteur de l'extrême-droite alias les eugénistes, doivent être éradiqués avec de la dynamite et des bazooka et puis des pierres dans la gueule bandes de cons! (burps) 
+### **Les criminels à l'ecstasy et l'hologramme Hericord**, le moteur de l'extrême-droite alias les eugénistes, doivent être éradiqués avec de la dynamite et des bazookas et puis des pierres dans la gueule bandes de cons! (burps) 
   
 **Les idéalistes-dystopique ont fait leur temps!**
 
