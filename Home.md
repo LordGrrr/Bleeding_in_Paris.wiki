@@ -15,6 +15,8 @@ _"Les promesses n'engagent que ceux qui y croit."_
 **500 000€** pour bibi (moi-même alias Laurent Beysson) et je m'engage à ne pas donner suite pour toutes les saloperies que vous avez orchestrées contre ma personne.
 ***
 
+#Appel à la Haine:
+Restez calme!
 
 ## Partie RÉALISTE
 L'inertie est une accumulation de mouvement (c.f. Spinner). De là, nous pouvons anticiper une trajectoire à travers des "vecteurs directionnels (origine, direction et intensité)".  
