@@ -44,11 +44,9 @@ _**It's gonna be bloody!**_
 ## Avant-Propos
 
 Je prône une **destruction** de la France Macronienne xénophobe et Eugéniste. Avec elle, **le démontage de la Vème république** qui à malheureusement laissée passé la Macronie.  
-**Sauvons ce qu'il reste par _package_ 📦**
+**Sauvons ce qu'il reste par _package_ 📦** 
   
-<details>  
-  
-<summary>📦📦📦📦</summary>  
+📦📦📦📦
   
 📦 **Protection** de l'école élémentaire **contre** l'Administration.  
 * 📦 Préserver le développement des enfants en protégeant les mamans des pollutions environnementale, des sex-chemers, ...
@@ -71,7 +69,7 @@ Les choix du passé sont aujourd'hui dans la gestion, leur évolution est de l'o
 📦 **Upgrade des Cerveaux franco-français sur l'informatique et l'état de l'Art.**  Ne serait-ce que pour éviter ce genre de [chose](https://www.sciencespo.fr/college/fr/formations/bachelor-arts-sciences/ufr-mathematiques-universite-paris)  
   
 📦  _More and more 2 come..._  
-</details>  
+
 
 # Retour à l'échelle Humaine
 ## Libéralisme et Anarchie
