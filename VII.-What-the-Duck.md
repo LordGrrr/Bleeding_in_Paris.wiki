@@ -1,5 +1,5 @@
 # 22/12/2024
-[Ambiance](https://youtu.be/wU-hECzJwcM?si=ajRZ84K1GHueeaSl)  
+**Ambiance:**[ K.O. - Bande-annonce](https://youtu.be/wU-hECzJwcM?si=ajRZ84K1GHueeaSl)  
 ![CODIR Fev2023](https://github.com/user-attachments/assets/205898e1-b342-4845-97dd-2022428a1713)  
 ![f1b25e9ae992af813ed9e8a47b16912d](https://github.com/user-attachments/assets/15848a4c-c00b-4648-aa15-d74407ba1025)
 
