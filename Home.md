@@ -1,5 +1,5 @@
 ## Work in progress
-⚠️ Sujet hautement douloureux avec absence de relecteur d'où une présence élevée de coquilles et de photes!
+⚠️ Sujet hautement douloureux avec absence de relecteur d'où une présence élevée de coquilles et de phottes!
 # It's 2 Late
   
 ### **Les criminels à l'ecstasy et l'hologramme Hericord**, le moteur de l'extrême-droite alias les eugénistes, doivent être éradiqués avec de la dynamite et des bazookas et puis des pierres dans la gueule bandes de cons! (burps) 
