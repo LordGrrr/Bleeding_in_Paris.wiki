@@ -9,6 +9,7 @@ temp: offre & demabde / envie & besoin
 
 ### Notre système limbique connecte nos psychés. PAS NOS CONSCIENCES!  
 ### Seule la relaton humaine connecte nos consciences.
+La colonne vertébrale nous sous-tend (champs supra-conducteur) à travers laquelle nos Psychés s'harmonise grâce auxquels nos Conscience co-existent.  
 
 ## Pronoms & Ordination. ⚠️URGENT! Perte de "Savoir-Vivre"
 Je tue il où elle
