@@ -1,3 +1,8 @@
+## Msg personnel
+**"J'accuse Odile GUERIN et Corentine BURON de COMPLOTER contre le père de sa fille à savoir moi-même Laurent Baysson!"**  
+**Bitches!!!**  
+
+***
 
 temp: offre & demabde / envie & besoin  
 ![dfdsfsdfs](https://github.com/user-attachments/assets/0590bc14-12b2-4687-9a39-d9dc2baaf29d)
