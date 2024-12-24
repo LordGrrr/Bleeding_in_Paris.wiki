@@ -22,6 +22,8 @@ Siné (1928-2016)
 ![maurice-sinet-dit-quot-sine-quot-photo-afp-couverture-sine-mensuel-1462440957](https://github.com/user-attachments/assets/08243dd1-3740-4f13-af17-f3b5a7063553)  
 Die? Rather perish!
 
+**Un état d'esprit purement laïque. C.à.d. la place pour Tout le monde, pas l'un plus que l'autre!"**
+
 ## We R Human
 ![unnamed](https://github.com/user-attachments/assets/98333be7-ea34-4f99-8641-c3c58feaabcf)
 
