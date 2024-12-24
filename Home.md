@@ -44,6 +44,7 @@ _**It's gonna be bloody!**_
 ## Avant-Propos
 
 Je prône une **destruction** de la France Macronienne xénophobe et Eugéniste. Avec elle, **le démontage de la Vème république** qui à malheureusement laissée passé la Macronie.  
+Selon moi, la Vème est un piège à miel fait pour "capturer" les **fourmies"** qui volent le miel des abeilles.
 **Sauvons ce qu'il reste par _package_ 📦** 
   
 📦📦📦📦
