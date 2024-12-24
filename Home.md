@@ -240,8 +240,8 @@ Les "Vieux", dont maintenant je suis (51), perçoivent ce qu'ils connaissent et 
 De la même manière, la différence d'une générations à une autre sera **toujours structurellement Linéaire**, chacunes marquant l'empreinte de son époque.
 
 ## 🌶️ Sexe
-Le besoin d'étendre la **_Sophistication_** et de diminuer les barbituriques avant effondrement de la Civilisation.
-
+Le besoin d'étendre la **_Sophistication_** et de diminuer les barbituriques avant effondrement de la Civilisation.  
+[24H avec des polyamoureux - Broute 24](https://youtu.be/0uD10O7lGUc?si=dvKA8O7EdfkmRmet)  
 ### From 1972, Fritz the Cat
 [![Fritz the Cat - inside](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/564794c1-7916-492a-a3fd-4a589e94f28d)  
 Extrait](https://youtu.be/CDUks0pqMG0?si=eMnlU8hG1gElPAua)  
