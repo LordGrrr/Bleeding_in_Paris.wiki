@@ -17,7 +17,8 @@ _"... C'est un catastrophe pour l'UMP mais c'est pas de ma faute (comme à dit l
 ### Point de vue personnel
 Kara à graver son monologue de 2014 sur Europe 1 à grand coup d'amphétamine pour faire une "bonne performance" (dopage) et n'a su s'en défaire depuis.  
 L'amphétamine étant idéale pour mémoriser des "listes de courses", des séquences itératives.  
-> ⚠️ L'affect étant de nature **kinétique** à travers les relations humaines, attention aux dégâts d'ordre relationnel. [Psycho kinétique](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/VI.-La-Psycho%E2%80%90kin%C3%A9tique#de-kin%C3%A9tique-%C3%A0-it%C3%A9ratif)  
+> ⚠️ L'affect étant de nature **kinétique** à travers les relations humaines, attention aux dégâts d'ordre relationnel.  
+> _"Le rapport à autrui se devant de rester Naturelle et sans préjuger quant à toutes certitudes anticipatoire injustifié."_ [Psycho kinétique](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/VI.-La-Psycho%E2%80%90kin%C3%A9tique#de-kin%C3%A9tique-%C3%A0-it%C3%A9ratif)  
   
 **Bref, ce type est un idiot belliqueux.**  
 ![udate](https://github.com/user-attachments/assets/5f68d651-708b-4342-890e-01934eac29ab)
