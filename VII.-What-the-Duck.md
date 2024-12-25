@@ -10,6 +10,7 @@ _"... C'est un catastrophe pour l'UMP mais c'est pas de ma faute (comme à dit l
 [Européennes 2014](https://youtu.be/gJJFcrcfaHE?si=0aOVvgE_i-5XmSn7)
 
 ## 10 ans plus tard, Alexandre Kara met en œuvre son analyse dans le réel
+### Réduire le différenciel entre la droite et l'extrême droite. (fermons la crise)
 **Ambiance:**[ K.O. - Bande-annonce](https://youtu.be/wU-hECzJwcM?si=ajRZ84K1GHueeaSl)    
 ### Point de vue personnel
 Kara à graver son monologue de 2014 sur Europe 1 à grand coup d'amphétamine pour faire une "bonne performance" (dopage) et n'a su s'en défaire depuis.  
