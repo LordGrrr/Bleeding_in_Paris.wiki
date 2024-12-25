@@ -3,7 +3,7 @@
 ## Alexandre Kara ou le mixup de la sémantique sous amphétamine
 ### Analyse de la cuisine interne de la droite comme étant le réel unique de la politique du pays au mépris de l'ensemble.  
 
-_"... C'est un catastrophe pour l'UMP mais c'est pas de ma faute.  
+_"... C'est un catastrophe pour l'UMP mais c'est pas de ma faute (comme à dit l'autre).  
 ... En gros il faut aller chercher la réponse du côté de la gauche. Aujourd'hui c'est la gauche qui est responsable et personne d'autre. (amalgame d'être aux responsabilités avec être responsable)   
 ... C'est parce que le différenciel entre le FN et l'UMP est tellement important (which is good) que **la crise est ouverte**."_
 [![kara_la_radasse](https://github.com/user-attachments/assets/80939ca8-b751-4b84-a751-2e7ce68d2e5e)](https://youtu.be/gJJFcrcfaHE?si=0aOVvgE_i-5XmSn7)  
