@@ -1,7 +1,5 @@
 # 25/12/2024 🎄 
 
-**Ambiance:**[ K.O. - Bande-annonce](https://youtu.be/wU-hECzJwcM?si=ajRZ84K1GHueeaSl)  
-
 ## Alexandre Kara
 ### Analyse de la cuisine interne de la droite comme étant le réel unique de la politique du pays au mépris de l'ensemble.  
 
@@ -12,6 +10,7 @@ _"... C'est un catastrophe pour l'UMP mais c'est pas de ma faute.
 [Européennes 2014](https://youtu.be/gJJFcrcfaHE?si=0aOVvgE_i-5XmSn7)
 
 ## 10 ans plus tard, Alexandre Kara met en œuvre son analyse dans le réel
+**Ambiance:**[ K.O. - Bande-annonce](https://youtu.be/wU-hECzJwcM?si=ajRZ84K1GHueeaSl)    
 ### Point de vue personnel:
 Kara à graver son monologue de 2014 sur Europe 1 à grand coup d'amphétamine (dopage) et n'a su s'en défaire depuis.  
 ![ghfghf](https://github.com/user-attachments/assets/4fe99f0b-6073-4ad1-af3c-212dc42eadd0)
