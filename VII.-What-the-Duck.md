@@ -1,7 +1,5 @@
 # 25/12/2024 🎄 
-## Marché à Lolo
-🔴 Mine  
-🌀 Ours  
+
 **Ambiance:**[ K.O. - Bande-annonce](https://youtu.be/wU-hECzJwcM?si=ajRZ84K1GHueeaSl)  
 
 ## Alexandre Kara
@@ -14,14 +12,17 @@ _"... C'est un catastrophe pour l'UMP mais c'est pas de ma faute.
 [Européennes 2014](https://youtu.be/gJJFcrcfaHE?si=0aOVvgE_i-5XmSn7)
 
 ## 10 ans plus tard, Alexandre Kara met en œuvre son analyse dans le réel
-Point de vue personnel: Kara à graver son monologue de 2014 sur Europe 1 à grand coup d'amphétamine (dopage) et n'a su s'en défaire depuis.  
+### Point de vue personnel:
+Kara à graver son monologue de 2014 sur Europe 1 à grand coup d'amphétamine (dopage) et n'a su s'en défaire depuis.  
 ![ghfghf](https://github.com/user-attachments/assets/4fe99f0b-6073-4ad1-af3c-212dc42eadd0)
 
+### Marché à Lolo
+🔴 Mine  
+🌀 Ours  
 
 
 
-
-# RIP 7 janvier 2015
+# RIP 7 janvier 2015 - Barboozes Attack
 Cabu (1938-2015)  
 ![1200x680_000_par659102](https://github.com/user-attachments/assets/55d613ec-990e-4a18-8e3e-c4eeb42039b8)  
 ![860_000_par2004011468968](https://github.com/user-attachments/assets/363e8637-6b21-4224-9244-3b07d9dc10d9)
@@ -35,6 +36,20 @@ Siné (1928-2016)
 Die? Rather perish!
 
 **Un état d'esprit purement laïque. C.à.d. la place pour Tout le monde, pas l'un plus que l'autre!"**
+## Ooops
+![ill_1187534_sarkodroitdelhomme](https://github.com/user-attachments/assets/af75de55-1acb-46ed-8478-98352e394e4b)  
+[Le monde 2012](https://www.lemonde.fr/societe/article/2012/05/05/nicolas-sarkozy-et-mouammar-kadhafi-les-mysteres-d-une-liaison-dangereuse_1696325_3224.html)  
+![so-57ecd1a366a4bdbe429ded63-ph0](https://github.com/user-attachments/assets/09ab1f4d-3d0c-4633-aeb9-7fa32c8a2a25)  
+(1942-2011)  
+[France Culture](https://www.radiofrance.fr/franceculture/kadhafi-a-t-il-finance-nicolas-sarkozy-5508977)  
+
+## Condamnation de Nicolas Sarkozy
+### 23/12/2024
+[![cnews-logo](https://github.com/user-attachments/assets/476b588a-0ac9-4cc3-9794-f65454a348cc)
+
+[ «Les juges décident à notre place», s'insurge Élisabeth Lévy](https://www.cnews.fr/france/2024-12-23/condamnation-de-nicolas-sarkozy-les-juges-decident-notre-place-sinsurge-elisabeth)  
+Qui est "notre place?   
+
 
 ## We R Human
 ![unnamed](https://github.com/user-attachments/assets/98333be7-ea34-4f99-8641-c3c58feaabcf)
