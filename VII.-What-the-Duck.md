@@ -13,6 +13,7 @@ _"... C'est un catastrophe pour l'UMP mais c'est pas de ma faute.
 **Ambiance:**[ K.O. - Bande-annonce](https://youtu.be/wU-hECzJwcM?si=ajRZ84K1GHueeaSl)    
 ### Point de vue personnel
 Kara à graver son monologue de 2014 sur Europe 1 à grand coup d'amphétamine pour faire une "bonne performance" (dopage) et n'a su s'en défaire depuis.  
+**Bref, ce type est un idiot belliqueux. **
   
 ![udate](https://github.com/user-attachments/assets/5f68d651-708b-4342-890e-01934eac29ab)
 
