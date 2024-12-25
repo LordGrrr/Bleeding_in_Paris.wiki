@@ -1,6 +1,6 @@
 # 25/12/2024 🎄 
 
-## Alexandre Kara
+## Alexandre Kara ou le mixup de la sémantique sous amphétamine
 ### Analyse de la cuisine interne de la droite comme étant le réel unique de la politique du pays au mépris de l'ensemble.  
 
 _"... C'est un catastrophe pour l'UMP mais c'est pas de ma faute.  
