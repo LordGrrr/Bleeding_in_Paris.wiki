@@ -5,7 +5,7 @@
 
 _"... C'est un catastrophe pour l'UMP mais c'est pas de ma faute (comme à dit l'autre).  
 ... En gros il faut aller (oui mais, il n'y a qu'a) chercher la réponse du côté de la gauche. Aujourd'hui c'est la gauche qui est responsable et personne d'autre. (amalgame d'être aux responsabilités avec être responsable)   
-... C'est parce que le différenciel entre le FN et l'UMP est tellement important (which is good) que **la crise est ouverte**."_
+... C'est parce que le différenciel entre le FN et l'UMP est tellement important (which is good) que **la crise est ouverte** (en interne)."_
 [![kara_la_radasse](https://github.com/user-attachments/assets/80939ca8-b751-4b84-a751-2e7ce68d2e5e)](https://youtu.be/gJJFcrcfaHE?si=0aOVvgE_i-5XmSn7)  
 [Européennes 2014](https://youtu.be/gJJFcrcfaHE?si=0aOVvgE_i-5XmSn7)
 
