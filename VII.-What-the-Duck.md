@@ -37,11 +37,13 @@ Die? Rather perish!
 **Un état d'esprit purement laïque. C.à.d. la place pour Tout le monde, pas l'un plus que l'autre!"**
 ## Ooops
 ![ill_1187534_sarkodroitdelhomme](https://github.com/user-attachments/assets/af75de55-1acb-46ed-8478-98352e394e4b)  
-[Le monde 2012](https://www.lemonde.fr/societe/article/2012/05/05/nicolas-sarkozy-et-mouammar-kadhafi-les-mysteres-d-une-liaison-dangereuse_1696325_3224.html)  
+[Décembre 2007 : la République française accueille Kadhafi](https://www.parismatch.com/Actu/Politique/Decembre-2007-la-Republique-francaise-accueille-Kadhafi-1483955)  
+
 ![so-57ecd1a366a4bdbe429ded63-ph0](https://github.com/user-attachments/assets/09ab1f4d-3d0c-4633-aeb9-7fa32c8a2a25)  
 (1942-2011)  
-[France Culture](https://www.radiofrance.fr/franceculture/kadhafi-a-t-il-finance-nicolas-sarkozy-5508977)  
-
+ 
+[Le monde 2012](https://www.lemonde.fr/societe/article/2012/05/05/nicolas-sarkozy-et-mouammar-kadhafi-les-mysteres-d-une-liaison-dangereuse_1696325_3224.html)  
+[France Culture 2017](https://www.radiofrance.fr/franceculture/kadhafi-a-t-il-finance-nicolas-sarkozy-5508977)  
 ## Condamnation de Nicolas Sarkozy
 ### 23/12/2024
 [![cnews-logo](https://github.com/user-attachments/assets/476b588a-0ac9-4cc3-9794-f65454a348cc)
