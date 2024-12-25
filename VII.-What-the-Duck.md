@@ -49,7 +49,8 @@ Die? Rather perish!
 [ «Les juges décident à notre place», s'insurge Élisabeth Lévy](https://www.cnews.fr/france/2024-12-23/condamnation-de-nicolas-sarkozy-les-juges-decident-notre-place-sinsurge-elisabeth)  
 Qui est "notre place?   
 
-
+### Point de vue personnel
+Au dessus de la Justice, il n'y a que la barbarie alias **la sauvagerie organisée**.  
 ## We R Human
 ![unnamed](https://github.com/user-attachments/assets/98333be7-ea34-4f99-8641-c3c58feaabcf)
 
