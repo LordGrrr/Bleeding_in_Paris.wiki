@@ -335,6 +335,24 @@ Une sélection dite de "[Darwin**isme**-naturelle](https://www.google.com/search
 Pour m'avoir imposé le _**Darwinisme-Social**_, Beysson vous impose à son tour le _**Social-Quantum**_.  
 Une maitrise de la théorie des groupes étant nécessaire, à bon entendeur SALUT les CONNARDS!
 
+## Capital
+**500 000€**
+### Financement
+Un placement avec un rendement de 10% par an rapporte:
+```
+500 000 € * 0.1 = 50 000 €
+```
+Répartie sur 12 mois:
+```
+50 000 € / 12 = 4 166,6666666666666666666666666667 €
+```
+
+***Conclusion:*** 
+Avec un capital de 500 000 € placer en bourse, les dividendes mensuels se montent à plus de <ins>**4 166 €**</ins>.  
+Le tout sans avoir à bouger son derche et/ou produire quoi que ce soit.  
+  
+Bandes de sales merde! Qu'avez-vous à CASSER-LES-COUILLES de ceux qui veulent vivre ensemble?
+
 ## Eugénisme = Fourre-Tout
 
 > **Définition**  
