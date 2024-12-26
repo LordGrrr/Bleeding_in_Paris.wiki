@@ -265,4 +265,5 @@ Dans tout les cas, laissez le venir dans l'assurance de sa propre arrogance que 
 ##
 ![fond-panoramique-minimal-paysage-marin-horizon-ciel-clair-au-dessus-mer_124717-1542](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/b6f1d063-aed2-4e2f-8060-130d116e306c) 
 ## Good Times, Bad Times
-![bien être drawio](https://github.com/user-attachments/assets/051da41f-e363-4def-ba44-88e6b93abfca)
+![bien être drawio](https://github.com/user-attachments/assets/93348e9f-c508-47bd-8c09-2c8ec7966e9c)
+
