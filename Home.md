@@ -331,5 +331,9 @@ Le Fachisme, le Nazisme où encore le Francisme ne sont que des doctrines du pas
 ### École Médecine et Ingénieur
 Une sélection dite de "[Darwin**isme**-naturelle](https://www.google.com/search?q=green+washing)" ou l'intellect n'est clairement pas mis en avant et ou l'environnement financier des parents avantage les moins pertinents. 
 
+# Challenge
+Pour m'avoir imposé le _**Darwinisme-social**_, Beysson vous impose à son tour le _**Social-Quantum**_.  
+Une maitrise de la théorie des groupes étant nécessaire, à bon entendeur SALUT les CONNARDS!
+
   
 
