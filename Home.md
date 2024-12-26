@@ -338,7 +338,7 @@ Une maitrise de la théorie des groupes étant nécessaire, à bon entendeur SAL
 ## Eugénisme = Fourre-Tout
 
 > **Définition**  
-> Fourre-Tout: Texte, discours, œuvre, etc., qui contient dans un grand désordre des idées diverses.
+> Fourre-Tout: Texte, discours, œuvre, etc., qui contient dans un **grand désordre** des idées diverses.
 
 
   
