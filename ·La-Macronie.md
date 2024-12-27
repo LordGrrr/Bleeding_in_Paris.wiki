@@ -110,7 +110,7 @@ Afin d'éviter que la mACRONIE ne [noie le poisson](https://www.google.com/searc
 **13 mai 2022** — _"Le Président de la République a souligné à son homologue argentin l'opportunité pour les deux pays de resserrer leurs liens en lançant de nouveaux projets de [transition énergétique, d’énergies propres](https://www.google.com/search?q=green+washing&oq=green+washing&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQABiABDIJCAIQABgKGIAEMgcIAxAAGIAEMgkIBBAAGAoYgAQyBwgFEAAYgAQyCQgGEC4YChiABDIHCAcQABiABDIJCAgQABgKGIAEMgkICRAAGAoYgATSAQg4MjgwajBqNKgCALACAA&sourceid=chrome&ie=UTF-8) ainsi que dans les domaines de la [culture](https://www.google.com/search?q=chemsex+paris&sca_esv=562123659&tbm=isch&source=lnms&sa=X&ved=2ahUKEwiK86WDoYuBAxWhcKQEHW3bBTcQ_AUoAnoECAQQBA&biw=1030&bih=961&dpr=1), de [l'éducation](https://www.google.com/search?q=education+national+tol%C3%A9rance+transgenre&sca_esv=563685443&hl=fr&tbm=isch) et de la [défense](https://www.meretmarine.com/fr/defense/focus-le-porte-avions-francais-de-nouvelle-generation-pa-ng)."_  
 [Lien https://www.elysee.fr/manu](https://www.elysee.fr/emmanuel-macron/2022/05/13/declaration-du-president-emmanuel-macron-et-du-president-de-la-republique-argentine-alberto-fernandez)
 
-## Last events
+## Last events (27/12/2024)
 ![image](https://github.com/user-attachments/assets/2c0f5519-5c66-46a4-a4de-f1653ae2c88f)  
 💀 Nouvel ambassadeur 💀 (07/2023) **Anniversaire de Paula**
 
