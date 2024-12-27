@@ -111,8 +111,9 @@ Afin d'éviter que la mACRONIE ne [noie le poisson](https://www.google.com/searc
 [Lien https://www.elysee.fr/manu](https://www.elysee.fr/emmanuel-macron/2022/05/13/declaration-du-president-emmanuel-macron-et-du-president-de-la-republique-argentine-alberto-fernandez)
 
 ## Last events (27/12/2024)
+💀 Nouvel ambassadeur 💀 (07/2023) **Anniversaire de Paula**  
 ![398825769-2c0f5519-5c66-46a4-a4de-f1653ae2c88f](https://github.com/user-attachments/assets/4218b7e4-2ddc-4d5c-a756-817dc76d4e12)  
-💀 Nouvel ambassadeur 💀 (07/2023) **Anniversaire de Paula**
+
 
 ![Javier_Milei_en_el_Salón_Blanco_2_(cropped)](https://github.com/user-attachments/assets/f21fe4b3-49b4-4a5b-a81d-7573a1096235)  
 Nouveau président (11/2023) **Anniversaire de Laurent**
