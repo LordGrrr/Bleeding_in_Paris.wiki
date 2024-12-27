@@ -2,7 +2,7 @@
 ## Une affaire de Famille, Beysson-Bugeon
 Ma source Culturelle n'est ni plus ni moins que mon Parrain et Oncle, **monsieur Jean-Claude Bugeon** marié à **Collette Beysson**, ma tante. Jean-Claude fût Chef de loge de la _Franc-Maçonnerie_ pour la région Touraine.  
     
-Décédé pendant la période de [confinement](https://youtu.be/zA2JjodD6IU?si=UGIuRBf3RpZtDPpW) "Covid", personne n'a pu assister à son enterrement célébré à la [Cathédrale de Tour](https://www.google.com/search?q=cath%C3%A9drale+de+tours&tbm=isch) qui était, m'a t'on dit, en travaux ce jour là.  
+Décédé pendant la période de [confinement](https://youtu.be/zA2JjodD6IU?si=UGIuRBf3RpZtDPpW) "Covid19 (pour 2019)", personne n'a pu assister à son enterrement célébré à la [Cathédrale de Tour](https://www.google.com/search?q=cath%C3%A9drale+de+tours&tbm=isch) qui était, m'a t'on dit, en travaux ce jour là.  
 Triste cérémonial pour **un Homme qui à tant œuvré pour les autres**.  
   
 Paix à son âme. **Tonton je t'aime** et au passage, Jean-Toto, son fils cadet, aussi ❤️.  
