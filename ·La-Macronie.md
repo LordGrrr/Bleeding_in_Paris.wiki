@@ -112,10 +112,10 @@ Afin d'éviter que la mACRONIE ne [noie le poisson](https://www.google.com/searc
 
 ## Last events
 ![image](https://github.com/user-attachments/assets/2c0f5519-5c66-46a4-a4de-f1653ae2c88f)  
-💀 Nouvel ambassadeur (07/2023) 💀 
+💀 Nouvel ambassadeur (07/2023) 💀 **Anniversaire de Paula*
 
 ![Javier_Milei_en_el_Salón_Blanco_2_(cropped)](https://github.com/user-attachments/assets/f21fe4b3-49b4-4a5b-a81d-7573a1096235)  
-Nouveau président (11/2023)
+Nouveau président (11/2023) **Anniversaire de Laurent**
 ## La circulaire Blanquer 
 [Figaro 2021 - Face a la confusion des genres](https://www.lefigaro.fr/vox/societe/circulaire-blanquer-l-ecole-face-a-la-confusion-des-genres-20211115)  
   
