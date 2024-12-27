@@ -101,20 +101,54 @@ _Fuck the t.v., fuck Boboland!_
 ## Un système-Central peuplé d'[_ex-liberaux_](https://fr.wikipedia.org/wiki/Arts_lib%C3%A9raux)
 [Un Système-Central type ex. Union Soviétique](https://fr.wikipedia.org/wiki/Union_des_r%C3%A9publiques_socialistes_sovi%C3%A9tiques).
 Depuis le  4 octobre 1958, **soit 12 ans après la libération de Paris** par la Résistance française et Grâce à la venue des Alliés, le Général De Gaulle et son équipe ont du faire face à une problématique purement Franco-française... [Extrait](https://youtu.be/o6pcBGpag2o)
+# Challenge
+Pour m'avoir imposé le _**Darwinisme-Social**_, Beysson vous impose à son tour le _**Social-Quantum**_.  
+Une maitrise de la théorie des groupes étant nécessaire, à bon entendeur SALUT les CONNARDS!
+
+## Capital
+**500 000€**
+### Financement
+Un placement avec un rendement de 10% par an rapporte:
+```
+500 000 € * 0.1 = 50 000 €
+```
+Répartie sur 12 mois:
+```
+50 000 € / 12 = 4 166,6666666666666666666666666667 €
+```
+
+***Conclusion:*** 
+Avec un capital de 500 000 € placer en bourse, les dividendes mensuels se montent à plus de <ins>**4 166 €**</ins>.  
+Le tout sans avoir à bouger son derche et/ou produire quoi que ce soit.  
+  
+Bandes de sales merde! Qu'avez-vous à CASSER-LES-COUILLES de ceux qui veulent vivre ensemble?
+
+> ***Reminder***  
+> A faire des tunes sans rien produire, l'inflation d'un bulle virtuel tend vers un effondrement du système dit de valeur ou tout type de capital risque, à terme, de ne plus rien valoir.  
+> Consommer ne devenant plus que d'acheter de futur déchets manufacturés...
+
+### De nos jours, la misère est tout simplement inacceptable!
+
+### Msg Personnel et appel à la haine:
+**Guastella senior doit mourir au plus vitre car ce n'est qu'un sale connard de sac à merde!**  
+**Voler l'Amour de ma Vie pour sa bite et celle de ses copains est tout simplement une insulte au Vivant.**
 ***
-## 🌶️ Sexe
+# 🌶️ Sexe
 ### La sexualité chez l'être humain engendre des structures relationnelles "pilotées" par notre système limbique, géré par notre affect psychique Naturel.  
 **Plus le temps passe et plus ces structures deviennent inertielles et perrerines à nos existences.**
 
 > C'est Psyché qui gère!
 
-:warning Le besoin d'étendre la **_Sophistication_** et de diminuer les barbituriques avant effondrement de la Civilisation devient urgent.  
+⚠️ Le besoin d'étendre la **_Sophistication_** et de diminuer les barbituriques avant effondrement de la Civilisation devient urgent.  
   
 ### From 1972, Fritz the Cat
 [![Fritz the Cat - inside](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/564794c1-7916-492a-a3fd-4a589e94f28d)  
 Extrait](https://youtu.be/CDUks0pqMG0?si=eMnlU8hG1gElPAua)  
-[24H avec des polyamoureux - Broute 24](https://youtu.be/0uD10O7lGUc?si=dvKA8O7EdfkmRmet) 
+### Regarder les choses anciennes avec un regard neuf (Nietzsche)
+[![hq720](https://github.com/user-attachments/assets/35b1866d-efcc-4a41-bddf-99e21c2d91b1)  
+24H avec des polyamoureux - Broute 24](https://youtu.be/0uD10O7lGUc?si=dvKA8O7EdfkmRmet) 
 
+## Le monde actuel (2025)
 ### Barbituriques + Société = Partouze psychique qui rend débile
 **Alias nidifier dans ses instincts **grégaire** plutôt que de construire dessus.**
 > c.f. La caverne de Platon bandes de Cons...
@@ -340,34 +374,7 @@ Le Fachisme, le Nazisme où encore le Francisme ne sont que des doctrines du pas
 ### École Médecine et Ingénieur
 Une sélection dite de "[Darwin**isme**-naturelle](https://www.google.com/search?q=green+washing)" ou l'intellect n'est clairement pas mis en avant et ou l'environnement financier des parents avantage les moins pertinents. 
 
-# Challenge
-Pour m'avoir imposé le _**Darwinisme-Social**_, Beysson vous impose à son tour le _**Social-Quantum**_.  
-Une maitrise de la théorie des groupes étant nécessaire, à bon entendeur SALUT les CONNARDS!
 
-## Capital
-**500 000€**
-### Financement
-Un placement avec un rendement de 10% par an rapporte:
-```
-500 000 € * 0.1 = 50 000 €
-```
-Répartie sur 12 mois:
-```
-50 000 € / 12 = 4 166,6666666666666666666666666667 €
-```
-
-***Conclusion:*** 
-Avec un capital de 500 000 € placer en bourse, les dividendes mensuels se montent à plus de <ins>**4 166 €**</ins>.  
-Le tout sans avoir à bouger son derche et/ou produire quoi que ce soit.  
-  
-Bandes de sales merde! Qu'avez-vous à CASSER-LES-COUILLES de ceux qui veulent vivre ensemble?
-
-> ***Reminder***  
-> A faire des tunes sans rien produire, l'inflation d'un bulle virtuel tend vers un effondrement du système dit de valeur ou tout type de capital risque, à terme, de ne plus rien valoir.  
-> Consommer ne devenant plus que d'acheter de futur déchets manufacturés...
-
-### Msg Personnel et appel à la haine:
-Guastella senior doit mourir au plus vitre car ce n'est qu'un sale connard de sac à merde! 
 
 ## Eugénisme = Fourre-Tout
 
