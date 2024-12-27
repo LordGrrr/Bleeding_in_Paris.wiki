@@ -149,9 +149,9 @@ Extrait](https://youtu.be/CDUks0pqMG0?si=eMnlU8hG1gElPAua)
 ## Le monde actuel (2025)
 ### Msg Personnel et appel à la haine
 **Guastella senior doit mourir au plus vitre car ce n'est qu'un sale connard de sac à merde pour être venu menacer ma fille dans son environnement par sa simple présence!**  
-**Voler l'Amour de ma Vie (Paula Guastella-Onzari) pour sa bite et celle de ses copains est tout simplement une insulte au Vivant.**  
-**Je l'accuse d'avoir vendu Paula à la famille Hericord de Nice pour en faire une esclave sexuelle.**
-
+Voler l'Amour de ma Vie (Paula Guastella-Onzari) pour sa bite et celle de ses copains est tout simplement une insulte au Vivant.  
+**Je l'accuse d'avoir vendu Paula à la famille Hericord de Nice pour en faire une esclave sexuelle.**  
+> [![Sans titre](https://github.com/user-attachments/assets/c627dcf5-9dff-42ce-83f6-dff1f878258e)](https://youtu.be/Xq03axDbIuw?si=UwArHW4lbVA0Kpt0)
 ### Barbituriques + Société = Partouze psychique qui rend débile
 **Alias nidifier dans ses instincts **grégaire** plutôt que de construire dessus.**
 > c.f. La caverne de Platon bandes de Cons...
