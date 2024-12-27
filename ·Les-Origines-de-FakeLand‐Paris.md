@@ -10,7 +10,7 @@ Paix à son âme. **Tonton je t'aime** et au passage, Jean-Toto, son fils cadet,
 ![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e7fb8905-de65-4d69-ad8d-3c3cedd1a4f0)  
   
 ### Concernant feu mon père Daniel Beysson pour qui je n'ai que Amour:
-* Son dernier emploi était pour Schlumberger comme chef de projet dans la sécurisation des données financières.
+* Son dernier emploi était pour Schlumberger comme chef de projet informaticien dans la sécurisation des données financières.
 * Mise à part l'achat d'un Renault-espace, il était "fan" de BMW, Volkswagen et Mercedes.
 * Sa montre était une Piaget.
 * Il est DCD à l'âge de 49 ans parmi ses amis, lors de l'anniversaire des 50 ans d'un ami d'enfance. La classe!
