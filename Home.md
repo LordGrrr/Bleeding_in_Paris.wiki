@@ -129,9 +129,7 @@ Bandes de sales merde! Qu'avez-vous à CASSER-LES-COUILLES de ceux qui veulent v
 
 ### De nos jours, la misère est tout simplement inacceptable!
 
-### Msg Personnel et appel à la haine
-**Guastella senior doit mourir au plus vitre car ce n'est qu'un sale connard de sac à merde pour être venu menacer ma fille dans son environnement par sa simple présence!**  
-**Voler l'Amour de ma Vie pour sa bite et celle de ses copains est tout simplement une insulte au Vivant.**
+
 ***
 # 🌶️ Sexe
 ### La sexualité chez l'être humain engendre des structures relationnelles "pilotées" par notre système limbique, géré par notre affect psychique Naturel.  
@@ -149,6 +147,11 @@ Extrait](https://youtu.be/CDUks0pqMG0?si=eMnlU8hG1gElPAua)
 24H avec des polyamoureux - Broute 24](https://youtu.be/0uD10O7lGUc?si=dvKA8O7EdfkmRmet) 
 
 ## Le monde actuel (2025)
+### Msg Personnel et appel à la haine
+**Guastella senior doit mourir au plus vitre car ce n'est qu'un sale connard de sac à merde pour être venu menacer ma fille dans son environnement par sa simple présence!**  
+**Voler l'Amour de ma Vie (Paula Guastella-Onzari) pour sa bite et celle de ses copains est tout simplement une insulte au Vivant.**  
+**Je l'accuse d'avoir vendu Paula à la famille Hericord de Nice pour en faire une esclave sexuelle.**
+
 ### Barbituriques + Société = Partouze psychique qui rend débile
 **Alias nidifier dans ses instincts **grégaire** plutôt que de construire dessus.**
 > c.f. La caverne de Platon bandes de Cons...
