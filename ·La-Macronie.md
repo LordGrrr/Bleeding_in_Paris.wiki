@@ -116,6 +116,11 @@ Afin d'éviter que la mACRONIE ne [noie le poisson](https://www.google.com/searc
 
 ![Javier_Milei_en_el_Salón_Blanco_2_(cropped)](https://github.com/user-attachments/assets/f21fe4b3-49b4-4a5b-a81d-7573a1096235)  
 Nouveau président (11/2023) **Anniversaire de Laurent**
+  
+> ![cbf64cc832d04af9933737151e268828](https://github.com/user-attachments/assets/7953cab3-1d46-4025-8e08-afc3c5f5ae38)  
+> [![Sans dtitre](https://github.com/user-attachments/assets/e819374c-f841-4480-a1af-ec6291a5fb84)](https://www.youtube.com/@LordGrrr)  
+> [![Sans titre](https://github.com/user-attachments/assets/c627dcf5-9dff-42ce-83f6-dff1f878258e)](https://youtu.be/Xq03axDbIuw?si=UwArHW4lbVA0Kpt0)
+
 ## La circulaire Blanquer 
 [Figaro 2021 - Face a la confusion des genres](https://www.lefigaro.fr/vox/societe/circulaire-blanquer-l-ecole-face-a-la-confusion-des-genres-20211115)  
   
