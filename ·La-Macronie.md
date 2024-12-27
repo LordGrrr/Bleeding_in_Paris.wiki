@@ -1,10 +1,3 @@
-![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
-```ruby
-Last update:
-16:04
-lundi 20 novembre 2023 (UTC+1)
-Heure (Paris)
-```
 
 ## _Contre Mesure_ / SECURITY
 [![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/575f7254-c2d7-4540-9e50-1e2a9e7a1982)  
@@ -12,6 +5,8 @@ Wikipédia](https://fr.wikipedia.org/wiki/Coluche)
 ### Un _Technocrate_, c'est quelqu'un qui te demande ce qu'il te manque pour t'expliquer comment t'en passer.
 
 ***
+![tintin-land-thomsons](https://github.com/user-attachments/assets/f39dc620-1e03-4d4b-8f58-f28020efd59c)
+
 # Macron ou le 1er Président des Bourgeois 
 ## _Un collectif de parasites psycho-sociaux_
 ### Bourgeois: Idiot qui confond possession (matériel et immatériel) avec intelligence.
