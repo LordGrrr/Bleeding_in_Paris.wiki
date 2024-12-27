@@ -1,10 +1,4 @@
-![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
-```ruby
-Last update:
-12:34
-mercredi 19 février 2024 (UTC+2)
-Heure (Paris)
-```
+
 ## La jeunesse de la Haute Société, alias la [Société Rally](https://fr.wikipedia.org/wiki/Rallye_(soir%C3%A9e))
 Un conditionnement prévu pour ne pas voir Le patrimoine des Familles partir en confetti. Les jeunes de la haute société matérialiste étant devenus pour la plupart hors de contrôle (Alias les Quarantenaires. c.f. Drogues de Synthèse ruinant leur apprentissage).  
 
