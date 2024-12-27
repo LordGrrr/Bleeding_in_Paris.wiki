@@ -236,7 +236,7 @@ Les "Vieux", dont maintenant je suis (51), perçoivent ce qu'ils connaissent et 
 ## Le temps générationnel est un temps Linéaire
 
 **Une différence d'âge entre deux personnes sera toujours la même au fil des saisons**. Jusqu'à ce qu'une des deux personne disparaisse.  
-De la même manière, la différence d'une générations à une autre sera **toujours structurellement Linéaire**, chacunes marquant l'empreinte de son époque.
+De la même manière, la différence d'une générations à une autre sera **toujours structurellement Linéaire**, chacune marquant l'empreinte de son époque.
 
 ## 🌶️ Sexe
 Le besoin d'étendre la **_Sophistication_** et de diminuer les barbituriques avant effondrement de la Civilisation.  
@@ -244,6 +244,11 @@ Le besoin d'étendre la **_Sophistication_** et de diminuer les barbituriques av
 ### From 1972, Fritz the Cat
 [![Fritz the Cat - inside](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/564794c1-7916-492a-a3fd-4a589e94f28d)  
 Extrait](https://youtu.be/CDUks0pqMG0?si=eMnlU8hG1gElPAua)  
+### La sexualité chez l'être humain engendre des structures relationnelles "piloté" par notre système limbique, géré par notre affect psychique Naturel.  
+***Plus le temps passe et plus ces structures deviennent inertielles et perrerines à nos existences.**
+
+
+***
 
 ## Tourisme
 ### Arnaques à Gogos
