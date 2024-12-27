@@ -129,8 +129,8 @@ Bandes de sales merde! Qu'avez-vous à CASSER-LES-COUILLES de ceux qui veulent v
 
 ### De nos jours, la misère est tout simplement inacceptable!
 
-### Msg Personnel et appel à la haine:
-**Guastella senior doit mourir au plus vitre car ce n'est qu'un sale connard de sac à merde!**  
+### Msg Personnel et appel à la haine
+**Guastella senior doit mourir au plus vitre car ce n'est qu'un sale connard de sac à merde pour être venu menacer ma fille dans son environnement par sa simple présence!**  
 **Voler l'Amour de ma Vie pour sa bite et celle de ses copains est tout simplement une insulte au Vivant.**
 ***
 # 🌶️ Sexe
