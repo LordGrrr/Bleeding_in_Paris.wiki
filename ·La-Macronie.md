@@ -114,9 +114,9 @@ Afin d'éviter que la mACRONIE ne [noie le poisson](https://www.google.com/searc
 💀 Nouvel ambassadeur 💀 (07/2023) **Anniversaire de Paula**  
 ![398825769-2c0f5519-5c66-46a4-a4de-f1653ae2c88f](https://github.com/user-attachments/assets/4218b7e4-2ddc-4d5c-a756-817dc76d4e12)  
 
-
+Nouveau président (11/2023) **Anniversaire de Laurent**  
 ![Javier_Milei_en_el_Salón_Blanco_2_(cropped)](https://github.com/user-attachments/assets/f21fe4b3-49b4-4a5b-a81d-7573a1096235)  
-Nouveau président (11/2023) **Anniversaire de Laurent**
+
   
 > ![cbf64cc832d04af9933737151e268828](https://github.com/user-attachments/assets/7953cab3-1d46-4025-8e08-afc3c5f5ae38)  
 > [![Sans dtitre](https://github.com/user-attachments/assets/e819374c-f841-4480-a1af-ec6291a5fb84)](https://www.youtube.com/@LordGrrr)  
