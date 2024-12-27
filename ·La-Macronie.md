@@ -91,7 +91,7 @@ Attention à la généralisation de ses pratiques connues de certains depuis les
 [![ParteiabzeichenGold](https://github.com/user-attachments/assets/20860602-418d-4f04-bc25-96fb709a0958)  
 Documentation](https://youtu.be/vlmGknvr_Pg?si=2KQUSeHdZKu1cG6s)  
 [Rage Against the Machine - Killing In The Name - 1993](https://www.youtube.com/watch?v=8de2W3rtZsA&ab_channel=RaymondJE)  
-[antidote](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/III.-Contre-Mesures#good-times-bad-times)
+[Antidote](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/III.-Contre-Mesures#good-times-bad-times)
 
 ### Dormez braves gens La Macronie mange vos enfants par lots générationnels
 
