@@ -245,9 +245,9 @@ Le besoin d'étendre la **_Sophistication_** et de diminuer les barbituriques av
 [![Fritz the Cat - inside](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/564794c1-7916-492a-a3fd-4a589e94f28d)  
 Extrait](https://youtu.be/CDUks0pqMG0?si=eMnlU8hG1gElPAua)  
 ### La sexualité chez l'être humain engendre des structures relationnelles "piloté" par notre système limbique, géré par notre affect psychique Naturel.  
-***Plus le temps passe et plus ces structures deviennent inertielles et perrerines à nos existences.**
+**Plus le temps passe et plus ces structures deviennent inertielles et perrerines à nos existences.**
 
-
+> C'est Psyché qui gère!
 ***
 
 ## Tourisme
