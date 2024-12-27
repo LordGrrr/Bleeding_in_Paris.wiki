@@ -13,7 +13,7 @@ Paix à son âme. **Tonton je t'aime** et au passage, Jean-Toto, son fils cadet,
 * Son dernier emploi était pour Schlumberger comme chef de projet informaticien dans la sécurisation des données financières.
 * Mise à part l'achat d'un Renault-espace, il était "fan" de BMW, Volkswagen et Mercedes.
 * Sa montre était une Piaget.
-* Il est DCD à l'âge de 49 ans parmi ses amis, lors de l'anniversaire des 50 ans d'un ami d'enfance avec lequel il avait fait son service militaire dans les bérets rouges à Madagascar.
+* Il est DCD à l'âge de 49 ans parmi ses amis, lors de l'anniversaire des 50 ans d'un ami d'enfance avec lequel il avait fait son service militaire chez les bérets rouges à Madagascar.
 * La classe!
 
 ***
