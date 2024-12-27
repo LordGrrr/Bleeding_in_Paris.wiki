@@ -1,3 +1,24 @@
+# Préambule
+## Une affaire de Famille, Beysson-Bugeon
+Ma source Culturelle n'est ni plus ni moins que mon Parrain et Oncle, **monsieur Jean-Claude Bugeon** marié à **Collette Beysson**, ma tante. Jean-Claude fût Chef de loge de la _Franc-Maçonnerie_ pour la région Touraine.  
+    
+Décédé pendant la période de [confinement](https://youtu.be/zA2JjodD6IU?si=UGIuRBf3RpZtDPpW) "Covid", personne n'a pu assister à son enterrement célébré à la [Cathédrale de Tour](https://www.google.com/search?q=cath%C3%A9drale+de+tours&tbm=isch) qui était, m'a t'on dit, en travaux ce jour là.  
+Triste cérémonial pour **un Homme qui à tant œuvré pour les autres**.  
+  
+Paix à son âme. **Tonton je t'aime** et au passage, Jean-Toto, son fils cadet, aussi ❤️.  
+  
+![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e7fb8905-de65-4d69-ad8d-3c3cedd1a4f0)  
+  
+### Concernant feu mon père Daniel Beysson pour qui je n'ai que Amour:
+* Son dernier emploi était pour Schlumberger comme chef de projet dans la sécurisation des données financières.
+* Mise à part l'achat d'un Renault-espace, il était "fan" de BMW, Volkswagen et Mercedes.
+* Sa montre était une Piaget.
+* Il est DCD à l'âge de 49 ans parmi ses amis, lors de l'anniversaire des 50 ans d'un ami d'enfance. La classe!
+
+***
+
+***
+
 
 ## La jeunesse de la Haute Société, alias la [Société Rally](https://fr.wikipedia.org/wiki/Rallye_(soir%C3%A9e))
 Un conditionnement prévu pour ne pas voir Le patrimoine des Familles partir en confetti. Les jeunes de la haute société matérialiste étant devenus pour la plupart hors de contrôle (Alias les Quarantenaires. c.f. Drogues de Synthèse ruinant leur apprentissage).  
@@ -16,22 +37,7 @@ Je gage que madame soit sous l'emprise de monsieur...
   
 _Nota bene: Il manque une **Inter-zone** ici._
  
-## Une affaire de Famille, Beysson-Bugeon
-Ma source Culturelle n'est ni plus ni moins que mon Parrain et Oncle, **monsieur Jean-Claude Bugeon** marié à **Collette Beysson**, ma tante. Jean-Claude fût Chef de loge de la _Franc-Maçonnerie_ pour la région Touraine.  
-    
-Décédé pendant la période de [confinement](https://youtu.be/zA2JjodD6IU?si=UGIuRBf3RpZtDPpW) "Covid", personne n'a pu assister à son enterrement célébré à la [Cathédrale de Tour](https://www.google.com/search?q=cath%C3%A9drale+de+tours&tbm=isch) qui était, m'a t'on dit, en travaux ce jour là.  
-Triste cérémonial pour **un Homme qui à tant œuvré pour les autres**.  
-  
-Paix à son âme. **Tonton je t'aime** et au passage, Jean-Toto, son fils cadet, aussi ❤️.  
-  
-![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e7fb8905-de65-4d69-ad8d-3c3cedd1a4f0)  
-  
-### Concernant feu mon père Daniel Beysson pour qui je n'ai que Amour:
-* Son dernier emploi était pour Schlumberger comme chef de projet dans la sécurisation des données financières.
-* Mise à part l'achat d'un Renault-espace, il était "fan" de BMW, Volkswagen et Mercedes.
-* Sa montre était une Piaget.
-* Il est DCD à l'âge de 49 ans parmi ses amis, lors de l'anniversaire des 50 ans d'un ami d'enfance. La classe!
-###
+
 Rajoutons à cela:
 * La pollution environnementale liée à l'industrie pharmaceutique.
 * Education sous anxiolytique dés la tendre enfance.
