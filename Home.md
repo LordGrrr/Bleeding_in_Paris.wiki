@@ -101,8 +101,21 @@ _Fuck the t.v., fuck Boboland!_
 ## Un système-Central peuplé d'[_ex-liberaux_](https://fr.wikipedia.org/wiki/Arts_lib%C3%A9raux)
 [Un Système-Central type ex. Union Soviétique](https://fr.wikipedia.org/wiki/Union_des_r%C3%A9publiques_socialistes_sovi%C3%A9tiques).
 Depuis le  4 octobre 1958, **soit 12 ans après la libération de Paris** par la Résistance française et Grâce à la venue des Alliés, le Général De Gaulle et son équipe ont du faire face à une problématique purement Franco-française... [Extrait](https://youtu.be/o6pcBGpag2o)
+***
+## 🌶️ Sexe
+### La sexualité chez l'être humain engendre des structures relationnelles "pilotées" par notre système limbique, géré par notre affect psychique Naturel.  
+**Plus le temps passe et plus ces structures deviennent inertielles et perrerines à nos existences.**
 
-## Barbituriques + Société = Partouze psychique qui rend débile
+> C'est Psyché qui gère!
+
+:warning Le besoin d'étendre la **_Sophistication_** et de diminuer les barbituriques avant effondrement de la Civilisation devient urgent.  
+  
+### From 1972, Fritz the Cat
+[![Fritz the Cat - inside](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/564794c1-7916-492a-a3fd-4a589e94f28d)  
+Extrait](https://youtu.be/CDUks0pqMG0?si=eMnlU8hG1gElPAua)  
+[24H avec des polyamoureux - Broute 24](https://youtu.be/0uD10O7lGUc?si=dvKA8O7EdfkmRmet) 
+
+### Barbituriques + Société = Partouze psychique qui rend débile
 **Alias nidifier dans ses instincts **grégaire** plutôt que de construire dessus.**
 > c.f. La caverne de Platon bandes de Cons...
 
@@ -238,16 +251,7 @@ Les "Vieux", dont maintenant je suis (51), perçoivent ce qu'ils connaissent et 
 **Une différence d'âge entre deux personnes sera toujours la même au fil des saisons**. Jusqu'à ce qu'une des deux personne disparaisse.  
 De la même manière, la différence d'une générations à une autre sera **toujours structurellement Linéaire**, chacune marquant l'empreinte de son époque.
 
-## 🌶️ Sexe
-Le besoin d'étendre la **_Sophistication_** et de diminuer les barbituriques avant effondrement de la Civilisation.  
-[24H avec des polyamoureux - Broute 24](https://youtu.be/0uD10O7lGUc?si=dvKA8O7EdfkmRmet)  
-### From 1972, Fritz the Cat
-[![Fritz the Cat - inside](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/564794c1-7916-492a-a3fd-4a589e94f28d)  
-Extrait](https://youtu.be/CDUks0pqMG0?si=eMnlU8hG1gElPAua)  
-### La sexualité chez l'être humain engendre des structures relationnelles "piloté" par notre système limbique, géré par notre affect psychique Naturel.  
-**Plus le temps passe et plus ces structures deviennent inertielles et perrerines à nos existences.**
 
-> C'est Psyché qui gère!
 ***
 
 ## Tourisme
