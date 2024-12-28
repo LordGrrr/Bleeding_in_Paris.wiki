@@ -1,4 +1,5 @@
-**Vanité:** être fier de façon outrageante d'un petit détail important que pour soi-même.
+**Vanité:** être fier de façon outrageante d'un petit détail important que pour soi-même.  
+_"La vanité est un ensemble de petites choses inutiles."_ [(Rupert Murdock)](https://en.wikipedia.org/wiki/Rupert_Murdoch)
 ## Work in progress
 
 ⚠️ Sujet hautement douloureux avec absence de relecteur d'où une présence élevée de coquilles et de phottes!
@@ -44,7 +45,7 @@ Le Futur est du même ordre depuis l'aire industrielle, porté par l'intemporel 
 
 
 Le partie **RÉALISTE** est un partie **VIRTUEL**. C.à.d. un espace de réflexion/conception.  
-Il se doit de rester à "échelle Humaine" et implique toujours celui qui s'exprime.  
+Il se doit de rester à "échelle Humaine" (self-distance) et implique toujours celui qui s'exprime.  
   
 ### La première sécurité c'est SOI-MÊME. Ensuite c'est l'autre.
 
