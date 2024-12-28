@@ -26,7 +26,7 @@ _"La vanité est un ensemble de petites choses inutiles."_ [(Rupert Murdock)](ht
 > [Les Origines de FakeLand‐Paris](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/%C2%B7Les-Origines-de-FakeLand%E2%80%90Paris)  
 # It's 2 Late
   
-### **Les criminels à l'ecstasy et l'hologramme Hericord**, le moteur de l'extrême-droite alias les eugénistes, doivent être éradiqués avec de la dynamite et des bazookas et puis des pierres dans la gueule bandes de cons! (burps) 
+### **Les criminels à l'ecstasy et l'hologramme Hericord**, le moteur de l'extrême-droite alias les eugénistes, doivent être éradiqués avec de la dynamite et des bazookas et puis des pierres dans ta gueule bandes de cons! (burps) 
 
 **Les idéalistes-dystopique ont fait leur temps!**  
 
