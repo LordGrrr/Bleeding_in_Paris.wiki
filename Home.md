@@ -71,7 +71,7 @@ _"Les promesses n'engagent que ceux qui y croit."_
 
 ## Avant-Propos
 
-Je prône une **destruction** de la France Macronienne xénophobe et Eugéniste. Avec elle, **le démontage de la Vème république** qui à malheureusement laissée passé la Macronie.  
+Je prône une **destruction** de la France Macronienne xénophobe et Eugéniste. Avec elle, **le démontage de la Vème république** qui à malheureusement laissée passé la Macronie, précédée par la SarKozy.  
 Selon moi, la Vème est un piège à miel fait pour "capturer" <ins>les **fourmies"** qui volent le miel des abeilles</ins>.  
 **Sauvons ce qu'il reste par _package_ 📦** 
   
