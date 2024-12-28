@@ -1,3 +1,4 @@
+**Vanité:** être fier de façon outrageante d'un petit détail important que pour soi-même.
 ## Work in progress
 
 ⚠️ Sujet hautement douloureux avec absence de relecteur d'où une présence élevée de coquilles et de phottes!
@@ -31,12 +32,15 @@
 # Partie RÉALISTE
 ## La Nature ADORE mettre de l'ORDRE dans le CHAOS
 * **J'aime**
-* **J'adore**
+* **J'adore** _(Dior est maintenant MAUDIT)_  
 * **J'adère**
 
 L'inertie est une accumulation de mouvement (c.f. Spinner). De là, nous pouvons anticiper une trajectoire à travers des **vecteurs directionnels (origine, direction et intensité)**.  
 Le Futur est du même ordre depuis l'aire industrielle, porté par l'intemporel de l'éternel... 
 
+> Origine: Impulsion / Première observation   
+> Direction: Observation / Trajectoire  
+> Intensité: Mesure / Échantillonnage 
 
 
 Le partie **RÉALISTE** est un partie **VIRTUEL**. C.à.d. un espace de réflexion/conception.  
@@ -44,14 +48,15 @@ Il se doit de rester à "échelle Humaine" et implique toujours celui qui s'expr
   
 ### La première sécurité c'est SOI-MÊME. Ensuite c'est l'autre.
 
-## Tool Set Demo [Ã](to do)
+## Tool Set Demo non-A (Ã)
 Tout dans l'Univers peut se séparer en 2 catégories:
 * **Itération #1** La catégorie **A** et la catégorie **tout_le_reste**.  
 Du coup, dans la catégorie **tout_le_reste**, on peut aller chercher **autre_chose**.  
 * **Itération #2** La catégorie **A**, la catégorie **B** et la catégorie **tout_le_reste**.  
 
-**Donc de là une graine (22) émerge avec laquelle on peut réfléchir ensemble:**
-### ({A, B}, {tout_le_reste, autre_chose})
+**Donc de là une graine (22) émerge avec laquelle on peut réfléchir ensemble:**  
+**({A, B}, {tout_le_reste, autre_chose})**  
+**autre_chose** faisant office d'inter-zone.  
 ### Sur un sujet observé, 2 cas de figures + un troisième
 Sujet A et B + autre_chose.  
 
