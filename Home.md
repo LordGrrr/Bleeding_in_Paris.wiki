@@ -47,7 +47,7 @@ Il se doit de rester à "échelle Humaine" et implique toujours celui qui s'expr
 ## Tool Set Demo [Ã](to do)
 Tout dans l'Univers peut se séparer en 2 catégories:
 * **Itération #1** La catégorie **A** et la catégorie **tout_le_reste**.  
-Du coup, dans la **tout_le_reste**, on peut aller chercher **autre_chose**.  
+Du coup, dans la catégorie **tout_le_reste**, on peut aller chercher **autre_chose**.  
 * **Itération #2** La catégorie **A**, la catégorie **B** et la catégorie **tout_le_reste**.  
 
 **Donc de là une graine (22) émerge avec laquelle on peut réfléchir ensemble:**
