@@ -44,7 +44,7 @@ Il se doit de rester à "échelle Humaine" et implique toujours celui qui s'expr
   
 ### La première sécurité c'est SOI-MÊME. Ensuite c'est l'autre.
 
-## Tool Set
+## Tool Set Demo
 Tout dans l'Univers peut se séparer en 2 catégories:
 * **Itération #1** La catégorie **A** et la catégorie **tout_le_reste**.  
 Du coup, dans la **tout_le_reste**, on peut aller chercher **autre_chose**.  
@@ -53,7 +53,7 @@ Du coup, dans la **tout_le_reste**, on peut aller chercher **autre_chose**.
 **Donc de là une graine (22) émerge avec laquelle on peut réfléchir ensemble:**
 ### ({A, B}, {tout_le_reste, autre_chose})
 ### Sur un sujet observé, 2 cas de figures + un troisième
-
+Sujet A et B + autre_chose.  
 
 Lors d'un **CONSENSUS**, on tend vers une lecture commune pouvant amené à être _LUCIDE_ ensemble.  
 
