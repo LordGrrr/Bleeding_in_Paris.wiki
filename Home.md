@@ -10,6 +10,17 @@
 > **Définition**  
 > Fourre-Tout: Texte, discours, œuvre, etc., qui contient dans un **grand désordre** des idées diverses.
 
+# Sommaire
+> [...Last news](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/...Last-news)  
+> [Avant Propos](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/II.-Avant-Propos)  
+> [Contre Mesures](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/III.-Contre-Mesures)  
+> [Méthode Bizarre](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/IV.-M%C3%A9thode-Bizarre)  
+> [Questionnement social exempt d'Eugénisme](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/V.-Questionnement-social-exempt-d'Eug%C3%A9nisme)  
+> [Winamax ou la Destruction du buisness de demain](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/VI.-Winamax-ou-la-Destruction-du-buisness-de-demain)  
+> ⚠️🤯[What-the-Duck](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/VII.-What-the-Duck)  
+> [Animaux Politiques et Vielle France](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/%C2%B7Animaux-Politiques-et-Vielle-France)  
+> [La Macronie](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/%C2%B7La-Macronie)
+> [Les Origines de FakeLand‐Paris](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/%C2%B7Les-Origines-de-FakeLand%E2%80%90Paris)  
 # It's 2 Late
   
 ### **Les criminels à l'ecstasy et l'hologramme Hericord**, le moteur de l'extrême-droite alias les eugénistes, doivent être éradiqués avec de la dynamite et des bazookas et puis des pierres dans la gueule bandes de cons! (burps) 
