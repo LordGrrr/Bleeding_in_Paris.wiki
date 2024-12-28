@@ -28,13 +28,6 @@
 
 **Les idéalistes-dystopique ont fait leur temps!**  
 
-## Fatal Tools 4 Mother Fuckers
-_"Le conseil n'est pas payeur."_  
-**ET**  
-_"Les promesses n'engagent que ceux qui y croit."_  
-
-
-
 # Partie RÉALISTE
 ## La Nature ADORE mettre de l'ORDRE dans le CHAOS
 * **J'aime**
@@ -66,6 +59,11 @@ Lors d'un **CONSENSUS**, on tend vers une lecture commune pouvant amené à êtr
 
 _**It's gonna be bloody!**_
   
+### Fatal Tools 4 Mother Fuckers
+_"Le conseil n'est pas payeur."_  
+**ET**  
+_"Les promesses n'engagent que ceux qui y croit."_  
+
 ## Avant-Propos
 
 Je prône une **destruction** de la France Macronienne xénophobe et Eugéniste. Avec elle, **le démontage de la Vème république** qui à malheureusement laissée passé la Macronie.  
