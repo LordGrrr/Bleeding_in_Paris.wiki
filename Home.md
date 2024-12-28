@@ -56,8 +56,9 @@ Du coup, dans la catégorie **tout_le_reste**, on peut aller chercher **autre_ch
 * **Itération #2** La catégorie **A**, la catégorie **B** et la catégorie **tout_le_reste**.  
 
 **Donc de là une graine (22) émerge avec laquelle on peut réfléchir ensemble:**  
-**({A, B}, {tout_le_reste, autre_chose})**  
-**autre_chose** faisant office d'inter-zone.  
+**autre_chose** faisant office d'**inter-zone**.  
+**({A, B}, {(Ã), Inter-zone})**  
+
 ### Sur un sujet observé, 2 cas de figures + un troisième
 Sujet A et B + autre_chose.  
 
