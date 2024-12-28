@@ -1,5 +1,9 @@
 **Vanité:** _"Être fier de façon outrageante d'un petit détail important que pour soi-même."_ [(Laurent Beysson)](https://github.com/LordGrrr#team)   
 _"La vanité est un ensemble de petites choses inutiles."_ [(Rupert Murdock)](https://en.wikipedia.org/wiki/Rupert_Murdoch)
+
+![BlowIndustry Project drawio](https://github.com/user-attachments/assets/f3bc1067-33fb-43e5-8a2a-16d8cec5fe7a)  
+**Paula, Love of my life**  
+
 ## Work in progress
 
 ⚠️ Sujet hautement douloureux avec absence de relecteur d'où une présence élevée de coquilles et de phottes!
