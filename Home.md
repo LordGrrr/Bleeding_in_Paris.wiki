@@ -44,7 +44,7 @@ Il se doit de rester à "échelle Humaine" et implique toujours celui qui s'expr
   
 ### La première sécurité c'est SOI-MÊME. Ensuite c'est l'autre.
 
-## Tool Set Demo
+## Tool Set Demo [Ã](to do)
 Tout dans l'Univers peut se séparer en 2 catégories:
 * **Itération #1** La catégorie **A** et la catégorie **tout_le_reste**.  
 Du coup, dans la **tout_le_reste**, on peut aller chercher **autre_chose**.  
