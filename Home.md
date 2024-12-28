@@ -13,7 +13,7 @@ _"Les promesses n'engagent que ceux qui y croit."_
 
 ***
 
-# Appel à la Haine:
+# Appel à la Haine
 <sub><sup>Restez calme!</sup></sub>
 
 ## Partie RÉALISTE
