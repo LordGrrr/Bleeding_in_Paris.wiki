@@ -52,12 +52,11 @@ Il se doit de rester à **"échelle Humaine (self-distance)"** et implique toujo
 ## Tool Set Demo non-A (Ã)
 Tout dans l'Univers peut se séparer en 2 catégories:
 * **Itération #1** La catégorie **A** et la catégorie **tout_le_reste (Ã)**.  
-Du coup, dans la catégorie **tout_le_reste**, on peut aller chercher **autre_chose**.  
+Du coup, dans la catégorie **tout_le_reste (Ã)**, on peut aller chercher **autre_chose (Inter-zone)**.  
 * **Itération #2** La catégorie **A**, la catégorie **B** et la catégorie **tout_le_reste**.  
 
 **Donc de là une graine (22) émerge avec laquelle on peut réfléchir ensemble:**  
-**autre_chose** faisant office d'**inter-zone**.  
-**({A, B}, {(Ã), Inter-zone})**  
+**({A, B}, {Ã, Inter-zone})**  
 
 ### Sur un sujet observé, 2 cas de figures + un troisième
 Sujet A et B + autre_chose.  
