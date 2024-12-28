@@ -51,7 +51,7 @@ Il se doit de rester à **"échelle Humaine (self-distance)"** et implique toujo
 
 ## Tool Set Demo non-A (Ã)
 Tout dans l'Univers peut se séparer en 2 catégories:
-* **Itération #1** La catégorie **A** et la catégorie **tout_le_reste**.  
+* **Itération #1** La catégorie **A** et la catégorie **tout_le_reste (Ã)**.  
 Du coup, dans la catégorie **tout_le_reste**, on peut aller chercher **autre_chose**.  
 * **Itération #2** La catégorie **A**, la catégorie **B** et la catégorie **tout_le_reste**.  
 
