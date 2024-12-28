@@ -165,7 +165,7 @@ Bandes de sales merde! Qu'avez-vous à CASSER-LES-COUILLES de ceux qui veulent v
 ***
 # 🌶️ Sexe
 ### La sexualité chez l'être humain engendre des structures relationnelles "pilotées" par notre système limbique, géré par notre affect psychique Naturel.  
-**Plus le temps passe et plus ces structures deviennent inertielles et perrerines à nos existences.**
+**Plus le temps passe chez l'individu et plus ces structures deviennent inertielles et perrerines à nos existences.**
 
 > C'est Psyché qui gère!
 
