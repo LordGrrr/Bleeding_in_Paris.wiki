@@ -2,6 +2,7 @@
 
 ⚠️ Sujet hautement douloureux avec absence de relecteur d'où une présence élevée de coquilles et de phottes!
 
+## 🔗 [Last Event](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/%C2%B7La-Macronie#last-events-27122024)
 # Welcome to the Bleeding_in_Paris wiki!
 ## Appel à la Haine
 <sub><sup>Restez calme!</sup></sub>
