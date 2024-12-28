@@ -20,9 +20,10 @@ _"Les promesses n'engagent que ceux qui y croit."_
 L'inertie est une accumulation de mouvement (c.f. Spinner). De là, nous pouvons anticiper une trajectoire à travers des "vecteurs directionnels (origine, direction et intensité)".  
 Le Futur est du même ordre depuis l'aire industrielle, porté par l'intemporel de l'éternel... 
 
-![post](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/4cb1dafa-7a64-406c-bdc7-f52242087172)
-
-
+### La Nature ADORE mettre de l'ORDRE dans le CHAOS
+* **J'aime**
+* **J'adore**
+* **J'adère**
 
 # Welcome to the Bleeding_in_Paris wiki!
 
