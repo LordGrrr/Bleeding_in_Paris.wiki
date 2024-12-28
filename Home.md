@@ -34,7 +34,7 @@
 * **J'adore**
 * **J'adère**
 
-L'inertie est une accumulation de mouvement (c.f. Spinner). De là, nous pouvons anticiper une trajectoire à travers des "vecteurs directionnels (origine, direction et intensité)".  
+L'inertie est une accumulation de mouvement (c.f. Spinner). De là, nous pouvons anticiper une trajectoire à travers des **vecteurs directionnels (origine, direction et intensité)**.  
 Le Futur est du même ordre depuis l'aire industrielle, porté par l'intemporel de l'éternel... 
 
 
