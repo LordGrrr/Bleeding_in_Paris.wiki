@@ -106,7 +106,7 @@ Les choix du passé sont aujourd'hui dans la gestion, leur évolution est de l'o
 📦  _More and more 2 come..._  
 
 
-# Retour à l'échelle Humaine
+# Retour à l'échelle Humaine (Distance de soi)
 ## Libéralisme et Anarchie
 **Un Homme à le besoin Vital de pouvoir se débrouiller par lui-même.**   
 Ne serait ce que pour nourrir sa famille.  
