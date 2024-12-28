@@ -1,5 +1,5 @@
-**Vanité:** être fier de façon outrageante d'un petit détail important que pour soi-même.  
-_"La vanité est un ensemble de petites choses inutiles."_ [(Rupert Murdock)](https://en.wikipedia.org/wiki/Rupert_Murdoch)
+**Vanité:** être fier de façon outrageante d'un petit détail important que pour soi-même. (Laurent Beysson)   
+_"La vanité est un ensemble de petites choses inutiles."_[(Rupert Murdock)](https://en.wikipedia.org/wiki/Rupert_Murdoch)
 ## Work in progress
 
 ⚠️ Sujet hautement douloureux avec absence de relecteur d'où une présence élevée de coquilles et de phottes!
