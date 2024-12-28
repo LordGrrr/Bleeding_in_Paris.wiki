@@ -2,7 +2,7 @@
 _"La vanité est un ensemble de petites choses inutiles."_ [(Rupert Murdock)](https://en.wikipedia.org/wiki/Rupert_Murdoch)
 
 ![BlowIndustry Project drawio](https://github.com/user-attachments/assets/f3bc1067-33fb-43e5-8a2a-16d8cec5fe7a)  
-**Paula, Love of my life**  
+**Paula, Love of my life et Patronne de Laurent BEYSSON**  
 
 ## Work in progress
 
