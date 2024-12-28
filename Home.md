@@ -1,31 +1,38 @@
 ## Work in progress
+
 ⚠️ Sujet hautement douloureux avec absence de relecteur d'où une présence élevée de coquilles et de phottes!
+
+# Welcome to the Bleeding_in_Paris wiki!
+## Appel à la Haine
+<sub><sup>Restez calme!</sup></sub>
+## Eugénisme = Fourre-Tout
+
+> **Définition**  
+> Fourre-Tout: Texte, discours, œuvre, etc., qui contient dans un **grand désordre** des idées diverses.
+
 # It's 2 Late
   
 ### **Les criminels à l'ecstasy et l'hologramme Hericord**, le moteur de l'extrême-droite alias les eugénistes, doivent être éradiqués avec de la dynamite et des bazookas et puis des pierres dans la gueule bandes de cons! (burps) 
-  
-**Les idéalistes-dystopique ont fait leur temps!**
 
-# Fatal Tools 4 Mother Fuckers
+**Les idéalistes-dystopique ont fait leur temps!**  
+
+## Fatal Tools 4 Mother Fuckers
 _"Le conseil n'est pas payeur."_  
 **ET**  
 _"Les promesses n'engagent que ceux qui y croit."_  
 
-***
 
-# Appel à la Haine
-<sub><sup>Restez calme!</sup></sub>
 
-## Partie RÉALISTE
-L'inertie est une accumulation de mouvement (c.f. Spinner). De là, nous pouvons anticiper une trajectoire à travers des "vecteurs directionnels (origine, direction et intensité)".  
-Le Futur est du même ordre depuis l'aire industrielle, porté par l'intemporel de l'éternel... 
-
-### La Nature ADORE mettre de l'ORDRE dans le CHAOS
+# Partie RÉALISTE
+## La Nature ADORE mettre de l'ORDRE dans le CHAOS
 * **J'aime**
 * **J'adore**
 * **J'adère**
 
-# Welcome to the Bleeding_in_Paris wiki!
+L'inertie est une accumulation de mouvement (c.f. Spinner). De là, nous pouvons anticiper une trajectoire à travers des "vecteurs directionnels (origine, direction et intensité)".  
+Le Futur est du même ordre depuis l'aire industrielle, porté par l'intemporel de l'éternel... 
+
+
 
 Le partie **RÉALISTE** est un partie **VIRTUEL**. C.à.d. un espace de réflexion/conception.  
 Il se doit de rester à "échelle Humaine" et implique toujours celui qui s'exprime.  
@@ -33,6 +40,13 @@ Il se doit de rester à "échelle Humaine" et implique toujours celui qui s'expr
 ### La première sécurité c'est SOI-MÊME. Ensuite c'est l'autre.
 
 ## Tool Set
+Tout dans l'Univers peut se séparer en 2 catégories:
+* **Itération #1** La catégorie **A** et la catégorie **tout_le_reste**.  
+Du coup, dans la **tout_le_reste**, on peut aller chercher **autre_chose**.  
+* **Itération #2** La catégorie **A**, la catégorie **B** et la catégorie **tout_le_reste**.  
+
+**Donc de là une graine (22) émerge avec laquelle on peut réfléchir ensemble:**
+### ({A, B}, {tout_le_reste, autre_chose})
 ### Sur un sujet observé, 2 cas de figures + un troisième
 
 
@@ -380,10 +394,6 @@ Une sélection dite de "[Darwin**isme**-naturelle](https://www.google.com/search
 
 
 
-## Eugénisme = Fourre-Tout
-
-> **Définition**  
-> Fourre-Tout: Texte, discours, œuvre, etc., qui contient dans un **grand désordre** des idées diverses.
 
 
   
