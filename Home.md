@@ -58,8 +58,7 @@ Du coup, dans la catégorie **tout_le_reste (Ã)**, on peut aller chercher **aut
 **Donc de là une graine (22) émerge avec laquelle on peut réfléchir ensemble:**  
 **({A, B}, {Ã, Inter-zone})**  
 
-### Sur un sujet observé, 2 cas de figures + un troisième
-Sujet A et B + autre_chose.  
+### L'inter-zone étant le cheminement pour aller chercher qql chose dans l'ensemble Ã
 
 Lors d'un **CONSENSUS**, on tend vers une lecture commune pouvant amené à être _LUCIDE_ ensemble.  
 
