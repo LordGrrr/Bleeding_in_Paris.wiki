@@ -33,7 +33,7 @@ _"La vanité est un ensemble de petites choses inutiles."_ [(Rupert Murdock)](ht
 # Partie RÉALISTE
 ## La Nature ADORE mettre de l'ORDRE dans le CHAOS
 * **J'aime**
-* **J'adore** _(Dior est maintenant MAUDIT)_  
+* **J'adore** _(Dior est maintenant MAUDIT (c.f. leur déco de noël sur les Champs Elysées émanant de Paula la femme de ma Vie.)_  
 * **J'adère**
 
 L'inertie est une accumulation de mouvement (c.f. Spinner). De là, nous pouvons anticiper une trajectoire à travers des **vecteurs directionnels (origine, direction et intensité)**.  
