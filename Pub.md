@@ -21,7 +21,7 @@ Un IRMf permet de faire une mesure de la consommation sanguine dans l'organe cer
 **Dans le cadre de recherche cognitifs, on observe une augmentation de la consommation sanguine de l'organe cerveau d'une personne en fonction de la complexité de la tâche cognitive à accomplir lors de la mesure.**  
 
 ## Observation
-Partant du principe que la consommation sanguine dans la cellule nourrit la cellule au profit de l'organe et au détriment du processus cognitif <sup>(résultante)</sup>, transformant le fonctionnement électronique des échanges dans le volume de l'organe, inhibant le processus électronique des cellules <sup>(neurones et synapses)</sup>.  
+Partant du principe que la consommation sanguine dans la cellule nourrit la cellule au profit de l'organe et au détriment du processus cognitif <sup>(résultante)</sup>, transformant le fonctionnement électronique des échanges dans le volume de l'organe en **inhibant le processus électronique des cellules** <sup>(neurones et synapses)</sup>.  
   
 Si par analogie je postule que la Conscience s'élève dans l'instant par une notion de légèreté-structurelle, la transformation du potentiel organique/éléctronique <ins>**augmente l'un et l'autre**</ins> car cellule étant nourrie, _Conscience s'allège_<sup>Structurellement</sup>.
 
