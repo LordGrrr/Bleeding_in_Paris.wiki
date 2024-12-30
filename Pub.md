@@ -1,0 +1,25 @@
+
+![cannabis-leaf](https://github.com/user-attachments/assets/7aaa0ed1-566a-459c-b73d-54eb47a7ee80)
+
+# _La Weed: Cerveau d'un côté et Conscience de l'autre_
+
+
+### Grâce à la Weed, le cerveau va d'un côté et Conscience de l'autre, sous-entendu le côté opposé du cerveau.
+
+# Preuve scientifique <sup>[résonnement: [opposition à mesuré (IRMf)]]</sup>
+## Outil
+### Imagerie fonctionnelle (IRMf):
+Un IRMf permet de faire une mesure de la consommation sanguine dans l'organe cerveau à une fréquence image donnée.  
+> ⚠️ Mouvement!
+> la mesure obtient une activité organique de séries de crépitements plus ou moins larges sur une résolution donnée, offrant une navigation scalaire, c.à.d. dans l'axe du détail.
+
+## Observation (par le résonnement):
+**Dans le cadre de recherche cognitifs, on observe une augmentation de la consommation sanguine en fonction de la complexité de la tâche cognitive à accomplir.**  
+  
+De là, partant du principe que la consommation sanguine dans la cellule nourrit la cellule au profit de l'organe et au détriment du processus<sup>(0)</sup> cognitif <sup>[101:[macro]]</sup>, transformant le fonctionnement "électronique" des échanges dans le volume de l'organe, court-ciruitant le processus éléctronique <sup>(factuel)</sup>.  
+  
+Si par analogie je postule que la Conscience s'élève dans l'instant par une notion de légèreté-structurelle, la transformation du potentiel organique/éléctronique <ins>**augmente l'un et l'autre**</ins> car cellule étant nourrie, _Conscience s'allège_.
+
+Sophistiquation appartenent au "fruit" du développement <sup>(la-forme-que-l'on-observe)</sup> propre à la croissance <sup>[de-type-végétal: [fils-temporels]]</sup> de l'individu <sup>(domaine-du-jardinage)</sup>. 
+
+# "Smoke Weed everyday" <sup>(snoop)</sup>
