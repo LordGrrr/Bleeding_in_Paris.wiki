@@ -17,7 +17,7 @@ Un IRMf permet de faire une mesure de la consommation sanguine dans l'organe cer
 > la mesure obtient une activité organique de séries de crépitements plus ou moins larges sur une résolution donnée, offrant une navigation scalaire, c.à.d. dans l'axe du détail.
 
 ## Observation (par le résonnement):
-**Dans le cadre de recherche cognitifs, on observe une augmentation de la consommation sanguine en fonction de la complexité de la tâche cognitive à accomplir.**  
+**Dans le cadre de recherche cognitifs, on observe une augmentation de la consommation sanguine d'une personne, en fonction de la complexité de la tâche cognitive à accomplir lors de la mesure.**  
   
 De là, partant du principe que la consommation sanguine dans la cellule nourrit la cellule au profit de l'organe et au détriment du processus<sup>(0)</sup> cognitif <sup>[101:[macro]]</sup>, transformant le fonctionnement "électronique" des échanges dans le volume de l'organe, court-ciruitant le processus éléctronique <sup>(factuel)</sup>.  
   
