@@ -20,7 +20,7 @@ Un IRMf permet de faire une mesure de la consommation sanguine dans l'organe cer
 
 
 ## Observation
-**Dans le cadre de recherche cognitifs, on observe une augmentation de la consommation sanguine de l'organe cerveau d'une personne, en fonction de la complexité de la tâche cognitive à accomplir lors de la mesure.**  
+**Dans le cadre de recherche cognitifs, on observe une augmentation de la consommation sanguine de l'organe cerveau d'une personne en fonction de la complexité de la tâche cognitive à accomplir lors de la mesure.**  
   
 De là, partant du principe que la consommation sanguine dans la cellule nourrit la cellule au profit de l'organe et au détriment du processus<sup>(0)</sup> cognitif <sup>(macro)</sup>, transformant le fonctionnement électronique des échanges dans le volume de l'organe, inhibant le processus électronique des cellules (neurones et synapses)<sup>(factuel)</sup>.  
   
