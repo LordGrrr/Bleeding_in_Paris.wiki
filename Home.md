@@ -9,6 +9,8 @@ _"La vanité est un ensemble de petites choses inutiles."_ [(Rupert Murdock)](ht
 # Welcome to the Bleeding_in_Paris wiki!
 ## Appel à la Haine
 <sub><sup>Restez calme!</sup></sub>
+  
+**_"Ce n'est pas ceux qui poussent à la haine qui vont se battre."_**
 ## Eugénisme = Fourre-Tout
 
 > **Définition**  
