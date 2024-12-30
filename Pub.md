@@ -7,7 +7,7 @@
 
 ### Grâce à la Weed, le cerveau va d'un côté et Conscience de l'autre, sous-entendu le côté opposé du cerveau.
 
-# Preuve scientifique 
+# Preuve scientifique par Abstraction
 ### Résonnement par Abstraction de la cognition<sup>*</sup> mesuré
 **<sup>*</sup>Cognition:** Processus par lequel un organisme acquiert la conscience des évènements et objets de son environnement.
 ## Outil
