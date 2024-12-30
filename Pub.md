@@ -27,7 +27,8 @@ Si par analogie je postule que la Conscience s'élève dans l'instant par une no
 
 **Sophistication** appartenant au fruit-du-développement<sup>(la-forme-que-l'on-observe)</sup> propre à la croissance <sup>(fils-temporels)</sup> de l'individu <sup>(tout au long de sa Vie)</sup>. 
 
-**La réduction conceptuelle** étant le processus "d'élimination des possibles" pour parvenir à une résultante purement fonctionnel.
+**La réduction conceptuelle** étant le processus "d'élimination des possibles" pour parvenir à une résultante purement fonctionnel répondant au besoin de l'instant.
+ 
 ## Moralité
 **Plus on "bédave:**
 * **moins l'on suit sont organe-cerveau.**
