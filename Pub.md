@@ -23,9 +23,9 @@ Un IRMf permet de faire une mesure de la consommation sanguine dans l'organe cer
   
 De là, partant du principe que la consommation sanguine dans la cellule nourrit la cellule au profit de l'organe et au détriment du processus<sup>(0)</sup> cognitif <sup>(macro)</sup>, transformant le fonctionnement électronique des échanges dans le volume de l'organe, inhibant le processus électronique des cellules (neurones et synapses)<sup>(factuel)</sup>.  
   
-Si par analogie je postule que la Conscience s'élève dans l'instant par une notion de légèreté-structurelle, la transformation du potentiel organique/éléctronique <ins>**augmente l'un et l'autre**</ins> car cellule étant nourrie, _Conscience s'allège_.
+Si par analogie je postule que la Conscience s'élève dans l'instant par une notion de légèreté-structurelle, la transformation du potentiel organique/éléctronique <ins>**augmente l'un et l'autre**</ins> car cellule étant nourrie, _Conscience s'allège_<sup>Structurellement</sup>.
 
-Sophistication appartenant au fruit-du-développement<sup>(la-forme-que-l'on-observe)</sup> propre à la croissance <sup>(fils-temporels)</sup> de l'individu <sup>(domaine-du-jardinage)</sup>. 
+**Sophistication** appartenant au fruit-du-développement<sup>(la-forme-que-l'on-observe)</sup> propre à la croissance <sup>(fils-temporels)</sup> de l'individu <sup>(domaine-du-jardinage)</sup>. 
 
 # "Smoke Weed everyday" <sup>(snoop)</sup>
 
