@@ -25,7 +25,7 @@ Partant du principe que la consommation sanguine dans la cellule nourrit la cell
   
 Si par analogie je postule que la Conscience s'élève dans l'instant par une notion de légèreté-structurelle, la transformation du potentiel organique/éléctronique <ins>**augmente l'un et l'autre**</ins> car cellule étant nourrie, _Conscience s'allège_<sup>Structurellement</sup>.
 
-**Sophistication** appartenant au fruit-du-développement<sup>(la-forme-que-l'on-observe)</sup> propre à la croissance <sup>(fils-temporels)</sup> de l'individu <sup>(domaine-du-jardinage)</sup>. 
+**Sophistication** appartenant au fruit-du-développement<sup>(la-forme-que-l'on-observe)</sup> propre à la croissance <sup>(fils-temporels)</sup> de l'individu <sup>(tout au long de sa Vie)</sup>. 
 
 # "Smoke Weed everyday" <sup>(snoop)</sup>
 
