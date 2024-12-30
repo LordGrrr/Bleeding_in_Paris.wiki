@@ -27,5 +27,8 @@ Si par analogie je postule que la Conscience s'élève dans l'instant par une no
 
 **Sophistication** appartenant au fruit-du-développement<sup>(la-forme-que-l'on-observe)</sup> propre à la croissance <sup>(fils-temporels)</sup> de l'individu <sup>(tout au long de sa Vie)</sup>. 
 
+## Moralité
+**Plus on "bédave", moins on suit sont organe-cerveau.**
+  
 # "Smoke Weed everyday" <sup>([snoop](https://en.wikipedia.org/wiki/Snoop_Dogg))</sup>
 
