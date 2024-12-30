@@ -1,15 +1,18 @@
 
 ![cannabis-leaf](https://github.com/user-attachments/assets/7aaa0ed1-566a-459c-b73d-54eb47a7ee80)
 
-# _La Weed: Cerveau d'un côté et Conscience de l'autre_
+# _La Weed_
+## _Cerveau d'un côté et Conscience de l'autre_
 
 
 ### Grâce à la Weed, le cerveau va d'un côté et Conscience de l'autre, sous-entendu le côté opposé du cerveau.
 
 # Preuve scientifique <sup>[résonnement: [opposition à mesuré (IRMf)]]</sup>
 ## Outil
-### Imagerie fonctionnelle (IRMf):
-Un IRMf permet de faire une mesure de la consommation sanguine dans l'organe cerveau à une fréquence image donnée.  
+![allfiguresconcent](https://github.com/user-attachments/assets/8ee8c54b-1845-4526-b8e2-aec355ab2355)  
+
+### Imagerie fonctionnelle (IRMf)
+Un IRMf permet de faire une mesure de la consommation sanguine dans l'organe cerveau à une fréquence image donnée <sup>(i/s)</sup>.  
 > ⚠️ Mouvement!
 > la mesure obtient une activité organique de séries de crépitements plus ou moins larges sur une résolution donnée, offrant une navigation scalaire, c.à.d. dans l'axe du détail.
 
