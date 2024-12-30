@@ -29,8 +29,8 @@ Si par analogie je postule que la Conscience s'élève dans l'instant par une no
 
 ## Moralité
 **Plus on "bédave:**
-* **moins on suit sont organe-cerveau.**
-* **moins on est tributaire de sa physiologie.**
+* **moins l'on suit sont organe-cerveau.**
+* **moins l'on est tributaire de sa physiologie.**
   
 # "Smoke Weed everyday" <sup>([snoop](https://en.wikipedia.org/wiki/Snoop_Dogg))</sup>
 
