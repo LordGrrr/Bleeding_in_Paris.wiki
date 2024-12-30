@@ -8,8 +8,8 @@
 ### Grâce à la Weed, le cerveau va d'un côté et Conscience de l'autre, sous-entendu le côté opposé du cerveau.
 
 # Preuve scientifique par Abstraction
-### Résonnement par Abstraction de la cognition<sup>*</sup> mesuré
-**<sup>*</sup>Cognition:** Processus par lequel un organisme acquiert la conscience des évènements et objets de son environnement.
+### Résonnement par Abstraction de la [cognition<sup>*</sup>](https://www.google.com/search?q=cognition&rlz=1C1ONGR_frFR1081FR1081) mesuré
+[**<sup>*</sup>Cognition:**](https://www.google.com/search?q=cognition&rlz=1C1ONGR_frFR1081FR1081) Processus par lequel un organisme acquiert la conscience des évènements et objets de son environnement.
 ## Outil
 ![allfiguresconcent](https://github.com/user-attachments/assets/8ee8c54b-1845-4526-b8e2-aec355ab2355)  
 
@@ -17,12 +17,11 @@
 Un IRMf permet de faire une mesure de la consommation sanguine dans l'organe cerveau à une fréquence image donnée <sup>(i/s)</sup>.  
 > ⚠️ Mouvement!  
 > La **Mesure** obtient une activité organique de séries de crépitements plus ou moins larges sur une résolution<sup>pixel</sup> et une rémanence<sup>msec</sup> donnée, offrant une navigation scalaire aussi bien dans les 3 axes <sup>(x, y, z)</sup>  spatiales que l'axe temporel <sup>(t)</sup>.
-
+  
+**Dans le cadre de recherche cognitifs, on observe une augmentation de la consommation sanguine de l'organe cerveau d'une personne en fonction de la complexité de la tâche cognitive à accomplir lors de la mesure.**  
 
 ## Observation
-**Dans le cadre de recherche cognitifs, on observe une augmentation de la consommation sanguine de l'organe cerveau d'une personne en fonction de la complexité de la tâche cognitive à accomplir lors de la mesure.**  
-  
-De là, partant du principe que la consommation sanguine dans la cellule nourrit la cellule au profit de l'organe et au détriment du processus<sup>(0)</sup> cognitif <sup>(macro)</sup>, transformant le fonctionnement électronique des échanges dans le volume de l'organe, inhibant le processus électronique des cellules <sup>(neurones et synapses)</sup>.  
+Partant du principe que la consommation sanguine dans la cellule nourrit la cellule au profit de l'organe et au détriment du processus<sup>(0)</sup> cognitif <sup>(macro)</sup>, transformant le fonctionnement électronique des échanges dans le volume de l'organe, inhibant le processus électronique des cellules <sup>(neurones et synapses)</sup>.  
   
 Si par analogie je postule que la Conscience s'élève dans l'instant par une notion de légèreté-structurelle, la transformation du potentiel organique/éléctronique <ins>**augmente l'un et l'autre**</ins> car cellule étant nourrie, _Conscience s'allège_<sup>Structurellement</sup>.
 
