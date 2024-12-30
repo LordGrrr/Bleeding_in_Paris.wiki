@@ -16,7 +16,7 @@
 ### Imagerie fonctionnelle (IRMf)
 Un IRMf permet de faire une mesure de la consommation sanguine dans l'organe cerveau à une fréquence image donnée <sup>(i/s)</sup>.  
 > ⚠️ Mouvement!  
-> La mesure obtient une activité organique de séries de crépitements plus ou moins larges sur une résolution et une rémanence donnée, offrant une navigation scalaire, c.à.d. dans l'axe du détail macro-micro-macro.
+> La **Mesure** obtient une activité organique de séries de crépitements plus ou moins larges sur une résolution<sup>pixel</sup> et une rémanence<sup>msec</sup> donnée, offrant une navigation scalaire, c.à.d. dans l'axe du détail macro-micro-macro.
 
 ## Observation
 **Dans le cadre de recherche cognitifs, on observe une augmentation de la consommation sanguine de l'organe cerveau d'une personne, en fonction de la complexité de la tâche cognitive à accomplir lors de la mesure.**  
