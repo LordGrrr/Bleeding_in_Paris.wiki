@@ -58,7 +58,7 @@ Nous offre une résultante Actuel d'un **Démontage de la Société en [**en bon
 **Une nouvelle coprésidence pour Havas Events (Juin
 2019)**](https://havasparis.com/une-nouvelle-copresidence-pour-havas-events/)
 
-**Frederic Bault** où comment enlever quelque chose pour s'y mettre à la place. [Demo](https://youtu.be/Y2knOmDlgII?si=U1c182b8I7IxA4Jz)
+**Frederic Bault**<sup>Main target</sup> où comment enlever quelque chose pour s'y mettre à la place. [Demo](https://youtu.be/Y2knOmDlgII?si=U1c182b8I7IxA4Jz)
 
 Faisant parti des **Chrono-broken**, monsieur Bault à entrepris, consciemment ou non, d'engendrer **la mort de la magie et du happening dans l'Event du tertiaire Parisien** peut de temps après l'an 2000. Frédéric Bault, comme tant d'autres, est un junky notoire depuis plusieurs décennies ayant axé l'ensemble de son savoir faire sur le discours (non le dialogue) à travers la séduction/manipulation ('peuvent rien faire d'autre avec leur cervelle défaite).  
 Perso, je pense qu'il n'a tout simplement rien compris au concept du _quantitative easing_... 
