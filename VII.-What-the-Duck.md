@@ -14,7 +14,7 @@ _"... C'est un catastrophe pour l'UMP mais c'est pas de ma faute (comme à dit l
 **Sous-entendu fermons la crise!**  
 Quitte à faire revenir les vieux démons du passé tel que l'eugénisme **Nazi** pre-WWII ou encore la chimère de la **Stasi** post-WWII.  
   
-Un ensemble décérébré ou les **biais-esthétique** des uns et des autres font rages!  
+Un ensemble décérébré ou les **biais-esthétique** des uns et des autres font rage!  
   
 **Ambiance:**[ K.O. - Bande-annonce](https://youtu.be/wU-hECzJwcM?si=ajRZ84K1GHueeaSl)    
 ### Point de vue personnel
