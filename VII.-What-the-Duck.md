@@ -11,7 +11,7 @@ _"... C'est un catastrophe pour l'UMP mais c'est pas de ma faute (comme à dit l
 
 ## 10 ans plus tard, Alexandre Kara met en œuvre son analyse dans le réel
 ### Réduire le différentiel entre la droite et l'extrême droite.
-⚠️ Un différentiel implique une mesure delta<sup>(temporelle)</sup> entre une transformation de A vers B.  
+⚠️ Un différentiel implique une mesure delta<sup>(temporelle)</sup> entre une transformation d'état dit de A vers B.  
   
 **Sous-entendu fermons la crise!**  
 Quitte à faire revenir les vieux démons du passé tel que l'eugénisme **Nazi** pre-WWII ou encore la chimère de la **Stasi** post-WWII.  
