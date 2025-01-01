@@ -64,6 +64,10 @@ Qui est "notre place"?
 
 ### Point de vue personnel
 Au dessus de la Justice, il n'y a que la barbarie alias **la sauvagerie organisée**.  
+
+Que dit l'espace médiatique _François_ aux psychés de ses téléspectateurs?  
+Que la justice c'est de la _merde_ et que seul la télé à raison?  
+
 ## We R Human
 ![unnamed](https://github.com/user-attachments/assets/98333be7-ea34-4f99-8641-c3c58feaabcf)
 
