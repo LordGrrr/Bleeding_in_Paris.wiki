@@ -10,7 +10,7 @@ _"... C'est un catastrophe pour l'UMP mais c'est pas de ma faute (comme à dit l
 [Européennes 2014](https://youtu.be/gJJFcrcfaHE?si=0aOVvgE_i-5XmSn7)
 
 ## 10 ans plus tard, Alexandre Kara met en œuvre son analyse dans le réel
-### Réduire le différenciel entre la droite et l'extrême droite.
+### Réduire le différentiel entre la droite et l'extrême droite.
 **Sous-entendu fermons la crise!**  
 Quitte à faire revenir les vieux démons du passé tel que l'eugénisme **Nazi** pre-WWII ou encore la chimère de la **Stasi** post-WWII.  
   
