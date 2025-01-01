@@ -18,7 +18,7 @@ Quitte à faire revenir les vieux démons du passé tel que l'eugénisme **Nazi*
   
 Un ensemble décérébré ou les **biais-esthétique** des uns et des autres font rage!  
   
-**Ambiance:**[ K.O. - Bande-annonce](https://youtu.be/wU-hECzJwcM?si=ajRZ84K1GHueeaSl)    
+> **Ambiance:**[ K.O. - Bande-annonce](https://youtu.be/wU-hECzJwcM?si=ajRZ84K1GHueeaSl)    
 > "Ne demande pas obtient! (sous-entendu vole, brise et tue si besoin)" ou comment inverser l'**offre et la demande** par méchanceté relationnel, par sadisme.  
 
 ### Point de vue personnel
