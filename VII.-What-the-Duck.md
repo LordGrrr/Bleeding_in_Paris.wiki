@@ -14,7 +14,7 @@ _"... C'est un catastrophe pour l'UMP mais c'est pas de ma faute (comme à dit l
 ⚠️ Un différentiel implique une mesure delta<sup>(temporelle)</sup> entre une transformation d'état dit de A vers B.  
   
 **Sous-entendu fermons la crise!**  
-Quitte à faire revenir les vieux démons du passé tel que l'eugénisme **Nazi** pre-WWII ou encore la chimère de la **Stasi** post-WWII.  
+Quitte à faire revenir les vieux démons du passé tel que l'eugénisme **Nazi** pre-WWII ou encore la chimère de la **Stasi** post-WWII (c.f. Frédéric Bault d'Havas et son _Social Design_).  
   
 Un ensemble décérébré ou les **biais-esthétique** des uns et des autres font rage!  
   
