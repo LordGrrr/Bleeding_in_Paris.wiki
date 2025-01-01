@@ -19,6 +19,8 @@ Quitte à faire revenir les vieux démons du passé tel que l'eugénisme **Nazi*
 Un ensemble décérébré ou les **biais-esthétique** des uns et des autres font rage!  
   
 **Ambiance:**[ K.O. - Bande-annonce](https://youtu.be/wU-hECzJwcM?si=ajRZ84K1GHueeaSl)    
+> "Ne demande pas obtient!" ou comment inverser l'**offre et la demande** par méchanceté relationnel, par sadisme.  
+
 ### Point de vue personnel
 Kara à graver son monologue de 2014 sur Europe 1 à grand coup d'amphétamine pour faire une "bonne performance" (dopage) et n'a su s'en défaire depuis.  
 L'amphétamine étant idéale pour mémoriser et exécuter par **Volonté** tout type d'actions musculaires répétitives dont le langage (muscles des poumons, du larynx, de la bouche, du visage).  
