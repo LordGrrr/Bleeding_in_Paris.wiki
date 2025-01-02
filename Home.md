@@ -184,10 +184,11 @@ Extrait](https://youtu.be/CDUks0pqMG0?si=eMnlU8hG1gElPAua)
 **Guastella senior doit mourir au plus vitre car ce n'est qu'un sale connard de sac à merde pour être venu menacer ma fille dans son environnement par sa simple présence!**  
 Voler l'Amour de ma Vie (Paula Guastella-Onzari) pour sa bite et celle de ses copains est tout simplement une insulte au Vivant.  
 **Je l'accuse d'avoir vendu Paula à la famille Hericord de Nice pour en faire une esclave sexuelle.**  
-> [![Sans titre](https://github.com/user-attachments/assets/c627dcf5-9dff-42ce-83f6-dff1f878258e)](https://youtu.be/Xq03axDbIuw?si=UwArHW4lbVA0Kpt0)  
-> [Blow Factory - Nuit Blanche](https://blowfactory.com/project/nuit-blanche/)  
+> [![Sans titre](https://github.com/user-attachments/assets/c627dcf5-9dff-42ce-83f6-dff1f878258e)](https://youtu.be/Xq03axDbIuw?si=UwArHW4lbVA0Kpt0)
+> [![Sans tdsfssitre](https://github.com/user-attachments/assets/1584a776-50c6-4e22-9382-7cf0199273b3)  
+> Blow Factory - Nuit Blanche](https://blowfactory.com/project/nuit-blanche/)  
 > Le nom de Laurent Beysson ne figure pas sur la page de blowfactory.com/Nuit Blanche - Signe que l'ensemble des données digitales de Paula Guastella-Onzari on été PIRATÉES.  
-> Probablement par Max Coisne d'AC3-Studio <sup>hello@couillon.fr</sup>, concurrent direct de BlowFactory en 2016-2017.  
+> Probablement par Max Coisne d'AC3-Studio <sup>hello@couillon.fr</sup>, concurrent direct de BlowFactory en 2016-2017 et de Alexandra _HB_ <sup>ancienne logeuse de Federica Marroni</sup>.  
 
 ### Barbituriques + Société = Partouze psychique qui rend débile
 **Alias nidifier dans ses instincts **grégaire** plutôt que de construire dessus.**
