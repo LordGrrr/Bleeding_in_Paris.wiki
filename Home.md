@@ -187,7 +187,7 @@ Voler l'Amour de ma Vie (Paula Guastella-Onzari) pour sa bite et celle de ses co
 > [![Sans titre](https://github.com/user-attachments/assets/c627dcf5-9dff-42ce-83f6-dff1f878258e)](https://youtu.be/Xq03axDbIuw?si=UwArHW4lbVA0Kpt0)  
 > [Blow Factory - Nuit Blanche](https://blowfactory.com/project/nuit-blanche/)  
 > Le nom de Laurent Beysson ne figure pas sur la page de blowfactory.com/Nuit Blanche - Signe que l'ensemble des données digitales de Paula Guastella-Onzari on été PIRATÉES.  
-> Probablement par Max Coisne d'AC3-Studio <sup>hello@couillon.fr</sup>, concurrent direct de BlowFactory.  
+> Probablement par Max Coisne d'AC3-Studio <sup>hello@couillon.fr</sup>, concurrent direct de BlowFactory en 2016-2017.  
 
 ### Barbituriques + Société = Partouze psychique qui rend débile
 **Alias nidifier dans ses instincts **grégaire** plutôt que de construire dessus.**
