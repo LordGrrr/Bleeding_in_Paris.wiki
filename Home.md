@@ -178,9 +178,6 @@ Bandes de sales merde! Qu'avez-vous à CASSER-LES-COUILLES de ceux qui veulent v
 ### From 1972, Fritz the Cat
 [![Fritz the Cat - inside](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/564794c1-7916-492a-a3fd-4a589e94f28d)  
 Extrait](https://youtu.be/CDUks0pqMG0?si=eMnlU8hG1gElPAua)  
-### Regarder les choses anciennes avec un regard neuf (Nietzsche)
-[![hq720](https://github.com/user-attachments/assets/35b1866d-efcc-4a41-bddf-99e21c2d91b1)  
-24H avec des polyamoureux - Broute 24](https://youtu.be/0uD10O7lGUc?si=dvKA8O7EdfkmRmet) 
 
 ## Le monde actuel (2025)
 ### Msg Personnel et appel à la haine
