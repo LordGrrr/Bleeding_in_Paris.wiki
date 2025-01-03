@@ -140,7 +140,8 @@ Depuis le  4 octobre 1958, **soit 12 ans après la libération de Paris** par la
 # Challenge
 Pour m'avoir imposé le _**Darwinisme-Social**_, Beysson vous impose à son tour le _**Social-Quantum**_.  
 Une maitrise de la théorie des groupes étant nécessaire, à bon entendeur SALUT les CONNARDS!
-
+  
+[Énigme pour eugéniste de la BCE](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/IV.-Les-Jeux#%EF%B8%8F-%C3%A9nigme-pour-la-bce)  
 ## Capital
 **500 000€**
 ### Financement
