@@ -33,7 +33,7 @@ Kara à graver son monologue de 2014 sur Europe 1 à grand coup d'amphétamine p
 🌀 Ours  
 
 ## Amphétamine et intellect
-Principalement utilisé dans le sport lorsque l'effort demande des actions d'endurance (ex: vélocipède , levage de fonte, marathon; ...), l'amphétamine permet également de mémoriser **rapidement<sup>*</sup>** afin d'exécuter par **Volonté**, et en mode _automatique_, des actions d'expressions dites langagières.  
+Principalement utilisé dans le sport lorsque l'effort demande des actions d'endurance répétitif (ex: vélocipède , levage de fonte, aviron, ...), l'amphétamine permet également de mémoriser **rapidement<sup>*</sup>** afin d'exécuter par **Volonté**, et en mode _automatique_, des actions d'expressions dites langagières.  
 Le langage faisant appel aux muscles des poumons, du larynx, de la bouche et du visage, le tout amplifier si l'on y adjoint une gestuelle.  
 La gestuelle permettant de se mélanger avec son interlocuteur, le cas échéant, [lors d'affrontement d'idées pour ne pas dire idéologiques](https://www.ina.fr/ina-eclaire-actu/video/i07362177/prise-de-bec-entre-georges-marchais-et-jean-pierre-elkabbach).  
 Bien évidement, le tout au mépris le plus total pour son ou ses interlocuteurs.  
