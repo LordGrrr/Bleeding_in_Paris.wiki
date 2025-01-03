@@ -24,8 +24,14 @@ Un ensemble décérébré ou les **biais-esthétique** des uns et des autres fon
 ### Point de vue personnel
 > [Try to Remember](https://youtu.be/l76Fhl7K-mc?si=omiwAjkyPiMjA-Mx)  
 > [G. Marchais vs Elkabbach](https://www.ina.fr/ina-eclaire-actu/video/i07362177/prise-de-bec-entre-georges-marchais-et-jean-pierre-elkabbach)  
+  
 Kara à graver son monologue de 2014 sur Europe 1 à grand coup d'amphétamine pour faire une "bonne performance" (dopage) et n'a su s'en défaire depuis.  
-L'amphétamine étant idéale pour mémoriser et exécuter par **Volonté** tout type d'actions musculaires répétitives dont le langage (muscles des poumons, du larynx, de la bouche, du visage).  
+  
+Principalement utilisé dans le sport lorsque l'effort demande des actions répétitives (ex: vélocipède , levage de fonte, marathon; ...), l'amphétamine permet également de mémoriser **rapidement<sup>*</sup>** et d'exécuter par **Volonté** en mode _automatique_ des actions d'expressions dites langagière.  
+Le langage faisant appel aux muscles des poumons, du larynx, de la bouche, du visage, le tout amplifier si l'on y adjoint une gestuelle. La gestuelle permettant de se mélanger avec son interlocuteur le cas échéant.  
+  
+**<sup>*</sup>rapidement:** _Rendant plus difficile l'intégration de son propre apprentissage avec l'actuel. Faisant de ses acquis une somme progressivement médiocre (c.f. "Courbe de progression") au profit de son expression grégaire, de son interaction social dans la domination de l'un sur l'autre au détriment des idées, du savoir-vivre proprement dit._   
+  
 > ⚠️ **Usage de l'amphétamine:**  
 > L'affect étant de nature **kinétique** à travers les relations humaines, attention aux dégâts d'ordre relationnel.  
 > _"Le rapport à autrui se devant de rester Naturelle et sans préjuger quant à toutes certitudes anticipatoire injustifié."_  
