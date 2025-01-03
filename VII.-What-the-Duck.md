@@ -47,7 +47,7 @@ Idéale pour les expressions fourre-tout<sup>eugénistes</sup> au milieu de tous
 > ⚠️ **Usage de l'amphétamine:**  
 > L'affect étant de nature **kinétique** à travers les relations humaines, attention aux dégâts d'ordre relationnel.  
 > _"Le rapport à autrui se devant de rester Naturelle et sans préjuger quant à toutes certitudes anticipatoire injustifié."_  
-> [Psycho kinétique](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/VI.-La-Psycho%E2%80%90kin%C3%A9tique#de-kin%C3%A9tique-%C3%A0-it%C3%A9ratif)  
+> **Contre-mesure:** [Psycho kinétique](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/VI.-La-Psycho%E2%80%90kin%C3%A9tique#de-kin%C3%A9tique-%C3%A0-it%C3%A9ratif)  
 
 # Remember la Sarkozy (2005-2012)
 > [Try to Remember](https://youtu.be/l76Fhl7K-mc?si=omiwAjkyPiMjA-Mx)    
