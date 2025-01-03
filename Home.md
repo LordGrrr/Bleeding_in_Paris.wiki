@@ -82,9 +82,7 @@ Je prône une **destruction** de la France Macronienne **sexiste, xénophobe et 
   
 Selon moi, la Vème est un système à diffusion culturel (comme G. Pompidou en son temps) ayant activée ses sécurités en se transformant en piège à miel fait pour "capturer" les **fourmies"** qui volent le miel des abeilles. Pour capturer **les sophistes** qui "pouillave" la Démocratie depuis l'Origine.  
   
-**Sauvons ce qu'il reste par _package_ 📦** 
-  
-📦📦📦📦
+## Sauvons ce qu'il reste par _package_ 📦 
   
 📦 **Protection** de l'école élémentaire **contre** l'Administration.  
 * 📦 Préserver le développement des enfants en protégeant les mamans des pollutions environnementale, des sex-chemeurs, ...
