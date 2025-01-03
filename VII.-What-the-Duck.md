@@ -22,6 +22,8 @@ Un ensemble décérébré ou les **biais-esthétique** des uns et des autres fon
 > "Ne demande pas obtient! (sous-entendu vole, brise et tue si besoin)" ou comment inverser l'**offre et la demande** par méchanceté relationnel, par sadisme.  
 
 ### Point de vue personnel
+> [Try to Remember](https://youtu.be/l76Fhl7K-mc?si=omiwAjkyPiMjA-Mx)  
+> [G. Marchais vs Elkabbach](https://www.ina.fr/ina-eclaire-actu/video/i07362177/prise-de-bec-entre-georges-marchais-et-jean-pierre-elkabbach)  
 Kara à graver son monologue de 2014 sur Europe 1 à grand coup d'amphétamine pour faire une "bonne performance" (dopage) et n'a su s'en défaire depuis.  
 L'amphétamine étant idéale pour mémoriser et exécuter par **Volonté** tout type d'actions musculaires répétitives dont le langage (muscles des poumons, du larynx, de la bouche, du visage).  
 > ⚠️ **Usage de l'amphétamine:**  
