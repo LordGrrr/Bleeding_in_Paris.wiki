@@ -9,7 +9,9 @@
 **_Enjoy stepping beside your shoes!_**  
 
 # _Against the Amphetamine-Brains_
-**Et leur pseudo-culture de bâtard dominant à la cervelle fondue.**  
+## Et leur pseudo-culture de bâtard dominant à la cervelle fondue.
+### Compenséss par Mdma et halluciné par LSD
+**Ni plus, ni moins qu'une culture de violeur à l'Ecstasy**  
 <sup>Dévoreur de vivant et destructeur de la gente féminine.</sup>  
 
 # Preuve scientifique par Abstraction
