@@ -6,7 +6,7 @@
 
 
 ### Grâce à la Weed, le cerveau va d'un côté et Conscience de l'autre, sous-entendu le côté opposé du cerveau.
-_Enjoy stepping beside your shoes!_  
+**_Enjoy stepping beside your shoes!_**  
 
 # Preuve scientifique par Abstraction
 ### Résonnement par Abstraction de la [cognition<sup>*</sup>](https://www.google.com/search?q=cognition&rlz=1C1ONGR_frFR1081FR1081) mesuré
