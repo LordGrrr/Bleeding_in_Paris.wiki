@@ -76,12 +76,13 @@ _"Les promesses n'engagent que ceux qui y croit."_
 
 ## Avant-Propos
 
-Je prône une **destruction** de la France Macronienne **sexiste, xénophobe et eugéniste**. Avec elle, **le démontage de la Vème république** qui à malheureusement laissée passé la Macronie, précédée par la SarKozy.  
-  
-**Une société de Services N'est Pas compatible avec un système de Crédit.**  
+Je prône une **destruction** de la France Macronienne **sexiste, xénophobe et eugéniste**. Avec elle, **le démontage de la Vème république** qui à malheureusement laissée passé la Macronie, précédée par la SarKozy.    
   
 Selon moi, la Vème est un système à diffusion culturel (de [André Malraux](https://fr.wikipedia.org/wiki/Andr%C3%A9_Malraux) à [George  Pompidou](https://fr.wikipedia.org/wiki/Georges_Pompidou)) ayant activée ses sécurités en se transformant en piège à miel fait pour "capturer" les **fourmies"** qui volent le miel des abeilles. Pour capturer **les sophistes** qui _pouillave_ la **Démocratie** depuis l'Origine. Pour piéger les **eugénistes** à leur propre connerie! 
   
+### Msg personnel pour Winnie L'ourson
+**Une société de Services N'est Pas compatible avec un système de Crédit.**
+
 ## Sauvons ce qu'il reste par _package_ 📦 
   
 📦 **Protection** de l'école élémentaire **contre** l'Administration.  
