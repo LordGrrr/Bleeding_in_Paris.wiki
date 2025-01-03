@@ -9,7 +9,7 @@
 **_Enjoy stepping beside your shoes!_**  
 
 # _Against the Amphetamine-Brains_
-** Et leur pseudo-culture de bâtard dominant à la cervelle fondue.**
+**Et leur pseudo-culture de bâtard dominant à la cervelle fondue.**  
 <sup>Dévoreur de vivant et destructeur de la gente féminine.</sup>  
 
 # Preuve scientifique par Abstraction
