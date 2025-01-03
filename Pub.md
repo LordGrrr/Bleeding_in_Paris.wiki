@@ -49,5 +49,7 @@ Si par analogie je postule que la Conscience s'élève dans l'instant<sup>(prés
   
 # _Pack Shot_
 ## "Smoke Weed everyday" <sup>([snoop](https://en.wikipedia.org/wiki/Snoop_Dogg))</sup>  
-![2-678148](https://github.com/user-attachments/assets/8fc382c5-2eb7-4982-b91e-f83bd1e02206)
+![2-678148](https://github.com/user-attachments/assets/8fc382c5-2eb7-4982-b91e-f83bd1e02206)  
+![999-only-special-offer-glossy-260nw-1402170680](https://github.com/user-attachments/assets/46111841-41ae-4c37-934b-9083ae7c48c9)
+
 
