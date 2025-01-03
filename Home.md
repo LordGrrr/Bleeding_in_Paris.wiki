@@ -43,6 +43,7 @@ _"La vanité est un ensemble de petites choses inutiles."_ [(Rupert Murdock)](ht
 L'inertie est une accumulation de mouvement (c.f. Spinner). De là, nous pouvons anticiper une trajectoire à travers des **vecteurs directionnels (origine, direction et intensité)**.  
 Le Futur est du même ordre depuis l'aire industrielle, porté par l'intemporel de l'éternel... 
 
+### Vecteur:
 > Origine: Impulsion / Première observation   
 > Direction: Observation / Trajectoire  
 > Intensité: Mesure / Échantillonnage 
