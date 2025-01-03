@@ -36,5 +36,7 @@ Si par analogie je postule que la Conscience s'élève dans l'instant<sup>(prés
 * **moins l'on suit sont organe-cerveau.**
 * **moins l'on est tributaire de sa physiologie.**
   
-# "Smoke Weed everyday" <sup>([snoop](https://en.wikipedia.org/wiki/Snoop_Dogg))</sup>
+# _Pack Shot_
+## "Smoke Weed everyday" <sup>([snoop](https://en.wikipedia.org/wiki/Snoop_Dogg))</sup>  
+![2-678148](https://github.com/user-attachments/assets/8fc382c5-2eb7-4982-b91e-f83bd1e02206)
 
