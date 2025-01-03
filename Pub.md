@@ -9,10 +9,15 @@
 **_Enjoy stepping beside your shoes!_**  
 
 # _Against the Amphetamine-Brains_
+![Zombie-Drug1-1200x675](https://github.com/user-attachments/assets/c96db177-c648-4541-9eff-a962cdee1910)
+
 ## Et leur pseudo-culture de bâtard dominant à la cervelle fondue
 ### Au cerveau compensés par le Mdma et halluciné par le LSD
 **Ni plus, ni moins qu'une culture de violeur à l'Ecstasy**  
-<sup>Dévoreur de vivant et destructeur de la gente féminine.</sup>  
+<sup>**Dévoreur de vivant et destructeur de la gente féminine.**</sup>  
+
+![Cannabis_sativa-crop](https://github.com/user-attachments/assets/c6b40b48-20d2-44d4-8a3d-5dab810305db)
+
 
 # Preuve scientifique par Abstraction
 ## Outil
