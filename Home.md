@@ -80,7 +80,7 @@ Je prône une **destruction** de la France Macronienne **sexiste, xénophobe et 
   
 **Une société de Services N'est Pas compatible avec un système de Crédit.**  
   
-Selon moi, la Vème est un système à diffusion culturel (de [André Malraux](https://fr.wikipedia.org/wiki/Andr%C3%A9_Malraux) à [George  Pompidou](https://fr.wikipedia.org/wiki/Georges_Pompidou)) ayant activée ses sécurités en se transformant en piège à miel fait pour "capturer" les **fourmies"** qui volent le miel des abeilles. Pour capturer **les sophistes** qui "pouillave" la Démocratie depuis l'Origine.  
+Selon moi, la Vème est un système à diffusion culturel (de [André Malraux](https://fr.wikipedia.org/wiki/Andr%C3%A9_Malraux) à [George  Pompidou](https://fr.wikipedia.org/wiki/Georges_Pompidou)) ayant activée ses sécurités en se transformant en piège à miel fait pour "capturer" les **fourmies"** qui volent le miel des abeilles. Pour capturer **les sophistes** qui _pouillave_ la **Démocratie** depuis l'Origine. Pour piéger les **eugénistes** à leur propre connerie! 
   
 ## Sauvons ce qu'il reste par _package_ 📦 
   
