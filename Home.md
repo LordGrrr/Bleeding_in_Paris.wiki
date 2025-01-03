@@ -78,14 +78,16 @@ _"Les promesses n'engagent que ceux qui y croit."_
 
 Je prône une **destruction** de la France Macronienne **sexiste, xénophobe et eugéniste**. Avec elle, **le démontage de la Vème république** qui à malheureusement laissée passé la Macronie, précédée par la SarKozy.  
   
-Selon moi, la Vème est un sytème à diffusion culturel (G.Pompidou) ayant activée ses sécurités en se transformant en piège à miel fait pour "capturer" les **fourmies"** qui volent le miel des abeilles. Pour capturer **les sophistes** qui "pouillave" la Démocratie depuis l'Origine.  
+**Une société de Services N'est Pas compatible avec un système de Crédit.**  
+  
+Selon moi, la Vème est un système à diffusion culturel (comme G. Pompidou en son temps) ayant activée ses sécurités en se transformant en piège à miel fait pour "capturer" les **fourmies"** qui volent le miel des abeilles. Pour capturer **les sophistes** qui "pouillave" la Démocratie depuis l'Origine.  
   
 **Sauvons ce qu'il reste par _package_ 📦** 
   
 📦📦📦📦
   
 📦 **Protection** de l'école élémentaire **contre** l'Administration.  
-* 📦 Préserver le développement des enfants en protégeant les mamans des pollutions environnementale, des sex-chemers, ...
+* 📦 Préserver le développement des enfants en protégeant les mamans des pollutions environnementale, des sex-chemeurs, ...
 * 📦 Privilégier les interactions filles-garçons avant la puberté.
 * 📦 Éduquer la jeunesse sur les erreurs du passé:
 * * Collaboration pendant l'occupation Nazi (Vichy).
