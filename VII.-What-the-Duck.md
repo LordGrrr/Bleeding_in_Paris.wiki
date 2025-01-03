@@ -33,12 +33,12 @@ Kara à graver son monologue de 2014 sur Europe 1 à grand coup d'amphétamine p
 🌀 Ours  
 
 ## Amphétamine et intellect
-Principalement utilisé dans le sport lorsque l'effort demande des actions d'endurance répétitif (ex: vélocipède , levage de fonte, aviron, ...), l'amphétamine permet également de mémoriser **rapidement<sup>*</sup>** afin d'exécuter par **Volonté**, et en mode _automatique_, des actions d'expressions dites langagières.  
+Principalement utilisé dans le sport lorsque l'effort demande des actions d'endurance répétitif (ex: vélocipède, levage de fonte, aviron, ...), l'amphétamine permet également de mémoriser **rapidement<sup>*</sup>** afin d'exécuter par **Volonté**, et en mode _automatique_, des actions d'expressions dites langagières.  
 Le langage faisant appel aux muscles des poumons, du larynx, de la bouche et du visage, le tout amplifier si l'on y adjoint une gestuelle.  
 La gestuelle permettant de se mélanger avec son interlocuteur, le cas échéant, [lors d'affrontement d'idées pour ne pas dire idéologiques](https://www.ina.fr/ina-eclaire-actu/video/i07362177/prise-de-bec-entre-georges-marchais-et-jean-pierre-elkabbach).  
 Bien évidement, le tout au mépris le plus total pour son ou ses interlocuteurs.  
   
-**<sup>*</sup>rapidement:** _Rendant plus difficile l'intégration de son propre apprentissage avec l'actuel. Faisant de ses acquis une somme progressivement médiocre (c.f. "Courbe de progression") au profit de son expression grégaire, de son interaction social dans la domination de l'un sur l'autre au détriment des idées, du savoir-vivre proprement dit._   
+**<sup>*</sup>rapidement:** _Rendant plus difficile l'intégration de son propre apprentissage avec l'actuel. Faisant de ses acquis une somme progressivement médiocre (c.f. "[Courbe de progression](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/III.-Les-fils-d'histoire#lapprentissage)") au profit de son expression grégaire, de son interaction social dans la domination de l'un sur l'autre au détriment des idées, du savoir-vivre proprement dit._   
   
 Idéale pour les expressions fourre-tout<sup>eugénistes</sup> au milieu de tous (ex: [Gérald Darmanin](https://fr.wikipedia.org/wiki/G%C3%A9rald_Darmanin)<sup>avec son islamo-gauchiste</sup> dit le micro-pénis ou son poto Macron jr qui est arrivé de l'ENA à la présidence de la Vème république française juste en passant par l'[IGF](https://fr.wikipedia.org/wiki/Inspection_g%C3%A9n%C3%A9rale_des_finances_(France))).
   
