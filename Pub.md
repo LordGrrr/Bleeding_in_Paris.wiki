@@ -9,10 +9,13 @@
 **_Enjoy stepping beside your shoes!_**  
 
 # Preuve scientifique par Abstraction
-### Raisonnement par Abstraction de la [cognition<sup>*</sup>](https://www.google.com/search?q=cognition&rlz=1C1ONGR_frFR1081FR1081) mesuré
-[**<sup>*</sup>Cognition:**](https://www.google.com/search?q=cognition&rlz=1C1ONGR_frFR1081FR1081) Processus par lequel un organisme acquiert la conscience des évènements et objets de son environnement.
+
+
 ## Outil
 ![allfiguresconcent](https://github.com/user-attachments/assets/8ee8c54b-1845-4526-b8e2-aec355ab2355)  
+
+### Raisonnement par Abstraction de la [cognition<sup>*</sup>](https://www.google.com/search?q=cognition&rlz=1C1ONGR_frFR1081FR1081) mesuré
+[**<sup>*</sup>Cognition:**](https://www.google.com/search?q=cognition&rlz=1C1ONGR_frFR1081FR1081) Processus par lequel un organisme acquiert la conscience des évènements et objets de son environnement.
 
 ### Imagerie fonctionnelle (IRMf)
 Un IRMf permet de faire une mesure de la consommation sanguine dans l'organe cerveau à une fréquence image donnée <sup>(i/s)</sup>.  
