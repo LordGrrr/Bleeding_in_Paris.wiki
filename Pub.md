@@ -9,8 +9,6 @@
 **_Enjoy stepping beside your shoes!_**  
 
 # Preuve scientifique par Abstraction
-
-
 ## Outil
 ![allfiguresconcent](https://github.com/user-attachments/assets/8ee8c54b-1845-4526-b8e2-aec355ab2355)  
 
