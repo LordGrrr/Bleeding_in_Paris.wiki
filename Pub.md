@@ -5,12 +5,12 @@
 ## _Cerveau d'un côté et Conscience de l'autre_
 
 
-### Grâce à la Weed, le cerveau va d'un côté et Conscience de l'autre, sous-entendu le côté opposé du cerveau.
+### Grâce à la Weed, le cerveau va d'un côté et Conscience de l'autre, sous-entendu le côté opposé du cerveau
 **_Enjoy stepping beside your shoes!_**  
 
 # _Against the Amphetamine-Brains_
-## Et leur pseudo-culture de bâtard dominant à la cervelle fondue.
-### Compenséss par Mdma et halluciné par LSD
+## Et leur pseudo-culture de bâtard dominant à la cervelle fondue
+### Au cerveau compensés par le Mdma et halluciné par le LSD
 **Ni plus, ni moins qu'une culture de violeur à l'Ecstasy**  
 <sup>Dévoreur de vivant et destructeur de la gente féminine.</sup>  
 
