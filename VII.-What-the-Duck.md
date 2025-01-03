@@ -22,11 +22,17 @@ Un ensemble décérébré ou les **biais-esthétique** des uns et des autres fon
 > "Ne demande pas obtient! (sous-entendu vole, brise et tue si besoin)" ou comment inverser l'**offre et la demande** par méchanceté relationnel, par sadisme.  
 
 ### Point de vue personnel
-> [Try to Remember](https://youtu.be/l76Fhl7K-mc?si=omiwAjkyPiMjA-Mx)    
-  
 Kara à graver son monologue de 2014 sur Europe 1 à grand coup d'amphétamine pour faire une "bonne performance" (dopage) et n'a su s'en défaire depuis.  
   
-### Amphétamine et intellect
+**Bref, ce type est un idiot belliqueux.**  
+![udate](https://github.com/user-attachments/assets/5f68d651-708b-4342-890e-01934eac29ab)
+
+
+### Marché à Lolo
+🔴 Mine  
+🌀 Ours  
+
+## Amphétamine et intellect
 Principalement utilisé dans le sport lorsque l'effort demande des actions d'endurance (ex: vélocipède , levage de fonte, marathon; ...), l'amphétamine permet également de mémoriser **rapidement<sup>*</sup>** afin d'exécuter par **Volonté**, et en mode _automatique_, des actions d'expressions dites langagières.  
 Le langage faisant appel aux muscles des poumons, du larynx, de la bouche et du visage, le tout amplifier si l'on y adjoint une gestuelle.  
 La gestuelle permettant de se mélanger avec son interlocuteur, le cas échéant, [lors d'affrontement d'idées pour ne pas dire idéologiques](https://www.ina.fr/ina-eclaire-actu/video/i07362177/prise-de-bec-entre-georges-marchais-et-jean-pierre-elkabbach).  
@@ -42,31 +48,10 @@ Idéale pour les expressions fourre-tout<sup>eugénistes</sup> au milieu de tous
 > L'affect étant de nature **kinétique** à travers les relations humaines, attention aux dégâts d'ordre relationnel.  
 > _"Le rapport à autrui se devant de rester Naturelle et sans préjuger quant à toutes certitudes anticipatoire injustifié."_  
 > [Psycho kinétique](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/VI.-La-Psycho%E2%80%90kin%C3%A9tique#de-kin%C3%A9tique-%C3%A0-it%C3%A9ratif)  
+
+# Remember la Sarkozy (2005-2012)
+> [Try to Remember](https://youtu.be/l76Fhl7K-mc?si=omiwAjkyPiMjA-Mx)    
   
-**Bref, ce type est un idiot belliqueux.**  
-![udate](https://github.com/user-attachments/assets/5f68d651-708b-4342-890e-01934eac29ab)
-
-
-### Marché à Lolo
-🔴 Mine  
-🌀 Ours  
-
-
-
-# RIP 7 janvier 2015 - Barboozes Attack
-Cabu (1938-2015)  
-![1200x680_000_par659102](https://github.com/user-attachments/assets/55d613ec-990e-4a18-8e3e-c4eeb42039b8)  
-![860_000_par2004011468968](https://github.com/user-attachments/assets/363e8637-6b21-4224-9244-3b07d9dc10d9)
-
-  
-![1472-08-cabu-ecologie](https://github.com/user-attachments/assets/84801235-23b0-4855-a03a-3238df3bad70)
-
-## La fin d'un Spirit / In Memory of
-Siné (1928-2016)  
-![maurice-sinet-dit-quot-sine-quot-photo-afp-couverture-sine-mensuel-1462440957](https://github.com/user-attachments/assets/08243dd1-3740-4f13-af17-f3b5a7063553)  
-Die? Rather perish!
-
-**Un état d'esprit purement laïque. C.à.d. la place pour Tout le monde, pas l'un plus que l'autre!"**
 ## Ooops
 ![ill_1187534_sarkodroitdelhomme](https://github.com/user-attachments/assets/af75de55-1acb-46ed-8478-98352e394e4b)  
 [Décembre 2007 : la République française accueille Kadhafi](https://www.parismatch.com/Actu/Politique/Decembre-2007-la-Republique-francaise-accueille-Kadhafi-1483955)  
@@ -88,6 +73,23 @@ Au dessus de la Justice, il n'y a que la barbarie alias **la sauvagerie organis�
 
 Que dit l'espace médiatique _François_ aux psychés de ses téléspectateurs?  
 Que la justice c'est de la _merde_ et que seul la télé à raison?  
+
+# RIP 7 janvier 2015 - Barboozes Attack
+Cabu (1938-2015)  
+**35 000 dessins dans Hara-Kiri, Pilote, Charlie Hebdo, Le Canard Enchaîné et Récré A2**  
+![1200x680_000_par659102](https://github.com/user-attachments/assets/55d613ec-990e-4a18-8e3e-c4eeb42039b8)  
+![860_000_par2004011468968](https://github.com/user-attachments/assets/363e8637-6b21-4224-9244-3b07d9dc10d9)  
+<sup>Caricature de Cabu sur le gouvernement Raffarin, exposée à l’Assemblée nationale en janvier 2004 © AFP</sup>  
+  
+![1472-08-cabu-ecologie](https://github.com/user-attachments/assets/84801235-23b0-4855-a03a-3238df3bad70)
+
+## La fin d'un Spirit / In Memory of
+Siné (1928-2016)  
+![maurice-sinet-dit-quot-sine-quot-photo-afp-couverture-sine-mensuel-1462440957](https://github.com/user-attachments/assets/08243dd1-3740-4f13-af17-f3b5a7063553)  
+Die? Rather perish!
+
+**Un état d'esprit purement laïque. C.à.d. la place pour Tout le monde, pas l'un plus que l'autre!"**
+
 
 ## We R Human
 ![unnamed](https://github.com/user-attachments/assets/98333be7-ea34-4f99-8641-c3c58feaabcf)
