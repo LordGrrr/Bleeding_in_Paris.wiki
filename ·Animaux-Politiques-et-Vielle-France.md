@@ -1,11 +1,3 @@
-![Zeitstempel_01-small](https://github.com/LordGrrr/Escape-Game-tech-workout/assets/134517577/a94eee22-0f08-4ab5-be65-e7d7b2f35095)
-```ruby
-Last update:
-21:03
-lundi 11 septembre 2023 (UTC+2)
-Heure (Paris)
-```
-
 ## Vielle France
 ### Les maths-moderne ou la fin des problèmes de baignoire
   Les [**maths-modernes**](https://fr.wikipedia.org/wiki/Math%C3%A9matiques_modernes) l'ont collé mauvaise aux plus [**Vaniteux**, C.à.d. aux plus **Belliqueux**, aux plus lâches](https://youtu.be/o6pcBGpag2o?si=-9nanp-xDLFVPM8q).  
