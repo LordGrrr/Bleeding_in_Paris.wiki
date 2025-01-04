@@ -163,7 +163,7 @@ Le tout sans avoir à bouger son derche et/ou produire quoi que ce soit.
 Bandes de sales merde! Qu'avez-vous à CASSER-LES-COUILLES de ceux qui veulent vivre ensemble?
 
 > ***Reminder***  
-> A faire des tunes sans rien produire, l'inflation d'un bulle virtuel tend vers un effondrement du système dit de valeur ou tout type de capital risque, à terme, de ne plus rien valoir.  
+> A faire des tunes sans rien produire, l'inflation d'un bulle virtuelle tend vers un effondrement du système dit de valeur ou tout type de capital risque, à terme, de ne plus rien valoir.  
 > Consommer ne devenant plus que d'acheter de futur déchets manufacturés...
 
 ### De nos jours, la misère est tout simplement inacceptable dans une société technologique à haute densité humaine!
