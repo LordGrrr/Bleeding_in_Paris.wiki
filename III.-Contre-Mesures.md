@@ -116,24 +116,7 @@ Votre proprioception mémorise votre action musculaire (macro) sans les répéti
 ⚠️ Votre comportement peut donc se "robotiser" malgré vous dans vos interactions sociales. ⚠️
 
 
-## _"Oui mais ..."_
-* Dans une discussion (Exogène), il s'agit de rajouter et/où de ne pas oublier un élément.
-* Dans son **fort-intérieur** (Endogène), cela élimine la séquence précédente pour y mettre soi-même.
-## Zgoui-Zgoui de destruction de Paula pour faire chier Laurent
-Tool set:
-```
-Unités Carbonés:
- Max Coisne => Commande de disruption (x2)
-     a. "c'est ca!"
-     b. "Propre!"
- Alexandra l'ex logeuse de Federica => Commande de foutre le 'why' (x2)
-     a. "Ca c'est ce que tu crois!"
-     b. "J'aimerai bien voir ça!"
- Renault Hericord => commande d'action sur Paula (x1).
-     a. "Il en a plus rien à foutre" (sous-entendu BEYSSON Laurent)
- Greg le poto de Renaud => Commande de patienter pour action sur Paula (x1).
-     b. "Ca marche!"
-```
+
 ## Enemies
 <details>
 
