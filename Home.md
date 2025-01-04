@@ -228,13 +228,13 @@ En un mot comme en cent, Renaud Hericord, et par extension sa famille, sont de v
 Aucune suite dans les idées, aucun suivi, aucun debriefing, rien qui ne permette à une equipe, une boite d'evoluée. L'un comme l'autre se sont comportés comme des prédateurs psycho-affectifs excessivement velléitaire, ne passant jamais à l'action sauf pour détruire, pour casser les efforts de patience.
 
  Les possessions bourgeoises de la famille Hericord on, semblerait-il, ébloui cette jeune femme de l'époque (2014-2015), madame ~~Guastella~~, découvrant la culture française à travers eux, à travers Renaud l'avorton. Les amphétamines combinées à la médiocre qualité intellectuelle et culturel de Renaud, on fait prendre racine à cette jeune femme persuader de vire son rêve, la plupart du temps **effacée** à coup d'ecstasy. Je l'ai connu alors que **son instinct et ses qualités humaines ne faisaient aucun doute**. Elle à subi un endoctrinement **digne d'une secte**.
-Combien de fois les ai-je vu dans des états seconds au travail ou même encore "perchés", se prenant, il comme elle, pour les **leaders supérieurs** de leur petit environnement artisanal pseudo-professionnel bobolandais. Environnement dans lequel je n 'ai tenu que grâce à mes talent de "baby-sitter" et donc de bienveillance. Bienveillance qu'ils reconnaissent eux-mêmes, et à l'époque, n'être qu'une faiblesse. Je plein leurs enfants avec une telle mentalité.
+Combien de fois les ai-je vu dans des états seconds au travail ou même encore "perchés", se prenant, il comme elle, pour les **leaders supérieurs** de leur petit environnement artisanal pseudo-professionnel bobolandais. Environnement dans lequel je n 'ai tenu que grâce à mes talent de "baby-sitter" et donc de bienveillance. Bienveillance qu'ils reconnaissent eux-mêmes, et à l'époque, n'être qu'une faiblesse. **Je plein leurs enfants nés dans un enfer de misère émotionnelle**.
   
 Renaud Hericord lui à simplement vendu une culture qui n'est que la sienne. Ceux qui le connaisse peuvent témoigner de sa médiocrité.
 
-Bien évidemment, j'ai tout de suite perçu que madame Paula ~~Guastella~~ n'avait guère loisir d'avoir un autre référenciel culturel que l'environnement direct et donc ultratoxique, de Renaud Hericord. J'ai pu assisté à une augmentation _crescendo_ "des doses" dans leur mode de vie. Madame Paula ~~Guastella~~ n'a eu aucune chance d'y échapper.
+Bien évidemment, j'ai tout de suite perçu que madame Paula Guastella n'avait guère loisir d'avoir un autre référenciel culturel que l'environnement direct et donc ultratoxique, de Renaud Hericord. J'ai pu assisté à une augmentation _crescendo_ "des doses" dans leur mode de vie. **Madame Paula Guastella n'a eu aucune chance d'y échapper**.
   
-Du coup, j'affirme, pour l'avoir vécu dans le bureau de BlowFactory pendant 14 mois, que [la famille Hericord à plongé madame ~~Guastella~~-Onzari](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/%C2%B7La-Macronie#a-travers-les-drogues-de-synth%C3%A8se-lhorreur-se-pr%C3%A9pare) dans un _**aquarium à vase psychique**_ afin de l'asservir à leur 4 volontés et empêcher ainsi tout développement de son activité professionnel pour laquelle elle était venu en France. Cette femme m'a littéralement attaquer avec la Culture eugéniste de mom propre pays. Merci famille Hericord. Il est à parier que jacqueline Hericord, anciennement conseillère régionale côte d'Azur, est propulsée madame ~~Guastella~~, sa bru, dans le milieu des soirée mondaine de la macronie afin de lui "rabattre son caquet" et de  la faire presser comme un citron par ces être vaniteux autant que sadiques.  
+Du coup, j'affirme, pour l'avoir vécu dans le bureau de BlowFactory pendant 14 mois, que [la famille Hericord à plongé madame Guastella-Onzari](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/%C2%B7La-Macronie#a-travers-les-drogues-de-synth%C3%A8se-lhorreur-se-pr%C3%A9pare) dans un _**aquarium à vase psychique**_ afin de l'asservir à leur 4 volontés et empêcher ainsi tout développement de son activité professionnel pour laquelle elle était venu en France. Cette femme m'a littéralement attaquer avec la Culture eugéniste de mom propre pays. Merci famille Hericord. Il est à parier que jacqueline Hericord, anciennement conseillère régionale côte d'Azur, est propulsée madame Guastella, sa bru, dans le milieu des soirée mondaine de la macronie afin de lui "rabattre son caquet" et de  la faire presser comme un citron par ces être vaniteux autant que sadiques.  
 (p.s.: Ces être hideux on comme effigie une femme en latex et sans tête)  
 ![157098599-femme-sans-tête-notion-d-halloween](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/20b5f048-8af4-40cb-b56a-8cec404754c3)
   
@@ -273,8 +273,6 @@ _**Les Hommes perdent leur âmes et les Femmes leur dignités.**_
   
 Si la toxicité se transporte à l'échelle de la Culture urbaine, les femelles engendre de plus en plus de femelles (sous-entendu d'abord Nature, ensuite Culture).
 
-##
-##
 ## Urbanisme & Trajectoires
 ### Chaos
 **Du Chaos émerge l'imprédictible.**  
