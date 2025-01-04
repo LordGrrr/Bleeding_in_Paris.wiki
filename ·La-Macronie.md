@@ -110,17 +110,7 @@ Afin d'éviter que la mACRONIE ne [noie le poisson](https://www.google.com/searc
 **13 mai 2022** — _"Le Président de la République a souligné à son homologue argentin l'opportunité pour les deux pays de resserrer leurs liens en lançant de nouveaux projets de [transition énergétique, d’énergies propres](https://www.google.com/search?q=green+washing&oq=green+washing&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQABiABDIJCAIQABgKGIAEMgcIAxAAGIAEMgkIBBAAGAoYgAQyBwgFEAAYgAQyCQgGEC4YChiABDIHCAcQABiABDIJCAgQABgKGIAEMgkICRAAGAoYgATSAQg4MjgwajBqNKgCALACAA&sourceid=chrome&ie=UTF-8) ainsi que dans les domaines de la [culture](https://www.google.com/search?q=chemsex+paris&sca_esv=562123659&tbm=isch&source=lnms&sa=X&ved=2ahUKEwiK86WDoYuBAxWhcKQEHW3bBTcQ_AUoAnoECAQQBA&biw=1030&bih=961&dpr=1), de [l'éducation](https://www.google.com/search?q=education+national+tol%C3%A9rance+transgenre&sca_esv=563685443&hl=fr&tbm=isch) et de la [défense](https://www.meretmarine.com/fr/defense/focus-le-porte-avions-francais-de-nouvelle-generation-pa-ng)."_  
 [Lien https://www.elysee.fr/manu](https://www.elysee.fr/emmanuel-macron/2022/05/13/declaration-du-president-emmanuel-macron-et-du-president-de-la-republique-argentine-alberto-fernandez)
 
-## Last events (27/12/2024)
-💀 Nouvel ambassadeur 💀 (07/2023) **Anniversaire de Paula**  
-![398825769-2c0f5519-5c66-46a4-a4de-f1653ae2c88f](https://github.com/user-attachments/assets/4218b7e4-2ddc-4d5c-a756-817dc76d4e12)  
 
-Nouveau président (11/2023) **Anniversaire de Laurent**  
-![Javier_Milei_en_el_Salón_Blanco_2_(cropped)](https://github.com/user-attachments/assets/f21fe4b3-49b4-4a5b-a81d-7573a1096235)  
-
-  
-> ![cbf64cc832d04af9933737151e268828](https://github.com/user-attachments/assets/7953cab3-1d46-4025-8e08-afc3c5f5ae38)  
-> [![Sans dtitre](https://github.com/user-attachments/assets/e819374c-f841-4480-a1af-ec6291a5fb84)](https://www.youtube.com/@LordGrrr)  
-> [![Sans titre](https://github.com/user-attachments/assets/c627dcf5-9dff-42ce-83f6-dff1f878258e)](https://youtu.be/Xq03axDbIuw?si=UwArHW4lbVA0Kpt0)
 
 ## La circulaire Blanquer 
 [Figaro 2021 - Face a la confusion des genres](https://www.lefigaro.fr/vox/societe/circulaire-blanquer-l-ecole-face-a-la-confusion-des-genres-20211115)  
@@ -128,6 +118,10 @@ Nouveau président (11/2023) **Anniversaire de Laurent**
 **L'accolade du diable**  
 ![images](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/18044653-1873-4b20-bf85-a1a99b2f40c6)
 
+  
+> ![cbf64cc832d04af9933737151e268828](https://github.com/user-attachments/assets/7953cab3-1d46-4025-8e08-afc3c5f5ae38)  
+> [![Sans dtitre](https://github.com/user-attachments/assets/e819374c-f841-4480-a1af-ec6291a5fb84)](https://www.youtube.com/@LordGrrr)  
+> [![Sans titre](https://github.com/user-attachments/assets/c627dcf5-9dff-42ce-83f6-dff1f878258e)](https://youtu.be/Xq03axDbIuw?si=UwArHW4lbVA0Kpt0)
 ## la Laïcité court-circuité 
 _"**Laïcité : selon le Conseil d'État, l'abaya ou le qamis serait devenu un vêtement cultuel d’affirmation.**"_
 [JDE (sept 2023)](https://www.journaldeleconomie.fr/Laicite-selon-le-Conseil-d-Etat-l-abaya-ou-le-qamis-serait-devenu-un-vetement-cultuel-d-affirmation_a12748.html)
