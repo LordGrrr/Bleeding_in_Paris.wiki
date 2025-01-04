@@ -83,7 +83,7 @@ Selon moi, la Vème est un système à diffusion culturel (de [André Malraux](h
 ### Msg personnel à monsieur Jacques Attali
 **Une société de Services N'est Pas compatible avec un système de Crédit.**
 
-## Sauvons ce qu'il reste par _package_ 📦 
+## Sauvez ce qu'il reste par _package_ 📦 
   
 📦 **Protection** de l'école élémentaire **contre** l'Administration.  
 * 📦 Préserver le développement des enfants en protégeant les mamans des pollutions environnementale, des sex-chemeurs, ...
