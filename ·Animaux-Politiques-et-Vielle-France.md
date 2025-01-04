@@ -2,7 +2,7 @@
 ### Les maths-moderne ou la fin des problèmes de baignoire
   Les [**maths-modernes**](https://fr.wikipedia.org/wiki/Math%C3%A9matiques_modernes) l'ont collé mauvaise aux plus [**Vaniteux**, C.à.d. aux plus **Belliqueux**, aux plus lâches](https://youtu.be/o6pcBGpag2o?si=-9nanp-xDLFVPM8q).  
    
-Science-Po (alias _la pensée circulaire_) et l'ENA n'enseignent plus les maths et encore moins la physique là où notre société moderne en est plus que tributaire (cf. [**Shift-Project**](https://theshiftproject.org/), qui devrait passer en Capslock).  
+Science-Po (alias _la pensée circulaire_) et l'ENA n'enseignent plus les maths et encore moins la physique là où notre société moderne en est plus que tributaire.  
   
 ## Principes de Valeurs porté par ceux qui n'en ont aucune
   Avec comme résultante l'expression des antonymes dans les relations humaines, aboutissant à une perte TOTALE de savoir-vivre-ensemble:
