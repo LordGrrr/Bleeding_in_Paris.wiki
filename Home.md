@@ -69,7 +69,7 @@ Lors d'un **CONSENSUS**, on tend vers une lecture commune pouvant amené à êtr
 
 _**It's gonna be bloody!**_
   
-### Fatal Tools 4 Mother Fuckers
+### Fatal Tools against Mother Fuckers
 _"Le conseil n'est pas payeur."_  
 **ET**  
 _"Les promesses n'engagent que ceux qui y croit."_  
