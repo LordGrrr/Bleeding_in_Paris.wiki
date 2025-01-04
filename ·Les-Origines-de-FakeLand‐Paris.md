@@ -5,7 +5,7 @@ Ma source Culturelle n'est ni plus ni moins que mon Parrain et Oncle, **monsieur
 Décédé pendant la période de [confinement](https://youtu.be/zA2JjodD6IU?si=UGIuRBf3RpZtDPpW) "Covid19 (pour 2019)", personne n'a pu assister à son enterrement célébré à la [Cathédrale de Tour](https://www.google.com/search?q=cath%C3%A9drale+de+tours&tbm=isch) qui était, m'a t'on dit, en travaux ce jour là.  
 Triste cérémonial pour **un Homme qui à tant œuvré pour les autres**.  
   
-Paix à son âme. **Tonton je t'aime** et au passage, Jean-Toto, son fils cadet, aussi ❤️.  
+Paix à son âme. **Tonton je t'aime** et au passage, Jean-Toto, son fils cadet, aussi.  
   
 ![download](https://github.com/LordGrrr/Bleeding_in_Paris/assets/134517577/e7fb8905-de65-4d69-ad8d-3c3cedd1a4f0)  
   
