@@ -58,7 +58,7 @@ Il se doit de rester à **"échelle Humaine (self-distance)"** et implique toujo
 ### La première sécurité c'est SOI-MÊME. Ensuite c'est l'autre.
 
 ## Tool Set Demo non-A (Ã)
-Tout dans l'Univers peut se séparer en 2 catégories:
+Si tout dans l'Univers peut se séparer en 2 catégories:
 * **Itération #1** La catégorie **A** et la catégorie **tout_le_reste (Ã)**.  
 Du coup, dans la catégorie **tout_le_reste (Ã)**, on peut aller chercher **autre_chose (Inter-zone)**.  
 * **Itération #2** La catégorie **A**, la catégorie **B** et la catégorie **tout_le_reste**.  
