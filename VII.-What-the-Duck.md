@@ -36,7 +36,11 @@ Kara à graver son monologue de 2014 sur Europe 1 à grand coup d'amphétamine p
 Principalement utilisé dans le sport lorsque l'effort demande des actions d'endurance répétitif (ex: vélocipède, levage de fonte, aviron, ...), l'amphétamine permet également de mémoriser **rapidement<sup>*</sup>** afin d'exécuter par **Volonté**, et en mode _automatique_, des actions d'expressions dites langagières.  
 Le langage faisant appel aux muscles des poumons, du larynx, de la bouche et du visage, le tout amplifier si l'on y adjoint une gestuelle.  
 La gestuelle permettant de se mélanger avec son interlocuteur, le cas échéant, [lors d'affrontement d'idées pour ne pas dire idéologiques](https://www.ina.fr/ina-eclaire-actu/video/i07362177/prise-de-bec-entre-georges-marchais-et-jean-pierre-elkabbach).  
-Bien évidement, le tout au mépris le plus total pour son ou ses interlocuteurs.  
+Bien évidement, le tout au mépris le plus total pour son ou ses interlocuteurs, **les idées, concepts et Valeurs n'étant plus qu'un prétexte à se pavaner**.  
+
+> **A propos des Valeurs:**  
+> Une Valeur ca se protège. Plus en en parle, plus on l'expose.  
+> Plus on discute de Valeurs actuelles, plus l'on devient [les antonymes du mot Valeur](https://www.antonyme.org/antonyme/valeur).  
   
 **<sup>*</sup>rapidement:** _Rendant plus difficile l'intégration de son propre apprentissage avec l'actuel. Faisant de ses acquis une somme progressivement médiocre (c.f. "[Courbe de progression](https://github.com/LordGrrr/Escape-Game-tech-workout/wiki/III.-Les-fils-d'histoire#lapprentissage)") au profit de son expression grégaire, de son interaction social dans la domination de l'un sur l'autre au détriment des idées, des concepts, de l'attachement qui peut y être lié, du savoir-vivre proprement dit._   
   
