@@ -80,7 +80,7 @@ Au dessus de la Justice, il n'y a que la barbarie alias **la sauvagerie organis�
   
 Quand Gérald Darmanin **(accusé à plusieurs reprise de viol)**, alors ministre des Dom-Tom et de l'Intérieur à critiqué la Justice ouvertement sur les procédures contre le petit Sarkozy (1m65 avec talonnettes), **pourquoi le Garde des sceaux n'est pas intervenu et qui l'avait nommé?**  
   
-## Le corps de la Police, la Justice et la République
+## Le corps de la Police, la Justice et la Vème République
 [Mai 2020 - C. Castaner monte au créneau médiatique contre de l'amour](https://youtu.be/Wb6GrYFrGWM?si=fTM_f5GwPJXAQoF2)  
 Si la police est rattachée à la Justice, pourquoi à t-il usurpé la position du Garde des sceaux de l'époque?  
 Si elle ne l'est pas, pourquoi tolére t-on une **Police Politique** en France?  
