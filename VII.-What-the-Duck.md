@@ -92,6 +92,16 @@ Est-ce à cause de Holland, Chirac, Mitterrand, Giscard,...?
 
 ![AVT_Ministere-de-la-justice-France_804](https://github.com/user-attachments/assets/3ccbbb36-67b8-437c-8925-9b5de85a3379)
 
+## Au passage
+### Quels sont les moyens donnés à la police des mœurs sous le mandat Macron<sub>Jr</sub>?
+![unnamed](https://github.com/user-attachments/assets/47159a40-3bb8-4092-9709-f03f09842b09)
+
+L'ecstasy, le mdma et l'amphétamine coulant à flot dans les eaux usées de certains quartiers parisiens...
+  
+### 24 Rue de Ponthieu, La mondaine anciennement le Roxy
+**Ne serait-ce pas un-pied-de-nez à la lutte contre les violeurs en tout genre?**
+ 
+![mondaine](https://github.com/user-attachments/assets/5608f81c-5793-4be3-ae7c-a923ff0ab863)
 
 # RIP 7 janvier 2015 - Barboozes Attack
 Cabu (1938-2015)  
