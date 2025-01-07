@@ -93,8 +93,7 @@ Est-ce à cause de Holland, Chirac, Mitterrand, Giscard,...?
 ![AVT_Ministere-de-la-justice-France_804](https://github.com/user-attachments/assets/3ccbbb36-67b8-437c-8925-9b5de85a3379)
 
 ## Au passage
-### Quels sont les moyens donnés à la police des mœurs sous le mandat Macron<sub>Jr</sub>?
-![unnamed](https://github.com/user-attachments/assets/47159a40-3bb8-4092-9709-f03f09842b09)
+### Quels sont les moyens donnés à la police des mœurs sous les mandats Macron<sup>Jr</sup>?
 
 L'ecstasy, le mdma et l'amphétamine coulant à flot dans les eaux usées de certains quartiers parisiens...
   
