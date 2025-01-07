@@ -68,12 +68,23 @@ Idéale pour les expressions fourre-tout<sup>eugénistes</sup> au milieu de tous
 
 ### [ «Les juges décident à notre place», s'insurge Élisabeth Lévy](https://www.cnews.fr/france/2024-12-23/condamnation-de-nicolas-sarkozy-les-juges-decident-notre-place-sinsurge-elisabeth)  
 Qui est "notre place"?   
-
+  
+Que dit l'espace médiatique _François_ aux psychés de ses téléspectateurs?  
+Que la justice c'est de la _merde_ et que seul la télé à raison?  
 ### Point de vue personnel
 Au dessus de la Justice, il n'y a que la barbarie alias **la sauvagerie organisée**.  
 
-Que dit l'espace médiatique _François_ aux psychés de ses téléspectateurs?  
-Que la justice c'est de la _merde_ et que seul la télé à raison?  
+## Questionnement sur la Vème République
+**Pourquoi le Garde des sceaux n'a pas réagi quand à l'intervention d'Élisabeth Lévy sur la chaine de Bolloré ?**  
+**Qui à nommé le Garde des sceaux ?**
+
+Quand Gérald Darmanin (accusé à plusieurs reprise de viol), alors ministre des Dom-Tom et de l'Intérieur à critiqué la Justice ouvertement sur les procédures contre le petit Sarkozy (1m65 avec talonnettes), **pourquoi le Garde des sceaux n'est pas intervenu et qui l'avait nommé** ?  
+  
+### Pourquoi cette _sécurité système_ à t-elle "sautée" ?  
+Est-ce à cause de Holland, Chirac, Mitterrand, Giscard,...?
+
+![AVT_Ministere-de-la-justice-France_804](https://github.com/user-attachments/assets/3ccbbb36-67b8-437c-8925-9b5de85a3379)
+
 
 # RIP 7 janvier 2015 - Barboozes Attack
 Cabu (1938-2015)  
