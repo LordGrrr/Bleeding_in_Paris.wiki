@@ -1,5 +1,5 @@
 # 25/12/2024 🎄 
-
+## Update 07/01/2025
 ## Alexandre Kara ou le mixup de la sémantique sous amphétamine
 ### Analyse de la cuisine interne de la droite comme étant le réel unique de la politique du pays au mépris de l'ensemble.  
 
