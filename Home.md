@@ -407,10 +407,10 @@ Extrait: [_Séquences sur les dieux et les inutiles d'Harari_ (3'17")](https://y
 
 
 ## BoboLand _où le Référenciel Optique_
-### Les planques à Bourgeois
+### Les planques à Bourgeois-fachos
 
 ### _Science_ Po et l'École Nationale d'Administration
-L'Eugénisme Institutionnalisé.  
+L'Eugénisme Institutionnalisé passant du coup de la vie à combien coûte une vie.
 Le Fachisme, le Nazisme où encore le Francisme ne sont que des doctrines du passé. [Le Macronisme](https://github.com/LordGrrr/Bleeding_in_Paris/wiki/%C2%B7La-Macronie#paris--le-social-design) relève le défit de faire mieux grâce à la façade du: "Le retour des jours heureux".
 
 ### École Médecine et Ingénieur
