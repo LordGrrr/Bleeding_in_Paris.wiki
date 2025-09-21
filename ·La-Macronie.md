@@ -145,4 +145,7 @@ _(update 2023)_
 
 **Make my day and more to come...**  (traduction: Plus tu m'emmerdes, plus je te chie dessus, sous-entendu, avec mon cul.)
 _**LordGrrr**_ 
+  
+![images](https://github.com/user-attachments/assets/92cc09db-fda4-44f7-8437-5671f625b521)  
+![download](https://github.com/user-attachments/assets/da8336dd-0936-429b-882a-3163a296016b)  
 
